@@ -82,7 +82,7 @@ def information_component(observed, expected):
     return ic, ic - 3.3 * (observed + 0.5) ** -0.5 - 2.0 * (observed + 0.5) ** -1.5
 
 
-def _shares_ingredient(a, b):
+def shares_ingredient(a, b):
     """Notebook 03's same-drug check: a component of one name appears inside the other."""
     parts = [[p.strip() for p in re.split(r"[/\\\\]", name) if len(p.strip()) > 3] for name in (a, b)]
     return any(p in b for p in parts[0]) or any(p in a for p in parts[1])
@@ -101,7 +101,7 @@ def flag_signals(table):
         & (table["ROR_UPPER"] / table["ROR_LOWER"] <= 100)
         & ~((table["N"] < 100) & (table["ROR"] > 100))
         & ~table["PAIR"].str.contains("MARVEL AID|VETERIN|ANIMAL|CANINE|FELINE|EQUINE", case=False)
-        & ~np.array([_shares_ingredient(a, b) for a, b in names], dtype=bool)
+        & ~np.array([shares_ingredient(a, b) for a, b in names], dtype=bool)
     )
     return pd.DataFrame({"SIGNAL": signal, "HIGH_CONFIDENCE": signal & clean & (table["N"] >= 100)})
 
@@ -296,19 +296,69 @@ def pair_counts(x, y, min_cases=1):
     return pd.DataFrame({"I": i, "J": j, "N_BOTH": n, "A_BOTH": a})
 
 
+def pair_rows(x, i, j):
+    """Every (pair, case) match for the pairs of columns i, j. Returns (pair numbers, case numbers)."""
+    x = x.tocsr().sorted_indices()
+    width = x.shape[1]
+    i, j = np.asarray(i, dtype=np.int64), np.asarray(j, dtype=np.int64)
+    keys = np.minimum(i, j) * width + np.maximum(i, j)
+    order = np.argsort(keys)
+    size = np.diff(x.indptr)
+    pair, case = [], []
+    for s in range(2, size.max() + 1):
+        rows = np.flatnonzero(size == s)
+        if len(rows) == 0:
+            continue
+        drugs = x.indices[x.indptr[rows][:, None] + np.arange(s)].astype(np.int64)
+        first, second = np.triu_indices(s, 1)
+        found = (drugs[:, first] * width + drugs[:, second]).ravel()
+        at = np.minimum(np.searchsorted(keys, found, sorter=order), len(keys) - 1)
+        match = keys[order[at]] == found
+        pair.append(order[at[match]])
+        case.append(np.repeat(rows, len(first))[match])
+    return np.concatenate(pair), np.concatenate(case)
+
+
+def single_effect_risk(x, y, risk, min_cases=100, penalty=1.0):
+    """Predicted chance of the outcome when every drug has its own effect and no pair has an extra one.
+
+    Logistic model with the case model's predicted log odds and one term per drug that has
+    min_cases or more cases. The small ridge penalty keeps rare drugs from getting extreme effects.
+    """
+    common = np.asarray(x.sum(axis=0)).ravel() >= min_cases
+    design = sparse.hstack([np.ones((len(y), 1)), np.asarray(risk)[:, None], x[:, common].astype(float)]).tocsr()
+    ridge = np.r_[0, 0, np.full(common.sum(), penalty)]
+    beta = np.zeros(design.shape[1])
+    beta[1] = 1
+    for _ in range(50):
+        p = 1 / (1 + np.exp(-(design @ beta)))
+        info = (design.T @ sparse.diags(p * (1 - p)) @ design).toarray() + np.diag(ridge)
+        step = np.linalg.solve(info, design.T @ (y - p) - ridge * beta)
+        beta += np.clip(step, -2, 2)
+        if np.abs(step).max() < 1e-6:
+            return 1 / (1 + np.exp(-(design @ beta)))
+    raise RuntimeError("The single-effect model did not converge")
+
+
 # ---------------------------------------------------------------------------
 # FDA label text
 # ---------------------------------------------------------------------------
 # Label words that are also substance names but rarely mean a co-administered drug.
 NOT_DRUGS_IN_TEXT = {"WATER", "OXYGEN", "NITROGEN", "AIR", "GLUCOSE", "UREA", "CREATININE", "ALBUMIN",
                      "ALBUMIN HUMAN", "HUMAN", "POTASSIUM", "SODIUM", "CALCIUM", "CHLORIDE", "PROTEIN",
-                     "CHOLESTEROL", "LACTOSE", "SUCROSE", "THROMBIN", "PLASMA", "FOOD"}
+                     "CHOLESTEROL", "LACTOSE", "SUCROSE", "THROMBIN", "PLASMA", "FOOD",
+                     "INSULIN"}  # labels mean any insulin, so it is matched as a class
+
+# After a drug name, these words turn it into the name of a class ("norepinephrine reuptake inhibitors").
+CLASS_WORDS = {"REUPTAKE", "ANTAGONIST", "ANTAGONISTS", "AGONIST", "AGONISTS", "RECEPTOR", "RECEPTORS",
+               "SECRETAGOGUE", "SECRETAGOGUES"}
 
 _NEGATED = re.compile(
     r"\b(no|not|without|neither)\b[^.;]{0,60}\b(clinically (significant|relevant|meaningful|important)|"
     r"significant(ly)?|dos(e|age) adjustment|interaction)|"
     r"\b(did|does|do) not\b[^.;]{0,40}\b(affect|alter|change|influence|interact|increase|decrease|inhibit|induce)|"
-    r"\bhad no\b[^.;]{0,40}\beffect", re.I)
+    r"\bhad no\b[^.;]{0,40}\beffect|\bno (\w+ )?(effect|influence) on\b|"
+    r"\bemergency treatment of opioid overdose\b", re.I)
 
 
 def ingredient_rules(notebook_02_path):
@@ -355,8 +405,10 @@ def drugs_in_text(text, vocabulary, longest=4):
             for size in range(min(longest, len(words) - i), 0, -1):
                 name = " ".join(words[i:i + size])
                 if name in vocabulary and name not in NOT_DRUGS_IN_TEXT:
-                    found[name] = found.get(name, True) and negated
                     step = size
+                    if i + size < len(words) and words[i + size] in CLASS_WORDS:
+                        break
+                    found[name] = found.get(name, True) and negated
                     break
             i += step
     return found
@@ -387,6 +439,7 @@ CLASS_PHRASES = [
     (r"\b(PPIs?|proton pump inhibitors?)\b", ["PROTON PUMP INHIBITOR"]),
     (r"\bH ?2[- ](receptor )?(blockers?|antagonists?)\b", ["HISTAMINE-2 RECEPTOR ANTAGONIST"]),
     (r"\bsulfonylureas?\b", ["SULFONYLUREA"]),
+    (r"\binsulins?\b(?! secretagogue)", ["INSULIN ANALOG", "INSULIN [EPC]"]),
     (r"\bmacrolides?\b", ["MACROLIDE ANTIMICROBIAL"]),
     (r"\b(fluoro)?quinolones?\b", ["QUINOLONE ANTIMICROBIAL"]),
     (r"\bazole antifungals?\b", ["AZOLE ANTIFUNGAL"]),
@@ -426,6 +479,33 @@ def wilson_ci(k, n):
     centre = (p + z**2 / (2 * n)) / (1 + z**2 / n)
     margin = z * np.sqrt((p * (1 - p) + z**2 / (4 * n)) / n) / (1 + z**2 / n)
     return centre - margin, centre + margin
+
+
+def odds_ratio_at_equal_count(flagged, labeled, n, drug_a, drug_b, draws=1000, seed=42):
+    """Odds of being flagged, labeled against unlabeled pairs, within ten bands of case count.
+
+    Mantel-Haenszel odds ratio with a 95% interval from resampling drugs. Pairs that share a
+    drug are not independent, so an interval that treats pairs as separate would be too narrow.
+    Returns (odds ratio, lower, upper).
+    """
+    flagged, labeled = np.asarray(flagged, dtype=bool), np.asarray(labeled, dtype=bool)
+    band = pd.qcut(n, 10, labels=False, duplicates="drop")
+    band = np.asarray(band)
+    codes, names = pd.factorize(np.r_[np.asarray(drug_a, dtype=object), np.asarray(drug_b, dtype=object)])
+    a, b = codes[:len(band)], codes[len(band):]
+    kind = band * 4 + flagged * 2 + labeled
+
+    def pooled(weight):
+        cell = np.bincount(kind, weights=weight, minlength=4 * (band.max() + 1)).reshape(-1, 4)
+        total = np.maximum(cell.sum(axis=1), 1e-9)
+        return (cell[:, 3] * cell[:, 0] / total).sum() / (cell[:, 2] * cell[:, 1] / total).sum()
+
+    rng = np.random.default_rng(seed)
+    estimates = []
+    for _ in range(draws):
+        times = np.bincount(rng.integers(0, len(names), len(names)), minlength=len(names)).astype(float)
+        estimates.append(pooled(times[a] * times[b]))
+    return pooled(np.ones(len(band))), *np.nanpercentile(estimates, [2.5, 97.5])
 
 
 def reference_metrics(in_reference, signal, ror, score_columns):
