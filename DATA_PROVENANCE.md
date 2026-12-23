@@ -9,7 +9,7 @@ re-obtained, and how to rebuild the pipeline end to end.
 | Source | Where | Re-obtainable? | Action |
 |---|---|---|---|
 | FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR`. Q1, Q3 and Q4 downloaded 3 February 2026; Q2 by October 2025 | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
-| DrugBank 6.0 XML | Kept locally | Only with a license | Keep your licensed copy; do NOT commit or redistribute. Record the release (DrugBank 6.0, 2024) |
+| DrugBank full database XML | Kept locally | Only with a license | Keep your licensed copy; do NOT commit or redistribute. The file header reads version 5.1, exported 4 January 2026 |
 
 FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
 
@@ -72,6 +72,6 @@ The results before the December 2026 corrections (226,153 pairs, 52,203 signals,
 
 **Local-only, must be copied off-machine manually (external drive + cloud):**
 - [ ] FAERS Q1-Q4 2025 raw zips (also re-downloadable from the FDA portal)
-- [ ] DrugBank 6.0 XML (licensed; keep private, do not commit)
+- [ ] DrugBank full database XML (licensed; keep private, do not commit)
 - [ ] Large intermediates (listed in `.gitignore`): regenerable from the raw files and caches with notebook 02 and, for the list of repeated patients, notebook 21
 - [ ] `data/validated/` (pair-level DrugBank results from notebook 04): keep private, do not commit
