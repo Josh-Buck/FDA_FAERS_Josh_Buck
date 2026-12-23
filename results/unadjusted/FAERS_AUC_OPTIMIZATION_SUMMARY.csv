@@ -1,0 +1,8 @@
+Score,N_pairs,N_listed,AUC
+Odds ratio,96849,47278,0.4913
+"Odds ratio, 100 or more reports",13040,7536,0.5037
+Lower confidence limit,96849,47278,0.5145
+Chi-square,96849,47278,0.5241
+Geometric mean of the two halves,46853,24536,0.4889
+Number of reports,96849,47278,0.5477
+All combined (5-fold cross-validation),96849,47278,0.5488

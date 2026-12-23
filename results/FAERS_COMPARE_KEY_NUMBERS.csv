@@ -8,13 +8,13 @@ High-confidence signals,1066,4430
 Pairs tested in both halves,51379.0,51379.0
 First-half signals (tested again),1139.0,9807.0
 First-half signals that repeat,418.0,5389.0
-Repeat (%),36.7,54.95
-"Repeat, low (drugs resampled)",28.95,51.31
-"Repeat, high (drugs resampled)",44.35,58.56
-Base rate (%),2.47,21.83
-Repeat / base rate,14.8582995951417,2.517178195144297
-Repeat in random splits (%),56.36,61.69
-"Repeat, high-confidence type (%)",48.37,69.06
+Repeat (%),36.698859,54.950546
+"Repeat, low (drugs resampled)",28.94544,51.306988
+"Repeat, high (drugs resampled)",44.347039,58.560751
+Base rate (%),2.473773,21.827984
+Repeat / base rate,14.835176469304177,2.5174356917248977
+Repeat in random splits (%),56.361628,61.687527
+"Repeat, high-confidence type (%)",48.370927,69.062119
 Cohen kappa,0.3313,0.3881
 Correlation of log odds ratios,0.4817,0.5462
 Spearman correlation,0.4546,0.5278
