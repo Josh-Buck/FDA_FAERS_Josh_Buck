@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import pytest
+from scipy import sparse
 import statsmodels.api as sm
 from scipy.stats import chi2_contingency
 from statsmodels.stats.multitest import multipletests
@@ -14,7 +15,7 @@ sys.path.insert(0, str(HERE))
 import signal_methods as m  # noqa: E402
 
 ROOT = HERE.parents[1]
-CASES, SERIOUS = 823_213, 418_587  # totals printed by notebook 03
+CASES, SERIOUS = 791_078, 396_805  # totals printed by notebook 03
 
 
 def test_ror_reproduces_saved_high_confidence_signals():
@@ -41,7 +42,9 @@ def test_yates_and_zero_cells_match_scipy():
 def test_prr_ceiling_and_matching_value():
     got = m.disproportionality([1000], [1000], SERIOUS, CASES)
     assert got["PRR"][0] < CASES / SERIOUS + 0.01
-    assert m.prr_matching_ror(2, SERIOUS / CASES) == pytest.approx(1.326, abs=0.002)
+    risk = SERIOUS / CASES
+    exposed = m.prr_matching_ror(2, risk) * risk
+    assert exposed / (1 - exposed) == pytest.approx(2 * risk / (1 - risk))
 
 
 def test_bh_matches_statsmodels_and_skips_missing():
@@ -72,13 +75,21 @@ def test_interaction_equals_logistic_model():
     assert got["INTERACTION_P"] == pytest.approx(fit.pvalues[3], rel=1e-3)
 
 
-def test_adjusted_interaction_equals_case_level_model():
+@pytest.mark.parametrize("interaction", [True, False])
+def test_adjusted_effects_equal_case_level_models(interaction):
     a, b, y, sick = simulate(0.6)
-    x = np.column_stack([np.ones(len(y)), a, b, a & b, sick]).astype(float)
-    fit = sm.Logit(y, x).fit(disp=0)
-    got = m.adjusted_interaction(np.flatnonzero(a), np.flatnonzero(b), y, sick, 2, np.array([[0.0], [1.0]]))
-    assert np.log(got[0]) == pytest.approx(fit.params[3], abs=1e-4)
-    assert got[3] == pytest.approx(fit.pvalues[3], rel=1e-2)
+    other = np.random.default_rng(2).random(len(y)) < 0.1
+    drugs = [a.astype(bool), b.astype(bool), other]
+    x = sparse.csr_matrix(np.column_stack(drugs).astype(np.int32))
+    i, j = np.array([0, 1, 0]), np.array([1, 2, 2])
+    got = m.adjusted_effects(x, y, sick, np.array([[0.0], [1.0]]), i, j, interaction)
+    for row, (p, q) in enumerate(zip(i, j)):
+        both = drugs[p] & drugs[q]
+        terms = [drugs[p], drugs[q], both] if interaction else [both]
+        fit = sm.Logit(y, np.column_stack([np.ones(len(y)), *terms, sick]).astype(float)).fit(disp=0)
+        k = len(terms)
+        assert np.log(got["OR"][row]) == pytest.approx(fit.params[k], abs=1e-5)
+        assert np.log(got["UPPER"][row] / got["OR"][row]) == pytest.approx(m.Z * fit.bse[k], rel=1e-4)
 
 
 def test_drug_never_seen_alone_is_not_estimable():
@@ -100,13 +111,12 @@ def test_pair_counts_match_direct_count():
 
 
 def test_names_follow_notebook_02():
-    intl = m.international_names(ROOT / "notebooks/02_ddi_data_preparation.ipynb")
-    assert intl["METOTREXATO"] == "METHOTREXATE"
-    table = pd.DataFrame({"DRUGNAME_CLEAN": ["MTX", "METOTREXATO", "ODDITY"], "RXCUI": [6851, 6851, None],
-                          "RXNORM_NAME": ["Metotrexato", "Methotrexate", None]})
-    assert m.standard_name_map(table, intl) == {"MTX": "METHOTREXATE", "METOTREXATO": "METHOTREXATE",
-                                                "ODDITY": "ODDITY"}
-    assert m.clean_drug_name(" Humira. (pen)") == "HUMIRA"
+    active_moiety, synonyms = m.ingredient_rules(ROOT / "notebooks/02_ddi_data_preparation.ipynb")
+    assert active_moiety("Warfarin Sodium") == "WARFARIN"
+    assert active_moiety("INFLIXIMAB-DYYB") == "INFLIXIMAB"
+    assert active_moiety("mycophenolate mofetil") == "MYCOPHENOLIC ACID"
+    assert active_moiety("SODIUM CHLORIDE") == "SODIUM CHLORIDE"
+    assert synonyms["VALPROATE"] == "VALPROIC ACID"
 
 
 def test_label_text():
@@ -116,19 +126,12 @@ def test_label_text():
             "Monitor potassium. Insulin glargine doses may need to change.")
     assert m.drugs_in_text(text, vocabulary) == {"KETOCONAZOLE": False, "WARFARIN": False, "DIGOXIN": True,
                                                  "INSULIN GLARGINE": False}
-    assert m.base_name("Warfarin Sodium") == "WARFARIN"
-    assert m.base_name("INFLIXIMAB-DYYB") == "INFLIXIMAB"
-    assert m.split_components("LOSARTAN POTASSIUM/HYDROCHLOROTHIAZIDE") == ["LOSARTAN", "HYDROCHLOROTHIAZIDE"]
 
 
-def test_drug_limit_repeats_notebook_02_draws():
-    import random
-    cases = {1: [f"C{i:02d}" for i in range(25)], 2: ["C01", "C02"], 3: [f"C{i:02d}" for i in range(30)]}
-    random.seed(42)
-    for _ in range(2):  # notebook 02 goes through all cases twice
-        drawn = {c: random.sample(sorted(d), 20) if len(d) > 20 else d for c, d in cases.items()}
-    ids = [c for c, d in cases.items() for _ in d]
-    names = [n for d in cases.values() for n in d]
-    got_ids, got_names = m.apply_drug_limit(ids, names, names)
-    for case, expected in drawn.items():
-        assert set(got_names[got_ids == case]) == set(expected)
+def test_label_classes():
+    text = "Avoid strong CYP3A4 inhibitors. Use with NSAIDs raises bleeding risk. No significant interaction with statins."
+    named = m.classes_in_text(text)
+    members = m.class_members({"KETOCONAZOLE": ["CYTOCHROME P450 3A4 INHIBITORS [MOA]"], "SIMVASTATIN":
+                               ["HMG-COA REDUCTASE INHIBITOR [EPC]"], "IBUPROFEN":
+                               ["NONSTEROIDAL ANTI-INFLAMMATORY DRUG [EPC]"]})
+    assert set().union(*(members[k] for k in named)) == {"KETOCONAZOLE", "IBUPROFEN"}

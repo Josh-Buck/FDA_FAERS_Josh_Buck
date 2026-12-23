@@ -1,11 +1,6 @@
-"""Shared functions for notebooks 16 (interaction), 17 (PRR and IC) and 18 (FDA labels).
-
-Every function works on plain arrays of counts, so the same code runs for either
-choice of comparison group (see COMPARISONS).
-"""
+"""Shared functions for notebooks 16 (interaction), 17 (PRR and IC) and 18 (FDA labels)."""
 import ast
 import json
-import random
 import re
 
 import numpy as np
@@ -15,17 +10,6 @@ from scipy.stats import chi2 as chi2_dist
 from scipy.stats import norm
 
 Z = 1.96  # same multiplier as notebook 03
-
-# Which cases are compared. Each notebook has one COMPARISON setting that picks one.
-COMPARISONS = {
-    # Notebook 02 as it stands: cases with an outcome row only.
-    # 1 = DE/LT/HO/DS/CA/RI, 0 = only OT (other serious).
-    "SELECTED_VS_OT": "cases with an outcome row; selected serious codes vs OT only",
-    # Alternative under review: every deduplicated case.
-    # 1 = has any outcome row, 0 = has no outcome row.
-    "ANY_OUTCOME_VS_NONE": "all cases; any outcome row vs no outcome row",
-}
-
 
 def bh_fdr(p):
     """Benjamini-Hochberg adjusted p-values. Missing p-values stay missing and are not counted."""
@@ -194,107 +178,77 @@ def classify_interaction(table, alpha=0.05):
     return fdr, label
 
 
-def adjusted_interaction(rows_a, rows_b, y, strata, n_strata, design):
-    """Interaction odds ratio for one pair, adjusted for case characteristics.
+def adjusted_effects(x, y, strata, design, i, j, interaction=True):
+    """Adjusted odds ratio for many drug pairs, one full logistic model per pair.
 
-    rows_a, rows_b = case positions with each drug. strata = stratum number of every
-    case. design = one row of covariate dummies per stratum. The model is fitted to
-    grouped counts, which gives the same estimates as fitting case by case.
-    Returns (odds ratio, lower, upper, p), or missing values if it can't be estimated.
+    i, j = column numbers of the two drugs. strata = stratum number of every case.
+    design = one row of covariate dummies per stratum, without the intercept.
+    interaction=True: the A:B term of  serious ~ A + B + A:B + covariates.
+    interaction=False: having both drugs against all other cases, plus covariates.
+
+    Each model is fitted to grouped counts, which gives the same estimates as fitting case
+    by case. Newton steps run on all partners of one drug together. Pairs with an empty cell
+    or without convergence are returned as missing.
     """
-    import statsmodels.api as sm
-    missing = (np.nan, np.nan, np.nan, np.nan)
-    both = np.intersect1d(rows_a, rows_b, assume_unique=True)
-    a_only = np.setdiff1d(rows_a, both, assume_unique=True)
-    b_only = np.setdiff1d(rows_b, both, assume_unique=True)
+    i, j = np.asarray(i), np.asarray(j)
+    n_strata, x = len(design), x.tocsr()
+    codes = sparse.csr_matrix((np.ones(len(y), dtype=np.int32), (np.arange(len(y)), strata * 2 + np.asarray(y))),
+                              shape=(len(y), 2 * n_strata))
+    by_drug = (x.T @ codes).tocsr()
+    everyone = np.asarray(codes.sum(axis=0)).ravel()
+    covariates = np.hstack([np.ones((n_strata, 1)), design])
+    q = covariates.shape[1]
+    products = (covariates[:, :, None] * covariates[:, None, :]).reshape(n_strata, q * q)
+    # One row per group (both, A only, B only, neither), one column per drug term.
+    groups = np.array([[1, 1, 1], [1, 0, 0], [0, 1, 0], [0, 0, 0]] if interaction else [[1], [0]], dtype=float)
+    t = groups.shape[1]
+    estimate, se = np.full(len(i), np.nan), np.full(len(i), np.nan)
+    columns = x.tocsc()
 
-    def counts(rows):
-        return np.bincount(strata[rows] * 2 + y[rows], minlength=2 * n_strata).reshape(n_strata, 2)
-
-    cells = [counts(both), counts(a_only), counts(b_only)]
-    everyone = np.bincount(strata * 2 + y, minlength=2 * n_strata).reshape(n_strata, 2)
-    cells.append(everyone - sum(cells))
-    if any((c.sum(axis=0) == 0).any() for c in cells):
-        return missing
-    flags = [(1, 1, 1), (1, 0, 0), (0, 1, 0), (0, 0, 0)]
-    x = np.vstack([np.hstack([np.tile([1.0, *f], (n_strata, 1)), design]) for f in flags])
-    k = np.vstack(cells)
-    keep = k.sum(axis=1) > 0
-    x, k = x[keep], k[keep]
-    x = x[:, (x != 0).any(axis=0)]
-    try:
-        fit = sm.GLM(k[:, ::-1], x, family=sm.families.Binomial()).fit()
-    except (np.linalg.LinAlgError, ValueError):
-        return missing
-    beta, se = fit.params[3], fit.bse[3]
-    if not fit.converged or not np.isfinite(se) or se > 5:
-        return missing
-    return np.exp(beta), np.exp(beta - Z * se), np.exp(beta + Z * se), 2 * norm.sf(abs(beta / se))
-
-
-# ---------------------------------------------------------------------------
-# Case-by-drug table, following notebook 02
-# ---------------------------------------------------------------------------
-def international_names(notebook_02_path):
-    """Read the INTL_TO_ENGLISH dictionary out of notebook 02, so it exists in one place."""
-    with open(notebook_02_path, encoding="utf-8") as f:
-        cells = json.load(f)["cells"]
-    for cell in cells:
-        source = "".join(cell["source"])
-        match = re.search(r"^INTL_TO_ENGLISH\s*=\s*(\{.*?^\})", source, re.S | re.M)
-        if cell["cell_type"] == "code" and match:
-            return ast.literal_eval(match.group(1))
-    raise ValueError("INTL_TO_ENGLISH not found in notebook 02")
-
-
-def clean_drug_name(name):
-    """Same cleaning as standardize_drug_name in notebook 02."""
-    if pd.isna(name):
-        return None
-    name = str(name).upper().strip().replace(".", "").replace(",", "")
-    if "(" in name:
-        name = name.split("(")[0].strip()
-    return name or None
-
-
-def standard_name_map(rxnorm_map, intl_to_english):
-    """Cleaned FAERS name -> display name, built the way notebook 02 builds it."""
-    to_id, to_name = {}, {}
-    for original, rxcui, rx_name in rxnorm_map[["DRUGNAME_CLEAN", "RXCUI", "RXNORM_NAME"]].itertuples(index=False):
-        if pd.notna(rxcui):
-            key = str(int(float(rxcui)))
-            to_id[original] = key
-            if key not in to_name and pd.notna(rx_name):
-                to_name[key] = rx_name.upper()
+    order = np.argsort(i, kind="stable")
+    for block in np.split(order, np.flatnonzero(np.diff(i[order])) + 1):
+        a = i[block[0]]
+        rows = columns.indices[columns.indptr[a]:columns.indptr[a + 1]]
+        both = (x[rows].T @ codes[rows]).tocsr()[j[block]].toarray()
+        if interaction:
+            cells = np.stack([both, by_drug[a].toarray() - both, by_drug[j[block]].toarray() - both], axis=1)
         else:
-            to_id[original] = f"UNMAPPED_{original}"
-            to_name[f"UNMAPPED_{original}"] = original
-    to_name = {k: intl_to_english.get(v, v) for k, v in to_name.items()}
-    return {original: to_name.get(key, original) for original, key in to_id.items()}
+            cells = both[:, None, :]
+        cells = np.concatenate([cells, everyone - cells.sum(axis=1, keepdims=True)], axis=1).astype(float)
+        cells = cells.reshape(len(block), len(groups), n_strata, 2)
+        usable = (cells.sum(axis=2) > 0).all(axis=(1, 2))
+        block, cells = block[usable], cells[usable]
+        if len(block) == 0:
+            continue
+        serious, n = cells[..., 1], cells.sum(axis=3)
+        beta = np.zeros((len(block), t + q))
+        done = np.zeros(len(block), dtype=bool)
+        for _ in range(60):
+            eta = (beta[:, :t] @ groups.T)[:, :, None] + (beta[:, t:] @ covariates.T)[:, None, :]
+            p = 1 / (1 + np.exp(-eta))
+            w, r = n * p * (1 - p), serious - n * p
+            gradient = np.hstack([r.sum(axis=2) @ groups, r.sum(axis=1) @ covariates])
+            info = np.empty((len(block), t + q, t + q))
+            info[:, :t, :t] = np.einsum("kg,ga,gb->kab", w.sum(axis=2), groups, groups)
+            info[:, t:, t:] = (w.sum(axis=1) @ products).reshape(-1, q, q)
+            info[:, :t, t:] = np.einsum("ga,kgc->kac", groups, w @ covariates)
+            info[:, t:, :t] = info[:, :t, t:].transpose(0, 2, 1)
+            step = np.linalg.solve(info, gradient[:, :, None])[:, :, 0]
+            done = np.abs(step).max(axis=1) < 1e-8
+            if done.all():
+                break
+            beta += np.clip(step, -2, 2)
+        variance = np.linalg.inv(info)[:, t - 1, t - 1]
+        good = done & (variance > 0) & (variance < 25)
+        estimate[block[good]], se[block[good]] = beta[good, t - 1], np.sqrt(variance[good])
+
+    return pd.DataFrame({"OR": np.exp(estimate), "LOWER": np.exp(estimate - Z * se),
+                         "UPPER": np.exp(estimate + Z * se), "P": 2 * norm.sf(np.abs(estimate / se))})
 
 
-def apply_drug_limit(case_ids, cleaned_names, standard_names, limit=20, seed=42):
-    """Drug list per case after notebook 02's random limit. Returns case ids and names, one row each.
-
-    Notebook 02 draws twice from one seeded generator: first on the cleaned names, then
-    on the standardized names. Both draws are repeated here, in the same case order, so
-    the second one keeps the same drugs.
-    """
-    rng = random.Random(seed)
-
-    def long_lists(names):
-        rows = pd.DataFrame({"CASE": np.asarray(case_ids), "DRUG": np.asarray(names)}).drop_duplicates()
-        size = rows.groupby("CASE")["DRUG"].transform("size")
-        return rows[size <= limit], rows[size > limit].sort_values(["CASE", "DRUG"]).groupby("CASE")["DRUG"]
-
-    for _, names in long_lists(cleaned_names)[1]:
-        rng.sample(names.tolist(), limit)
-    short, long = long_lists(standard_names)
-    kept = [(case, name) for case, names in long for name in rng.sample(names.tolist(), limit)]
-    kept = pd.concat([short, pd.DataFrame(kept, columns=["CASE", "DRUG"])])
-    return kept["CASE"].to_numpy(), kept["DRUG"].to_numpy()
-
-
+# ---------------------------------------------------------------------------
+# Case-by-drug table
+# ---------------------------------------------------------------------------
 def case_drug_matrix(case_ids, drug_case_ids, drug_names):
     """Sparse 0/1 table: one row per case, one column per drug. Returns (matrix, drug names)."""
     position = pd.Index(case_ids).get_indexer(drug_case_ids)
@@ -320,11 +274,6 @@ def pair_counts(x, y, min_cases=1):
 # ---------------------------------------------------------------------------
 # FDA label text
 # ---------------------------------------------------------------------------
-SALTS = ["HYDROCHLORIDE", "SODIUM", "PHOSPHATE", "SULFATE", "POTASSIUM", "BESYLATE",
-         "MALEATE", "FUMARATE", "MESYLATE", "ACETATE", "DISODIUM", "CALCIUM", "OXIDE", "CITRATE"]
-_SALT_RE = re.compile(r"\s+(" + "|".join(SALTS) + r")\s*$")
-_BIOSIMILAR_RE = re.compile(r"^(\S*(?:MAB|CEPT|STIM|ALFA|BETA|INSULIN \S+))-[A-Z]{4}$")
-
 # Label words that are also substance names but rarely mean a co-administered drug.
 NOT_DRUGS_IN_TEXT = {"WATER", "OXYGEN", "NITROGEN", "AIR", "GLUCOSE", "UREA", "CREATININE", "ALBUMIN",
                      "ALBUMIN HUMAN", "HUMAN", "POTASSIUM", "SODIUM", "CALCIUM", "CHLORIDE", "PROTEIN",
@@ -337,20 +286,34 @@ _NEGATED = re.compile(
     r"\bhad no\b[^.;]{0,40}\beffect", re.I)
 
 
-def base_name(name):
-    """Upper-case name without trailing salts or a biosimilar suffix."""
-    name = re.sub(r"\s+", " ", str(name).upper().strip())
-    previous = None
-    while previous != name:
-        previous = name
-        name = _SALT_RE.sub("", name).strip()
-    match = _BIOSIMILAR_RE.match(name)
-    return match.group(1) if match else name
+def ingredient_rules(notebook_02_path):
+    """Load notebook 02's rules for naming active ingredients, so they exist in one place.
+
+    Returns active_moiety (one ingredient: drops salts and biosimilar suffixes) and SYNONYMS.
+    """
+    wanted = {"SALT_WORDS", "KEEP", "SYNONYMS", "active_moiety"}
+    found = []
+    with open(notebook_02_path, encoding="utf-8") as f:
+        cells = json.load(f)["cells"]
+    for cell in cells:
+        source = "".join(cell["source"])
+        if cell["cell_type"] == "code" and "def active_moiety" in source:
+            for node in ast.parse(source).body:
+                name = getattr(node, "name", None) or getattr(getattr(node, "targets", [None])[0], "id", None)
+                if name in wanted:
+                    found.append(node)
+    scope = {"re": re}
+    exec(compile(ast.Module(body=found, type_ignores=[]), str(notebook_02_path), "exec"), scope)
+    if not wanted <= scope.keys():
+        raise ValueError("Ingredient naming rules not found in notebook 02")
+    return scope["active_moiety"], scope["SYNONYMS"]
 
 
-def split_components(name):
-    """Names of the ingredients in a combination product written with / or \\."""
-    return [base_name(p) for p in re.split(r"[/\\]", str(name)) if len(p.strip()) > 2]
+def sentences(text):
+    """(sentence, True if it only denies an interaction) for each sentence of a label section."""
+    protected = re.sub(r"\b(e\.g|i\.e|vs|approx|Fig|No)\.", lambda m: m.group(0)[:-1], text)
+    parts = re.split(r"(?<=[.;!?])\s+(?=[A-Z0-9\[(])", protected)
+    return [(part, bool(_NEGATED.search(part))) for part in parts]
 
 
 def drugs_in_text(text, vocabulary, longest=4):
@@ -359,9 +322,7 @@ def drugs_in_text(text, vocabulary, longest=4):
     Longer names win, so "INSULIN GLARGINE" is not also counted as "INSULIN".
     """
     found = {}
-    protected = re.sub(r"\b(e\.g|i\.e|vs|approx|Fig|No)\.", lambda m: m.group(0)[:-1], text)
-    for sentence in re.split(r"(?<=[.;!?])\s+(?=[A-Z0-9\[(])", protected):
-        negated = bool(_NEGATED.search(sentence))
+    for sentence, negated in sentences(text):
         words = re.findall(r"[A-Z0-9][A-Z0-9'-]*", sentence.upper())
         i = 0
         while i < len(words):
@@ -374,6 +335,61 @@ def drugs_in_text(text, vocabulary, longest=4):
                     break
             i += step
     return found
+
+
+# Drug classes that labels name instead of single drugs: pattern in the label text, and words
+# that identify the class in openFDA's own class fields.
+CLASS_PHRASES = [
+    (r"\banticoagulants?\b", ["VITAMIN K ANTAGONIST", "FACTOR XA INHIBITOR", "THROMBIN INHIBITOR", "HEPARIN", "ANTI-COAGULANT"]),
+    (r"\b(antiplatelets?|platelet (aggregation )?inhibitors?)\b", ["PLATELET AGGREGATION INHIBITOR", "P2Y12"]),
+    (r"\b(NSAIDs?|non-?steroidal anti-?inflammator(y|ies))\b", ["NONSTEROIDAL ANTI-INFLAMMATORY DRUG"]),
+    (r"\b(SSRIs?|selective serotonin reuptake inhibitors?)\b", ["SEROTONIN REUPTAKE INHIBITOR"]),
+    (r"\b(SNRIs?|serotonin (and|-) ?norepinephrine reuptake inhibitors?)\b", ["SEROTONIN AND NOREPINEPHRINE REUPTAKE INHIBITOR"]),
+    (r"\b(MAOIs?|monoamine oxidase inhibitors?)\b", ["MONOAMINE OXIDASE INHIBITOR"]),
+    (r"\b(TCAs|tricyclic antidepressants?)\b", ["TRICYCLIC ANTIDEPRESSANT"]),
+    (r"\b(opioids?|narcotic analgesics?)\b", ["OPIOID AGONIST"]),
+    (r"\bbenzodiazepines?\b", ["BENZODIAZEPINE"]),
+    (r"\bbarbiturates?\b", ["BARBITURATE"]),
+    (r"\b(gluco)?corticosteroids?\b", ["CORTICOSTEROID"]),
+    (r"\b(ACE|angiotensin.converting enzyme) inhibitors?\b", ["ANGIOTENSIN CONVERTING ENZYME INHIBITOR"]),
+    (r"\b(ARBs|angiotensin (II|2) (receptor )?(blockers?|antagonists?))\b", ["ANGIOTENSIN 2 RECEPTOR BLOCKER"]),
+    (r"\b(beta|\u03b2)[- ](adrenergic )?block(ers?|ing agents?)\b", ["BETA-ADRENERGIC BLOCKER"]),
+    (r"\bcalcium channel blockers?\b", ["CALCIUM CHANNEL BLOCKER"]),
+    (r"\b(statins?|HMG-CoA reductase inhibitors?)\b", ["HMG-COA REDUCTASE INHIBITOR"]),
+    (r"\bloop diuretics?\b", ["LOOP DIURETIC"]),
+    (r"\bthiazides?\b", ["THIAZIDE"]),
+    (r"\bdiuretics?\b", ["LOOP DIURETIC", "THIAZIDE", "POTASSIUM-SPARING DIURETIC", "ALDOSTERONE ANTAGONIST"]),
+    (r"\b(PPIs?|proton pump inhibitors?)\b", ["PROTON PUMP INHIBITOR"]),
+    (r"\bH ?2[- ](receptor )?(blockers?|antagonists?)\b", ["HISTAMINE-2 RECEPTOR ANTAGONIST"]),
+    (r"\bsulfonylureas?\b", ["SULFONYLUREA"]),
+    (r"\bmacrolides?\b", ["MACROLIDE ANTIMICROBIAL"]),
+    (r"\b(fluoro)?quinolones?\b", ["QUINOLONE ANTIMICROBIAL"]),
+    (r"\bazole antifungals?\b", ["AZOLE ANTIFUNGAL"]),
+    (r"\btriptans?\b", ["SEROTONIN-1B AND SEROTONIN-1D RECEPTOR AGONIST"]),
+    (r"\b(P-?gp|P-glycoprotein)[^.;]{0,30}\binhibitors?\b", ["P-GLYCOPROTEIN INHIBITORS"]),
+    (r"\b(P-?gp|P-glycoprotein)[^.;]{0,30}\binducers?\b", ["P-GLYCOPROTEIN INDUCERS"]),
+]
+for _enzyme, _pattern in [("3A4", "3A4?"), ("2D6", "2D6"), ("2C9", "2C9"), ("2C19", "2C19"), ("2C8", "2C8"),
+                          ("1A2", "1A2"), ("2B6", "2B6")]:
+    for _word, _class in [("inhibitors?", "INHIBITORS"), ("inducers?", "INDUCERS")]:
+        _names = [f"CYTOCHROME P450 {_enzyme} {_class}"] + ([f"CYTOCHROME P450 3A {_class}"] if _enzyme == "3A4" else [])
+        CLASS_PHRASES.append((rf"\bCYP ?(450 ?)?{_pattern}\b[^.;]{{0,30}}\b{_word}", _names))
+CLASS_PHRASES = [(re.compile(p, re.I), names) for p, names in CLASS_PHRASES]
+
+
+def classes_in_text(text):
+    """Positions in CLASS_PHRASES of the drug classes named in at least one sentence that is not a denial."""
+    found = set()
+    for sentence, negated in sentences(text):
+        if not negated:
+            found.update(k for k, (pattern, _) in enumerate(CLASS_PHRASES) if pattern.search(sentence))
+    return found
+
+
+def class_members(ingredient_classes):
+    """Ingredients that belong to each entry of CLASS_PHRASES, from openFDA class names."""
+    return [{i for i, classes in ingredient_classes.items() if any(n in c for n in names for c in classes)}
+            for _, names in CLASS_PHRASES]
 
 
 def wilson_ci(k, n):
