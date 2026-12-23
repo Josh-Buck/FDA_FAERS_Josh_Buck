@@ -147,21 +147,24 @@ network/            Gephi files, in the same layout
 ```
 git lfs install
 git clone https://github.com/Josh-Buck/FDA_FAERS_Josh_Buck.git
-pip install pandas numpy scikit-learn scipy statsmodels matplotlib seaborn networkx requests jupyter pytest
+cd FDA_FAERS_Josh_Buck
+pip install -r requirements.txt
 ```
 
-Git LFS is needed for the saved RxNorm drug names. Without it, two files arrive as short placeholders. The exact package versions used are in [DATA_PROVENANCE.md](DATA_PROVENANCE.md).
+[Git LFS](https://git-lfs.com/) is needed for the saved RxNorm drug names. Without it, two files arrive as short placeholders. [requirements.txt](requirements.txt) lists the tested package versions, which need Python 3.12 or newer.
 
 1. Download the FAERS ASCII files for 2025 and 2024 from the FDA link above. Unzip each quarter into its own folder, named `faers_ascii_2025q1` and so on. Each folder must contain `ASCII/` and `Deleted/`.
 2. Set the environment variable `FAERS_RAW_DIR` to the folder that holds them.
 3. Run notebooks 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13.
-4. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison.
+4. Run 06, 07, 08, 09, 10, 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison.
 5. With a DrugBank license, set the environment variable `DRUGBANK_XML` to the DrugBank XML file. Then run 04, and run 14 for both versions.
 6. Run 21, 16, 17, 18, 19 and 22, in that order.
 7. Run 02 with `FAERS_YEAR=2024`, then 23.
 8. Run 20, which builds the comparison tables from all of the above.
 
-Random steps use fixed seeds, and API responses are cached.
+Without steps 1 and 5, this takes about 30 minutes on a computer with 4 cores and 16 GB of memory. Notebook 18 also downloads about 2 GB of drug labels the first time.
+
+Random steps use fixed seeds, and the drug name and class lookups are saved here. A clean rebuild from the raw files gave the same main results ([DATA_PROVENANCE.md](DATA_PROVENANCE.md), section 3).
 
 ## Methods in short
 

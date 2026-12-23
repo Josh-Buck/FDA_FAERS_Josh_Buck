@@ -1,0 +1,12 @@
+# Packages for the analysis, with the versions of the last clean test (December 2026, Python 3.13).
+jupyter==1.1.1
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+pandas==3.1.2
+pytest==9.2.0
+requests==2.34.2
+scikit-learn==1.10.0
+scipy==1.18.1
+seaborn==0.13.2
+statsmodels==0.15.0

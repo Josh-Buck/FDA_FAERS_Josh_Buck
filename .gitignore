@@ -55,6 +55,7 @@ presentations/
 
 # Keep the environment lock file tracked (the *.txt rule above is only for raw FAERS files)
 !requirements-lock.txt
+!requirements.txt
 # Large case-level table, rebuilt by notebook 02
 data/intermediate/FAERS_CASE_DRUGS.csv
 data/intermediate/FAERS_ALL_CASE_DRUGS.csv

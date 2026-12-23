@@ -1,15 +1,13 @@
-# Data Provenance and Regeneration Plan
+# Data sources and how to rebuild the results
 
-Purpose: ensure the analysis can be regenerated on request (for example, if a reviewer asks us to
-reproduce results months or a year from now). This documents what to preserve, what can be
-re-obtained, and how to rebuild the pipeline end to end.
+This file lists where the data came from, what must be kept, and how to rebuild every result.
 
 ## 1. Raw data sources
 
 | Source | Where | Re-obtainable? | Action |
 |---|---|---|---|
-| FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR`. Q1, Q3 and Q4 downloaded 3 February 2026; Q2 by October 2025 | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
-| DrugBank full database XML | Kept locally | Only with a license | Keep your licensed copy; do NOT commit or redistribute. The file header reads version 5.1, exported 4 January 2026 |
+| FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR`. Q1, Q3 and Q4 downloaded 3 February 2026; Q2 by October 2025 | Yes, public FDA portal | Keep the 4 quarterly zips, in case FDA revises a quarter |
+| DrugBank full database XML | Kept locally | Only with a license | Do not commit or redistribute. The file header reads version 5.1, exported 4 January 2026 |
 
 FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
 
@@ -24,16 +22,17 @@ Downloaded from the portal above on 23 December 2026, for notebook 23 only. 2024
 | Q3 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q3.zip | 66,785,004 | 30 Oct 2024 | c13ce123e26e12d1 |
 | Q4 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q4.zip | 68,830,688 | 28 Jan 2025 | 3866a1ccc5b08fcb |
 
-## 2. Reproducibility anchors (CRITICAL: not identically re-obtainable, must preserve)
+## 2. What must not change
 
-- **`random.seed(42)`** in notebook 02 makes the 20-drug down-sampling and pair extraction deterministic. Do not change it.
-- **RxNorm cache** `data/cache/rxnorm_mapping_cache.json` (64,552 cached API results). The RxNav API evolves over time, so a fresh run a year from now could return different mappings. This cache freezes the exact mappings used. PRESERVE IT. Same for the **ATC cache** `data/cache/atc_mapping_cache.json`.
-- If the caches are lost, the drug-name standardization (and therefore pair counts and every downstream number) may shift slightly.
+- **`random.seed(42)`** in notebook 02 fixes the random draw of 20 drugs for cases that list more. Do not change it.
+- **RxNorm cache** `data/cache/rxnorm_mapping_cache.json` (64,552 saved answers) and **ATC cache** `data/cache/atc_mapping_cache.json`. The online services change over time, so a new lookup could give other names or classes. Do not delete these files. Without them, the drug names and every number after them may shift slightly.
+- **FDA label files** for notebook 18 are downloaded from openFDA, which updates them every week. A later run can give slightly different label results.
 
 ## 3. Environment
 
-- Python 3.9.6; pandas 2.3.3, numpy 2.0.2, scikit-learn 1.6.1, scipy 1.13.1, statsmodels, networkx, matplotlib, seaborn.
-- A frozen lock file `requirements-lock.txt` (158 packages, generated 2026-06-04) is committed to the repo so the exact versions are recoverable.
+- `requirements.txt` lists the packages with the versions of the last clean test, on Python 3.13.
+- Notebooks 04 and 14 were run with Python 3.9 and older package versions, on the computer that holds the DrugBank file.
+- **Clean test, 23 December 2026:** the project was downloaded again and rebuilt from the raw FDA files with these packages, following section 4 except notebooks 04 and 14. All counts, signals and odds ratios of the main results matched the saved files, with tiny rounding differences. The only other changes come from ties. Drugs with equal counts can swap places in hub lists, and two checks in notebook 22 can leave out a different manufacturer or patient profile when two are equally common. No check result changed.
 
 ## 4. Pipeline order to regenerate
 
@@ -61,17 +60,11 @@ If a regeneration matches these, it reproduced correctly:
 
 The results before the December 2026 corrections (226,153 pairs, 52,203 signals, 5,433 high-confidence) are kept on the branch `pre-rerun-2026-12-23`. `results/FAERS_BEFORE_AND_AFTER.csv` compares the two.
 
-## 7. Backup status and checklist
+## 7. What is in this repository and what is not
 
-**Already backed up on GitHub (tracked in git, pushed to the remote):**
-- `data/cache/` (RxNorm + ATC caches) - the irreplaceable reproducibility anchor; both files are tracked
-- `data/signals/`, `results/`, `figures/`, `network/`
-- small intermediates: `FAERS_OUTCOME_FLAGS.csv`, `rxnorm_drug_mapping.csv`, `FAERS_INGREDIENT_MAPPING.csv`, `atc_class_summary.csv`
-- notebooks, README, `DATA_PROVENANCE.md`, `requirements-lock.txt`
-- the `v1-original-outputs` git tag is a pre-reorganization snapshot
+**Included:** the saved lookups in `data/cache/`, the signal files, all result tables, figures and network files, and the small intermediate files. The tag `v1-original-outputs` marks an early version.
 
-**Local-only, must be copied off-machine manually (external drive + cloud):**
-- [ ] FAERS Q1-Q4 2025 raw zips (also re-downloadable from the FDA portal)
-- [ ] DrugBank full database XML (licensed; keep private, do not commit)
-- [ ] Large intermediates (listed in `.gitignore`): regenerable from the raw files and caches with notebook 02 and, for the list of repeated patients, notebook 21
-- [ ] `data/validated/` (pair-level DrugBank results from notebook 04): keep private, do not commit
+**Not included:**
+- FAERS raw files. Download them from the FDA portal (section 1).
+- Large case-level files, listed in `.gitignore`. Notebook 02 rebuilds them, and notebook 21 rebuilds the list of repeated patients.
+- The DrugBank XML file, the reference table made from it, and `data/validated/`, which shows which pairs DrugBank lists. DrugBank is licensed and may not be redistributed.
