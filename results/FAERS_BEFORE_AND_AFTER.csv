@@ -30,10 +30,10 @@ Network,Largest hubs (number of partners),"Acetaminophen 260, Furosemide 230, Pa
 Network,"Class network: classes, links","26, 74","31, 352","30, 218","Now built from every high-confidence signal, not the top 200"
 Network,Classes in the most signals,"Immunosuppressant 102, Alimentary/Metabolism 47, Corticosteroid 32","Alimentary/Metabolism 1243, Cardiovascular (Other) 922, Analgesic/Opioid 609","Cardiovascular (Other) 234, Alimentary/Metabolism 213, Antibacterial 204",
 Network,Signals with an immunosuppressant,102 (ranked 1st),172 (ranked 16),57 (ranked 12),
-DrugBank,Sensitivity,0.285 or 0.534,pending,pending,
-DrugBank,Specificity,0.568,pending,pending,Old value left out pairs with an odds ratio of 1 to 2
-DrugBank,PPV,0.220,pending,pending,Compare with the share of checkable pairs that are listed
-DrugBank,NPV,0.842,pending,pending,
-DrugBank,Share of checkable pairs that are listed,not reported,pending,pending,
-DrugBank,AUC of the odds ratio,0.514,pending,pending,0.5 means no information
-DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,pending,pending,1 means no more often listed than other pairs
+DrugBank,Sensitivity,0.285 or 0.534,0.228,0.033,
+DrugBank,Specificity,0.568,0.785,0.976,Old value left out pairs with an odds ratio of 1 to 2
+DrugBank,PPV,0.220,0.505,0.567,Compare with the share of checkable pairs that are listed
+DrugBank,NPV,0.842,0.515,0.513,
+DrugBank,Share of checkable pairs that are listed,not reported,0.489,0.489,
+DrugBank,AUC of the odds ratio,0.514,0.492,0.507,0.5 means no information
+DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,1.09,1.26,1 means no more often listed than other pairs

@@ -75,7 +75,7 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 - **What repeats:** signals with more reports repeat more often. Signals with larger odds ratios do not.
 - **Drug classes:** pairs within one class and across classes do not clearly differ in how often they repeat.
 - **Hubs:** Oxygen, treprostinil, vancomycin and piperacillin/tazobactam have the most adjusted signals. These are mostly drugs for very sick patients, so illness still plays a part. Oxygen and treprostinil lead only in reports from the United States.
-- **DrugBank:** the comparison is being rerun on the corrected data and will be added here.
+- **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.507, 95% interval 0.491 to 0.522; 0.5 is no information). High-confidence signals are listed a little more often than other pairs with a similar number of reports (62.2% against 57.1%). A pair that is not listed is not evidence of a new interaction.
 
 ## Repository structure
 
