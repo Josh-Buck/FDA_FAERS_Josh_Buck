@@ -8,7 +8,7 @@ re-obtained, and how to rebuild the pipeline end to end.
 
 | Source | Where | Re-obtainable? | Action |
 |---|---|---|---|
-| FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR` | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
+| FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR`. Q1, Q3 and Q4 downloaded 3 February 2026; Q2 by October 2025 | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
 | DrugBank 6.0 XML | Kept locally | Only with a license | Keep your licensed copy; do NOT commit or redistribute. Record the release (DrugBank 6.0, 2024) |
 
 FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
@@ -50,10 +50,12 @@ Only notebook 02 needs the raw FAERS files, including FDA's deleted-case lists.
 
 If a regeneration matches these, it reproduced correctly:
 - 1,617,444 reports -> 1,469,305 latest reports per case -> 1,465,808 after removing cases deleted by FDA
-- 820,383 cases with an outcome code -> 778,138 after removing repeated reports
-- 111,991 pairs tested
-- Adjusted: 3,084 signals, 1,066 high-confidence
-- Unadjusted: 24,114 signals, 4,430 high-confidence
+- 820,383 cases with an outcome code -> 778,260 after removing repeated reports -> 746,134 after removing copies of one patient reported by several companies
+- 106,970 pairs tested
+- Adjusted: 2,676 signals, 968 high-confidence
+- Unadjusted: 23,875 signals, 4,239 high-confidence
+- Above the product of the single-drug effects: 237 of the 968, of which 100 are robust
+- 2024 test: 641,743 cases; 44 of 98 robust pairs above the product again
 
 ## 6. Earlier version
 
