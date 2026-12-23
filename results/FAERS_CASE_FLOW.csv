@@ -5,4 +5,5 @@ After removing cases deleted by FDA,1465808
 With at least one outcome code,820383
 After removing exact repeats,798242
 After removing near-identical long reports,791078
-With two or more drugs,385895
+After removing same-patient reports with 6 to 20 drugs,778138
+With two or more drugs,372955

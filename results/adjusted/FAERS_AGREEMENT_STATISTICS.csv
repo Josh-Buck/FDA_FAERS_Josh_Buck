@@ -1,0 +1,15 @@
+PAIRS,N,STATISTIC,VALUE,CI_LOW,CI_HIGH
+All pairs tested in both halves,51379,AGREEMENT_PCT,96.9365,96.3207,97.4801
+All pairs tested in both halves,51379,CHANCE_AGREEMENT_PCT,95.419,94.2712,96.3406
+All pairs tested in both halves,51379,KAPPA,0.3313,0.2722,0.3881
+All pairs tested in both halves,51379,LOG_ROR_PEARSON,0.4817,0.4491,0.5144
+All pairs tested in both halves,51379,SPEARMAN,0.4546,0.4249,0.484
+Without odds ratios of 1.8 to 2.2 in either half,45229,AGREEMENT_PCT,97.5547,97.0076,98.0184
+Without odds ratios of 1.8 to 2.2 in either half,45229,CHANCE_AGREEMENT_PCT,96.2181,95.2998,97.0317
+Without odds ratios of 1.8 to 2.2 in either half,45229,KAPPA,0.3534,0.2813,0.4166
+Without odds ratios of 1.8 to 2.2 in either half,45229,LOG_ROR_PEARSON,0.4898,0.4587,0.5193
+Without odds ratios of 1.8 to 2.2 in either half,45229,SPEARMAN,0.4502,0.4218,0.4773
+Full-year signals,2883,LOG_ROR_PEARSON,0.2137,0.1252,0.3064
+Full-year signals,2883,SPEARMAN,0.0928,0.0262,0.1651
+Full-year high-confidence signals,1063,LOG_ROR_PEARSON,-0.1962,-0.3201,-0.0673
+Full-year high-confidence signals,1063,SPEARMAN,-0.2546,-0.3602,-0.1472

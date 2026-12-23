@@ -1,5 +1,0 @@
-CHECK,VALUE
-Spearman: degree with number of eligible partners,0.817
-Spearman: weighted with unweighted betweenness,0.87
-Top 20 by betweenness shared with unweighted version,15.0
-"Share of eligible pairs that are high-confidence, all drugs in the network (%)",35.062

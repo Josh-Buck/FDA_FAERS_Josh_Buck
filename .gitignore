@@ -57,3 +57,5 @@ presentations/
 !requirements-lock.txt
 # Large case-level table, rebuilt by notebook 02
 data/intermediate/FAERS_CASE_DRUGS.csv
+data/intermediate/FAERS_ALL_CASE_DRUGS.csv
+data/intermediate/FAERS_ALL_CASES.csv
