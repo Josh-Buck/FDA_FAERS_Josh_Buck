@@ -78,7 +78,7 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 - **Hubs:** Oxygen, treprostinil, vancomycin and piperacillin/tazobactam have the most adjusted signals. These are mostly drugs for very sick patients, so illness still plays a part. Oxygen and treprostinil lead only in reports from the United States.
 - **What an adjusted signal does not show:** in made-up data where each drug has its own effect and no pair has a combined effect, the same rule still finds 987 to 1,128 high-confidence signals and many of the same hubs. An adjusted signal or a hub is therefore not evidence of an interaction.
 - **Repeated patients:** under a stricter rule for finding one patient reported several times, 794 of the 1,066 high-confidence signals hold. The top hubs do not change.
-- **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.507, 95% interval 0.491 to 0.522; 0.5 is no information). High-confidence signals are listed a little more often than other pairs with a similar number of reports (62.2% against 57.1%). A pair that is not listed is not evidence of a new interaction.
+- **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.506, 95% interval 0.491 to 0.521; 0.5 is no information). High-confidence signals are not clearly more likely to be listed than other pairs with a similar number of reports (62.2% against 57.1%; odds ratio 1.26, 95% interval 0.88 to 1.77). A pair that is not listed is not evidence of a new interaction.
 
 ## Repository structure
 
