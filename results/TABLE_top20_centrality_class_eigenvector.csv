@@ -1,21 +1,21 @@
-class,degree,eigenvector_centrality,num_drugs
-Immunosuppressant,13,0.567,27
-Alimentary/Metabolism,15,0.401,14
-Respiratory (Other),10,0.327,4
-Corticosteroid,11,0.313,7
-Anti-inflammatory (NSAID),9,0.313,6
-Musculoskeletal (Other),8,0.263,4
-Analgesic/Opioid,13,0.221,9
-Antineoplastic,11,0.168,8
-Antibacterial,7,0.143,8
-Dermatological,7,0.134,2
-RAAS Inhibitor,7,0.112,4
-Psycholeptic,6,0.092,8
-Antiparasitic,5,0.072,2
-Blood (Other),4,0.04,2
-Cardiovascular (Other),4,0.026,4
-Anti-infective (Other),2,0.024,2
-Antidiabetic,2,0.018,2
-Antithrombotic,3,0.016,3
-Psychoanaleptic,1,0.013,1
-Antiviral,1,0.011,2
+class,degree,eigenvector_centrality,NUM_DRUGS,FREQ,PCT_OF_ELIGIBLE
+Alimentary/Metabolism,29,0.515,62,1337,34.82
+Cardiovascular (Other),30,0.412,40,961,53.04
+Analgesic/Opioid,29,0.313,19,649,36.4
+Psycholeptic,26,0.263,32,613,45.85
+Antithrombotic,28,0.249,13,481,46.74
+Antibacterial,27,0.226,30,578,56.89
+Antidiabetic,24,0.203,22,406,39.49
+Antineoplastic,25,0.189,56,444,27.14
+Corticosteroid,28,0.18,9,388,31.78
+Psychoanaleptic,24,0.175,21,346,24.86
+Blood (Other),29,0.161,23,307,35.13
+Anti-asthmatic,25,0.139,23,268,20.3
+Beta Blocker,26,0.135,6,242,35.38
+Musculoskeletal (Other),28,0.105,13,215,31.48
+Lipid Modifying,25,0.1,9,189,20.37
+RAAS Inhibitor,23,0.096,14,179,22.89
+Genitourinary,24,0.087,9,149,31.24
+Antiepileptic,24,0.085,12,171,29.74
+Respiratory (Other),24,0.084,22,160,22.76
+Immunosuppressant,28,0.082,29,204,16.28

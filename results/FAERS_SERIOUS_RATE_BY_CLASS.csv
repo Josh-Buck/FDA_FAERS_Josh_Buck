@@ -1,0 +1,32 @@
+CLASS,CASES,PCT_SERIOUS
+Immunosuppressant,185750,42.25
+Sensory,6980,46.75
+Dermatological,21163,47.63
+Antiparasitic,8871,51.1
+Genitourinary,34530,51.56
+Antineoplastic/Immuno (Other),28216,51.79
+Antineoplastic,184941,52.33
+Corticosteroid,83596,52.94
+Hormonal,31832,53.87
+Anti-asthmatic,50432,54.1
+Antidiabetic,75844,54.11
+Lipid Modifying,57875,54.43
+Anti-inflammatory (NSAID),28506,54.87
+Respiratory (Other),36463,54.95
+Antiviral,21544,55.41
+Alimentary/Metabolism,120399,55.49
+Psychoanaleptic,71799,55.5
+Musculoskeletal (Other),38465,56.14
+Antiepileptic,35266,57.29
+Anti-infective (Other),28980,57.38
+RAAS Inhibitor,47045,57.72
+Analgesic/Opioid,86578,58.86
+Blood (Other),49028,60.11
+Beta Blocker,38033,60.88
+Psycholeptic,71503,61.33
+Antibacterial,54470,61.44
+Antithrombotic,61698,61.55
+Nervous System (Other),28248,61.87
+Anesthetic,12782,61.95
+Cardiovascular (Other),78924,63.05
+Various,15557,66.61
