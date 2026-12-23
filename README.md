@@ -92,8 +92,8 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 
 **Pairs with a combined effect above expected**
 
-- **Main result:** of the 968 adjusted high-confidence signals, 237 are above what the two drugs would predict separately, 676 show no clear difference, and 55 are below. In made-up data where each drug acts alone, 14 to 38 pass the same test.
-- **Robust pairs:** 100 of the 237 also hold without adjustment, without reports of more than 20 drugs, and under a stricter rule for repeated patients. In the made-up data, 3 to 12 do. These 100 are the best candidates for a combined effect. Many are standard treatment combinations that need a clinical look.
+- **Main result:** of the 968 adjusted high-confidence signals, 237 are above what the two drugs would predict separately, 676 show no clear difference, and 55 are below. In made-up data where each drug acts alone, 14 to 38 pass the same test. That range covers two separately written versions of the test; the notebooks alone give 14 to 32.
+- **Robust pairs:** 100 of the 237 also hold without adjustment, without reports of more than 20 drugs, and under a stricter rule for repeated patients. In the made-up data, 3 to 12 do (3 to 10 in the notebooks alone). These 100 are the best candidates for a combined effect. Many are standard treatment combinations that need a clinical look.
 - **Other explanations:** all 100 robust pairs hold after adjusting for the reason for treatment, 98 without their most common manufacturer, and 78 without their most common country. Counting only drugs the reporter suspected, 63 hold. All of the checks in notebook 22 together leave 43.
 - **Another year:** in 2024 reports, kept fully separate, 44 of the 98 robust pairs that could be tested are above expected again (45%), against 3.3% of other pairs. Leaving out 2024 patients who look like a 2025 patient gives 36 of 98 (37%) against 2.8%. The typical effect is smaller in 2024 (1.8 against 2.7), as expected for pairs chosen because they were high.
 - **What the test can miss:** it finds a planted twofold effect 47% of the time and a threefold effect 84% of the time. A pair that is not on the list has not been shown to be safe.
@@ -156,7 +156,7 @@ Git LFS is needed for the saved RxNorm drug names. Without it, two files arrive 
 2. Set the environment variable `FAERS_RAW_DIR` to the folder that holds them.
 3. Run notebooks 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13.
 4. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison.
-5. With a DrugBank license, run 04, and run 14 for both versions.
+5. With a DrugBank license, set the environment variable `DRUGBANK_XML` to the DrugBank XML file. Then run 04, and run 14 for both versions.
 6. Run 21, 16, 17, 18, 19 and 22, in that order.
 7. Run 02 with `FAERS_YEAR=2024`, then 23.
 8. Run 20, which builds the comparison tables from all of the above.
