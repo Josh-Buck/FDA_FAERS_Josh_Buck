@@ -1,0 +1,9 @@
+CASES_2024,PAIRS_2025,PAIRS,TESTABLE,APPEAR_AGAIN,APPEAR_AGAIN_PCT,OR_ABOVE_1_AND_P_BELOW_0.05,OR_ABOVE_1_PCT,BELOW_THE_PRODUCT,MEDIAN_OR_2025,MEDIAN_OR_2024
+All 2024 cases,Robust pairs,100,98,44,44.898,63,91.837,1,2.665,1.828
+All 2024 cases,High-confidence pairs above the product,237,235,99,42.128,140,87.234,1,2.487,1.731
+All 2024 cases,"High-confidence pairs, no clear difference",676,671,30,4.471,89,51.267,42,1.21,1.017
+All 2024 cases,Base rate: other pairs with 100+ cases in both years,12330,8819,292,3.311,956,44.484,853,0.955,0.961
+Without look-alike patients,Robust pairs,100,98,36,36.735,60,88.776,1,2.665,1.75
+Without look-alike patients,High-confidence pairs above the product,237,235,72,30.638,128,84.681,1,2.487,1.655
+Without look-alike patients,"High-confidence pairs, no clear difference",676,671,22,3.279,82,50.373,38,1.21,1.003
+Without look-alike patients,Base rate: other pairs with 100+ cases in both years,12330,8098,224,2.766,840,44.11,770,0.955,0.959
