@@ -85,7 +85,7 @@ data/
   raw/              Drug class table (the DrugBank reference is not included)
   intermediate/     Outcome flags and name tables (large files are not included)
   signals/          Odds ratios and signals, unadjusted and ADJUSTED
-  validated/        Priority signals compared with DrugBank
+  validated/        Priority signals compared with DrugBank (made by notebook 04, not included)
   cache/            RxNorm and ATC lookups (do not delete)
 results/            Tables shared by both versions; adjusted/ and unadjusted/ for the rest
 figures/thesis/     Figures, in the same layout

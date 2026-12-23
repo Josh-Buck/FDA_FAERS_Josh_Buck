@@ -59,3 +59,6 @@ presentations/
 data/intermediate/FAERS_CASE_DRUGS.csv
 data/intermediate/FAERS_ALL_CASE_DRUGS.csv
 data/intermediate/FAERS_ALL_CASES.csv
+
+# Pairs marked as listed or not listed in DrugBank (licensed): local only
+data/validated/
