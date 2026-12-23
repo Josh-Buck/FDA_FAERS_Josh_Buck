@@ -22,6 +22,53 @@ flowchart TD
     G -->|"notebook 14"| K["AUC optimization experiments"]
 ```
 
+## How the Notebooks Connect
+
+Run the notebooks from top to bottom. Each arrow points to a notebook that needs the results of the one above it. Some notebooks also read earlier results directly, and the table lists those main inputs.
+
+```mermaid
+flowchart TD
+    FAERS[("FDA FAERS<br/>2025 reports")] --> N02
+    RX[("RxNorm<br/>drug names")] --> N02
+    N02["<b>02</b> Cases and drug pairs"] --> N03["<b>03</b> Odds ratios and signals"]
+    DB[("DrugBank<br/>licensed")] --> N04
+    ATC[("ATC<br/>drug classes")] --> N05
+    N03 --> N04["<b>04</b> Priority signals and DrugBank check"]
+    N03 --> N05["<b>05</b> Drug classes"]
+    N04 --> N06["<b>06</b> Half-year stability"]
+    N05 --> N06
+    N04 --> N10["<b>10</b> Paper figures"]
+    N05 --> N10
+    N05 --> N11["<b>11</b> Drug and class networks"]
+    N11 --> N13["<b>13</b> Network centrality"]
+    N06 --> N07["<b>07</b> Stability of the main signals"]
+    N06 --> N14["<b>14</b> AUC experiments"]
+    N07 --> N08["<b>08</b> Validation and mixed model"]
+    N07 --> N09["<b>09</b> Agreement statistics"]
+
+    classDef source fill:#e3ecf0,stroke:#2e6f8e,color:#121212
+    classDef core fill:#2e6f8e,stroke:#1d4a60,color:#ffffff
+    class FAERS,RX,DB,ATC source
+    class N02,N03 core
+```
+
+| Notebook | Question it answers | Main inputs | Main outputs |
+|---|---|---|---|
+| [02](notebooks/02_ddi_data_preparation.ipynb) | Which patient reports and drug pairs are analyzed? | FAERS files, RxNorm | `FAERS_OUTCOME_FLAGS`, `FAERS_DRUG_PAIRS_RXNORM` (too large to include here) |
+| [03](notebooks/03_ror_signal_detection.ipynb) | Which pairs are reported with more serious outcomes than expected? | 02 | `FAERS_DDI_ROR_ALL`, `FAERS_DDI_SIGNALS`, `FAERS_DDI_SIGNALS_HIGH_CONFIDENCE` |
+| [04](notebooks/04_signal_prioritization_validation.ipynb) | Which top signals are already known interactions? | 03, DrugBank | `FAERS_DDI_PRIORITY_LIST`, `FAERS_DDI_VALIDATED`, `FAERS_DDI_NOVEL_CLEANED` |
+| [05](notebooks/05_atc_classification.ipynb) | Which therapeutic class does each drug belong to? | 03, ATC | `drug_atc_mapping`, `atc_class_summary` |
+| [06](notebooks/06_final_analysis.ipynb) | Do signals from the first half of the year appear again in the second? | 02 to 05 | `FAERS_TEMPORAL_STABILITY` |
+| [07](notebooks/07_corrections_fdr_fix.ipynb) | How stable are the main signals after FDR correction? | 03 to 06 | `FAERS_TEMPORAL_STABILITY_CORRECTED`, figures 5 and 6 |
+| [08](notebooks/08_corrections_classes_validation.ipynb) | Do signals agree with DrugBank, and does drug class matter? | 03 to 07 | `FAERS_VALIDATION_METRICS`, `FAERS_MIXED_EFFECTS_RESULTS` |
+| [09](notebooks/09_corrections_statistical_tests.ipynb) | How strong is the agreement, with confidence intervals? | 03 to 07 | Results in the notebook |
+| [10](notebooks/10_figures.ipynb) | What do the main patterns look like? | 03 to 05 | Figures 1 to 4 |
+| [11](notebooks/11_network_class_level.ipynb) | How do drugs and classes link together? | 03, 05 | Gephi files in `network/` |
+| [13](notebooks/13_network_centrality.ipynb) | Which drugs and classes are the most connected? | 11 | `FAERS_DRUG_CENTRALITY`, `FAERS_CLASS_CENTRALITY` |
+| [14](notebooks/14_auc_optimization.ipynb) | Can the odds ratio rank known interactions better? | 03, 04, 06 | `FAERS_AUC_OPTIMIZATION_SUMMARY` |
+
+Notebook 12 is an earlier version of the drug network in notebook 11. Skip it, because it overwrites files from notebook 11.
+
 ## Key Results
 
 - 1,469,305 deduplicated patient reports across Q1-Q4 2025; 823,213 with outcome data (50.8% serious)
