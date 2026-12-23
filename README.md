@@ -64,6 +64,7 @@ flowchart TD
 | [15](notebooks/15_seriousness_label_verification.ipynb) | What do the FDA seriousness labels mean? |
 | [19](notebooks/19_sensitivity_checks.ipynb) | Do the results depend on the choices made? |
 | [20](notebooks/20_adjusted_vs_unadjusted.ipynb) | How do the two versions differ? |
+| [21](notebooks/21_single_drug_and_repeat_checks.ipynb) | Could single drugs or repeated patients explain the signals? |
 
 Notebook 12 is an old version of notebook 11. Do not run it.
 
@@ -71,10 +72,12 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 
 - **Cases:** 1,465,808 unique cases, of which 778,138 have an outcome code and remain after repeated reports are removed. 50.0% have a specified serious outcome (death, life-threatening, hospitalization, disability, congenital anomaly, required intervention). The others have only "other medically important" events, so both groups are serious reports.
 - **Signals:** 111,991 drug pairs tested; 3,084 adjusted signals (2.8%) and 1,066 high-confidence signals. Unadjusted: 24,114 and 4,430.
-- **Repeating within the year:** 36.7% of adjusted first-half signals are signals again in the second half (95% interval 28.9 to 44.4), against 2.5% of all pairs. Unadjusted: 55.0% against 21.8%.
+- **Repeating within the year:** 36.7% of adjusted first-half signals are signals again in the second half (95% interval 28.9 to 44.3), against 2.5% of all pairs. Unadjusted: 55.0% against 21.8%.
 - **What repeats:** signals with more reports repeat more often. Signals with larger odds ratios do not.
 - **Drug classes:** pairs within one class and across classes do not clearly differ in how often they repeat.
 - **Hubs:** Oxygen, treprostinil, vancomycin and piperacillin/tazobactam have the most adjusted signals. These are mostly drugs for very sick patients, so illness still plays a part. Oxygen and treprostinil lead only in reports from the United States.
+- **What an adjusted signal does not show:** in made-up data where each drug has its own effect and no pair has a combined effect, the same rule still finds 987 to 1,128 high-confidence signals and many of the same hubs. An adjusted signal or a hub is therefore not evidence of an interaction.
+- **Repeated patients:** under a stricter rule for finding one patient reported several times, 794 of the 1,066 high-confidence signals hold. The top hubs do not change.
 - **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.507, 95% interval 0.491 to 0.522; 0.5 is no information). High-confidence signals are listed a little more often than other pairs with a similar number of reports (62.2% against 57.1%). A pair that is not listed is not evidence of a new interaction.
 
 ## Repository structure

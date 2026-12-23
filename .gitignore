@@ -62,3 +62,4 @@ data/intermediate/FAERS_ALL_CASES.csv
 
 # Pairs marked as listed or not listed in DrugBank (licensed): local only
 data/validated/
+data/intermediate/FAERS_STRICT_REPEAT_CASES.csv
