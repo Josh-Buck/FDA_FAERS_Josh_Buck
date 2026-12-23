@@ -1,32 +1,32 @@
 CLASS,ELIGIBLE_PAIRS,SIGNALS_ADJUSTED,PCT_ADJUSTED,SIGNALS_UNADJUSTED,PCT_UNADJUSTED
-Cardiovascular (Other),1707,234,13.71,922,54.01
-Alimentary/Metabolism,3625,213,5.88,1243,34.29
-Antibacterial,897,204,22.74,508,56.63
-Psycholeptic,1222,139,11.37,515,42.14
-Analgesic/Opioid,1656,139,8.39,609,36.78
-Antineoplastic,1443,129,8.94,376,26.06
-Various,172,81,47.09,137,79.65
-Corticosteroid,1126,80,7.1,368,32.68
-Psychoanaleptic,1280,77,6.02,272,21.25
-Blood (Other),823,66,8.02,304,36.94
-Antithrombotic,968,63,6.51,472,48.76
-Immunosuppressant,1133,57,5.03,172,15.18
-Anti-inflammatory (NSAID),504,48,9.52,105,20.83
-Anti-infective (Other),343,45,13.12,133,38.78
-Anti-asthmatic,1213,41,3.38,252,20.77
-Anesthetic,222,35,15.77,85,38.29
-Antidiabetic,970,35,3.61,373,38.45
-Respiratory (Other),670,35,5.22,148,22.09
-Musculoskeletal (Other),634,33,5.21,191,30.13
-Genitourinary,442,32,7.24,131,29.64
-Antiepileptic,515,29,5.63,130,25.24
-RAAS Inhibitor,714,24,3.36,145,20.31
-Lipid Modifying,891,18,2.02,178,19.98
-Antiviral,298,17,5.7,104,34.9
-Nervous System (Other),231,15,6.49,72,31.17
-Antineoplastic/Immuno (Other),190,14,7.37,46,24.21
-Hormonal,349,14,4.01,67,19.2
-Beta Blocker,625,12,1.92,225,36.0
-Dermatological,137,10,7.3,20,14.6
-Antiparasitic,112,8,7.14,26,23.21
-Sensory,35,0,0.0,2,5.71
+Cardiovascular (Other),1645,223,13.56,903,54.89
+Alimentary/Metabolism,3523,194,5.51,1225,34.77
+Antibacterial,804,163,20.27,446,55.47
+Analgesic/Opioid,1603,127,7.92,603,37.62
+Antineoplastic,1331,121,9.09,362,27.2
+Psycholeptic,1139,112,9.83,459,40.3
+Various,168,84,50.0,136,80.95
+Corticosteroid,1050,68,6.48,333,31.71
+Blood (Other),814,62,7.62,298,36.61
+Antithrombotic,915,60,6.56,449,49.07
+Psychoanaleptic,1216,57,4.69,252,20.72
+Immunosuppressant,1070,55,5.14,169,15.79
+Anti-inflammatory (NSAID),494,47,9.51,112,22.67
+Anti-asthmatic,1187,40,3.37,253,21.31
+Antidiabetic,935,39,4.17,359,38.4
+Musculoskeletal (Other),617,37,6.0,188,30.47
+Respiratory (Other),667,36,5.4,140,20.99
+Genitourinary,425,36,8.47,143,33.65
+Anti-infective (Other),310,32,10.32,112,36.13
+Antiepileptic,466,30,6.44,115,24.68
+Anesthetic,203,28,13.79,75,36.95
+RAAS Inhibitor,689,25,3.63,148,21.48
+Lipid Modifying,867,17,1.96,177,20.42
+Nervous System (Other),218,14,6.42,72,33.03
+Antiviral,288,12,4.17,95,32.99
+Antineoplastic/Immuno (Other),171,11,6.43,42,24.56
+Antiparasitic,109,8,7.34,24,22.02
+Hormonal,332,8,2.41,63,18.98
+Dermatological,132,8,6.06,21,15.91
+Beta Blocker,606,7,1.16,203,33.5
+Sensory,34,0,0.0,1,2.94

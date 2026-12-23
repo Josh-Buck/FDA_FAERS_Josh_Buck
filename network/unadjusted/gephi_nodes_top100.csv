@@ -1,97 +1,100 @@
 Id,signal_count,AVG_ROR,MAX_ROR,ELIGIBLE_PARTNERS,Label,drug_class,ATC_L1,ATC_L2
-FUROSEMIDE,229,2.723,6.654,284,FUROSEMIDE,Cardiovascular (Other),Cardiovascular,C03
-ACETAMINOPHEN,181,2.812,7.007,438,ACETAMINOPHEN,Analgesic/Opioid,Nervous System,N02
-PANTOPRAZOLE,160,2.802,6.367,341,PANTOPRAZOLE,Alimentary/Metabolism,Alimentary/Metabolism,A02
-POTASSIUM CHLORIDE,135,2.84,5.711,161,POTASSIUM CHLORIDE,Alimentary/Metabolism,Alimentary/Metabolism,A12
-SULFAMETHOXAZOLE / TRIMETHOPRIM,124,3.021,6.22,172,SULFAMETHOXAZOLE / TRIMETHOPRIM,Antibacterial,Anti-infectives,J01
-SODIUM CHLORIDE,118,2.934,6.882,178,SODIUM CHLORIDE,Blood (Other),Blood,B05
-ONDANSETRON,109,2.808,6.757,262,ONDANSETRON,Alimentary/Metabolism,Alimentary/Metabolism,A04
-OXYGEN,109,3.37,8.2,112,OXYGEN,Various,Various,V03
-POLYETHYLENE GLYCOL,107,2.869,6.292,131,POLYETHYLENE GLYCOL,Alimentary/Metabolism,Alimentary/Metabolism,A06
-TREPROSTINIL,102,3.14,5.613,105,TREPROSTINIL,Cardiovascular (Other),Cardiovascular,C02
-AMLODIPINE,90,2.833,8.547,307,AMLODIPINE,Cardiovascular (Other),Cardiovascular,C08
-QUETIAPINE,88,2.796,6.864,130,QUETIAPINE,Psycholeptic,Nervous System,N05
-ALBUTEROL,82,2.587,8.592,306,ALBUTEROL,Anti-asthmatic,Respiratory,R03
-PREDNISONE,80,2.828,6.473,358,PREDNISONE,Corticosteroid,Systemic Hormones,H02
-OXYCODONE,80,3.097,8.343,149,OXYCODONE,Analgesic/Opioid,Nervous System,N02
-LOPERAMIDE,72,2.828,7.055,114,LOPERAMIDE,Alimentary/Metabolism,Alimentary/Metabolism,A07
-INSULIN GLARGINE,71,2.736,5.339,96,INSULIN GLARGINE,Antidiabetic,Alimentary/Metabolism,A10
-CHOLECALCIFEROL,68,2.575,6.721,340,CHOLECALCIFEROL,Alimentary/Metabolism,Alimentary/Metabolism,A11
-METFORMIN,66,2.618,7.674,261,METFORMIN,Antidiabetic,Alimentary/Metabolism,A10
-LEVOTHYROXINE,62,2.651,6.131,342,LEVOTHYROXINE,Hormonal,Systemic Hormones,H03
-BISOPROLOL,61,2.594,6.406,163,BISOPROLOL,Beta Blocker,Cardiovascular,C07
-TORSEMIDE,60,3.114,6.34,68,TORSEMIDE,Cardiovascular (Other),Cardiovascular,C03
-VANCOMYCIN,59,3.68,6.689,60,VANCOMYCIN,Antibacterial,Anti-infectives,J01
-PIPERACILLIN / TAZOBACTAM,58,4.067,7.674,58,PIPERACILLIN / TAZOBACTAM,Antibacterial,Anti-infectives,J01
-PREDNISOLONE,58,3.266,8.409,174,PREDNISOLONE,Corticosteroid,Systemic Hormones,H02
-OLANZAPINE,58,3.186,7.397,80,OLANZAPINE,Psycholeptic,Nervous System,N05
-LEVOFLOXACIN,57,2.906,5.405,78,LEVOFLOXACIN,Antibacterial,Anti-infectives,J01
-METHYLPREDNISOLONE,56,2.692,6.194,181,METHYLPREDNISOLONE,Corticosteroid,Systemic Hormones,H02
-ENOXAPARIN,54,2.942,5.672,64,ENOXAPARIN,Antithrombotic,Blood,B01
-HYDROCORTISONE,53,3.096,7.675,113,HYDROCORTISONE,Corticosteroid,Systemic Hormones,H02
-MYCOPHENOLIC ACID,49,3.0,8.634,143,MYCOPHENOLIC ACID,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-ACYCLOVIR,49,2.915,7.873,143,ACYCLOVIR,Antiviral,Anti-infectives,J05
-CYCLOPHOSPHAMIDE,47,3.364,6.292,134,CYCLOPHOSPHAMIDE,Antineoplastic,Antineoplastic/Immunomodulating,L01
-FLUCONAZOLE,47,2.902,6.381,68,FLUCONAZOLE,Anti-infective (Other),Anti-infectives,J02
-MEROPENEM,46,3.855,6.367,47,MEROPENEM,Antibacterial,Anti-infectives,J01
-MAGNESIUM OXIDE,46,3.123,6.406,67,MAGNESIUM OXIDE,Alimentary/Metabolism,Alimentary/Metabolism,A02
-FENTANYL,45,3.62,8.876,73,FENTANYL,Analgesic/Opioid,Nervous System,N02
-CALCIUM CARBONATE,42,2.792,5.339,76,CALCIUM CARBONATE,Alimentary/Metabolism,Alimentary/Metabolism,A02
-TACROLIMUS,41,3.075,5.895,105,TACROLIMUS,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-AZITHROMYCIN,40,2.796,5.864,89,AZITHROMYCIN,Antibacterial,Anti-infectives,J01
-ALENDRONIC ACID,38,3.132,7.808,81,ALENDRONIC ACID,Musculoskeletal (Other),Musculoskeletal,M05
-DICLOFENAC,37,3.339,8.634,112,DICLOFENAC,Anti-inflammatory (NSAID),Musculoskeletal,M01
-MACITENTAN,36,2.977,5.693,38,MACITENTAN,Cardiovascular (Other),Cardiovascular,C02
-CEFTRIAXONE,36,3.569,8.592,37,CEFTRIAXONE,Antibacterial,Anti-infectives,J01
-IBUPROFEN,33,2.666,5.32,160,IBUPROFEN,Anti-inflammatory (NSAID),Musculoskeletal,M01
-PEMBROLIZUMAB,30,3.331,6.22,52,PEMBROLIZUMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
-FILGRASTIM,29,3.297,6.006,35,FILGRASTIM,Antineoplastic/Immuno (Other),Antineoplastic/Immunomodulating,L03
-VENETOCLAX,28,2.602,5.656,62,VENETOCLAX,Antineoplastic,Antineoplastic/Immunomodulating,L01
-MIDODRINE,27,3.482,8.2,32,MIDODRINE,Cardiovascular (Other),Cardiovascular,C01
-RITUXIMAB,24,3.193,7.162,164,RITUXIMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
-CYTARABINE,23,3.092,5.848,54,CYTARABINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
-KETAMINE,23,3.211,6.073,27,KETAMINE,Anesthetic,Nervous System,N01
-METRONIDAZOLE,20,2.988,5.476,47,METRONIDAZOLE,Antibacterial,Anti-infectives,J01
-AMPHOTERICIN B,19,3.117,5.631,25,AMPHOTERICIN B,Anti-infective (Other),Anti-infectives,J02
-VENLAFAXINE,19,2.788,8.876,94,VENLAFAXINE,Psychoanaleptic,Nervous System,N06
-SECUKINUMAB,17,3.587,7.053,41,SECUKINUMAB,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-VINCRISTINE,17,4.3,7.873,54,VINCRISTINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
-METAMIZOLE,17,3.399,6.819,22,METAMIZOLE,Analgesic/Opioid,Nervous System,N02
-DOXORUBICIN,16,3.218,5.417,61,DOXORUBICIN,Antineoplastic,Antineoplastic/Immunomodulating,L01
-FEBUXOSTAT,16,3.333,5.434,16,FEBUXOSTAT,Musculoskeletal (Other),Musculoskeletal,M04
-OXAZEPAM,15,3.623,6.654,27,OXAZEPAM,Psycholeptic,Nervous System,N05
-NOREPINEPHRINE,14,4.549,7.675,16,NOREPINEPHRINE,Cardiovascular (Other),Cardiovascular,C01
-CEFEPIME,13,4.431,7.007,13,CEFEPIME,Antibacterial,Anti-infectives,J01
-LEUCOVORIN,13,2.801,6.533,36,LEUCOVORIN,Various,Various,V03
-LEFLUNOMIDE,12,3.776,6.749,54,LEFLUNOMIDE,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-DESOXIMETASONE,12,4.27,7.808,14,DESOXIMETASONE,Dermatological,Dermatologicals,D07
-AZACITIDINE,12,3.467,5.455,19,AZACITIDINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
-TEDUGLUTIDE,12,3.933,5.919,12,TEDUGLUTIDE,Alimentary/Metabolism,Alimentary/Metabolism,A16
-ETANERCEPT,10,4.148,7.507,38,ETANERCEPT,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-METHADONE,10,3.193,5.921,15,METHADONE,Nervous System (Other),Nervous System,N07
-TOBRAMYCIN,9,3.504,5.573,9,TOBRAMYCIN,Antibacterial,Anti-infectives,J01
-ENALAPRIL,9,2.555,5.656,20,ENALAPRIL,RAAS Inhibitor,Cardiovascular,C09
-LINEZOLID,9,3.504,6.381,22,LINEZOLID,Antibacterial,Anti-infectives,J01
-EPCORITAMAB,9,5.045,6.649,10,EPCORITAMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
-COCAINE,8,3.77,5.921,21,COCAINE,Anesthetic,Nervous System,N01
-CASPOFUNGIN,8,2.935,6.139,8,CASPOFUNGIN,Anti-infective (Other),Anti-infectives,J02
-CANDESARTAN,8,4.288,7.623,61,CANDESARTAN,RAAS Inhibitor,Cardiovascular,C09
-MICAFUNGIN,8,3.865,5.895,8,MICAFUNGIN,Anti-infective (Other),Anti-infectives,J02
-ALCOHOL,8,3.961,6.772,15,ALCOHOL,Various,Various,V03
-PEMETREXED,7,3.936,6.757,20,PEMETREXED,Antineoplastic,Antineoplastic/Immunomodulating,L01
-LINAGLIPTIN,7,3.01,5.321,14,LINAGLIPTIN,Antidiabetic,Alimentary/Metabolism,A10
-AZTREONAM,7,3.399,5.573,7,AZTREONAM,Antibacterial,Anti-infectives,J01
-FLUOROURACIL,6,3.117,7.055,32,FLUOROURACIL,Antineoplastic,Antineoplastic/Immunomodulating,L01
-NALOXONE,6,3.535,8.76,10,NALOXONE,Various,Various,V03
-LENVATINIB,5,3.892,5.305,9,LENVATINIB,Antineoplastic,Antineoplastic/Immunomodulating,L01
-SARILUMAB,5,3.495,6.873,8,SARILUMAB,Immunosuppressant,Antineoplastic/Immunomodulating,L04
-CLOSTRIDIUM BUTYRICUM SPORES STRAIN M-55,3,5.324,6.22,3,CLOSTRIDIUM BUTYRICUM SPORES STRAIN M-55,Alimentary/Metabolism,Alimentary/Metabolism,A07
-FOSTAMATINIB,3,5.73,8.409,3,FOSTAMATINIB,Blood (Other),Blood,B02
-LEMBOREXANT,2,5.049,5.672,2,LEMBOREXANT,Psycholeptic,Nervous System,N05
-MAGNESIUM SULFATE,2,5.033,5.711,3,MAGNESIUM SULFATE,Alimentary/Metabolism,Alimentary/Metabolism,A06
-COVID-19 VACCINE MRNA,2,5.556,5.656,2,COVID-19 VACCINE MRNA,Anti-infective (Other),Anti-infectives,J07
-CLOMIPRAMINE,1,6.864,6.864,1,CLOMIPRAMINE,Psychoanaleptic,Nervous System,N06
-EMTRICITABINE / TENOFOVIR DISOPROXIL,1,8.176,8.176,9,EMTRICITABINE / TENOFOVIR DISOPROXIL,Antiviral,Anti-infectives,J05
-ERENUMAB,1,8.099,8.099,7,ERENUMAB,Analgesic/Opioid,Nervous System,N02
-LOPINAVIR / RITONAVIR,1,8.176,8.176,2,LOPINAVIR / RITONAVIR,Antiviral,Anti-infectives,J05
-ISATUXIMAB,1,5.693,5.693,6,ISATUXIMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
+FUROSEMIDE,226,2.728,8.214,275,FUROSEMIDE,Cardiovascular (Other),Cardiovascular,C03
+ACETAMINOPHEN,187,2.863,9.106,424,ACETAMINOPHEN,Analgesic/Opioid,Nervous System,N02
+PANTOPRAZOLE,162,2.769,5.962,336,PANTOPRAZOLE,Alimentary/Metabolism,Alimentary/Metabolism,A02
+APIXABAN,152,2.658,5.566,225,APIXABAN,Antithrombotic,Blood,B01
+POTASSIUM CHLORIDE,134,2.922,5.556,151,POTASSIUM CHLORIDE,Alimentary/Metabolism,Alimentary/Metabolism,A12
+SODIUM CHLORIDE,115,2.966,6.503,177,SODIUM CHLORIDE,Blood (Other),Blood,B05
+SULFAMETHOXAZOLE / TRIMETHOPRIM,111,2.969,5.836,160,SULFAMETHOXAZOLE / TRIMETHOPRIM,Antibacterial,Anti-infectives,J01
+OXYGEN,111,3.49,8.523,115,OXYGEN,Various,Various,V03
+POLYETHYLENE GLYCOL,108,2.881,7.614,127,POLYETHYLENE GLYCOL,Alimentary/Metabolism,Alimentary/Metabolism,A06
+TREPROSTINIL,104,3.315,6.264,106,TREPROSTINIL,Cardiovascular (Other),Cardiovascular,C02
+ONDANSETRON,101,2.91,7.04,263,ONDANSETRON,Alimentary/Metabolism,Alimentary/Metabolism,A04
+ASPIRIN,90,2.594,5.787,347,ASPIRIN,Antithrombotic,Blood,B01
+AMLODIPINE,89,2.761,7.187,300,AMLODIPINE,Cardiovascular (Other),Cardiovascular,C08
+QUETIAPINE,82,2.873,8.042,123,QUETIAPINE,Psycholeptic,Nervous System,N05
+OXYCODONE,80,3.07,8.061,145,OXYCODONE,Analgesic/Opioid,Nervous System,N02
+PREDNISONE,77,2.908,6.46,346,PREDNISONE,Corticosteroid,Systemic Hormones,H02
+LOPERAMIDE,71,2.865,7.368,107,LOPERAMIDE,Alimentary/Metabolism,Alimentary/Metabolism,A07
+CHOLECALCIFEROL,68,2.587,6.871,327,CHOLECALCIFEROL,Alimentary/Metabolism,Alimentary/Metabolism,A11
+CLOPIDOGREL,63,2.68,5.46,118,CLOPIDOGREL,Antithrombotic,Blood,B01
+LEVOTHYROXINE,61,2.622,5.775,331,LEVOTHYROXINE,Hormonal,Systemic Hormones,H03
+BISOPROLOL,60,2.602,5.775,154,BISOPROLOL,Beta Blocker,Cardiovascular,C07
+FOLIC ACID,59,2.708,5.974,210,FOLIC ACID,Blood (Other),Blood,B03
+TORSEMIDE,56,3.126,5.916,65,TORSEMIDE,Cardiovascular (Other),Cardiovascular,C03
+PREDNISOLONE,56,3.14,8.556,157,PREDNISOLONE,Corticosteroid,Systemic Hormones,H02
+LEVOFLOXACIN,54,2.868,5.476,70,LEVOFLOXACIN,Antibacterial,Anti-infectives,J01
+OLANZAPINE,53,3.281,8.419,74,OLANZAPINE,Psycholeptic,Nervous System,N05
+VANCOMYCIN,51,3.662,6.845,53,VANCOMYCIN,Antibacterial,Anti-infectives,J01
+ENOXAPARIN,51,3.018,6.228,55,ENOXAPARIN,Antithrombotic,Blood,B01
+MYCOPHENOLIC ACID,51,2.958,8.939,132,MYCOPHENOLIC ACID,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+MAGNESIUM OXIDE,51,3.054,5.861,66,MAGNESIUM OXIDE,Alimentary/Metabolism,Alimentary/Metabolism,A02
+PIPERACILLIN / TAZOBACTAM,50,4.124,7.001,51,PIPERACILLIN / TAZOBACTAM,Antibacterial,Anti-infectives,J01
+ACYCLOVIR,47,2.828,9.241,134,ACYCLOVIR,Antiviral,Anti-infectives,J05
+DICLOFENAC,43,3.245,8.939,113,DICLOFENAC,Anti-inflammatory (NSAID),Musculoskeletal,M01
+HYDROCORTISONE,43,3.057,7.74,108,HYDROCORTISONE,Corticosteroid,Systemic Hormones,H02
+CYCLOPHOSPHAMIDE,42,3.454,7.614,123,CYCLOPHOSPHAMIDE,Antineoplastic,Antineoplastic/Immunomodulating,L01
+FLUCONAZOLE,41,2.9,5.454,68,FLUCONAZOLE,Anti-infective (Other),Anti-infectives,J02
+FENTANYL,39,3.658,8.419,64,FENTANYL,Analgesic/Opioid,Nervous System,N02
+TACROLIMUS,38,2.862,5.867,87,TACROLIMUS,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+ALENDRONIC ACID,38,3.511,7.661,82,ALENDRONIC ACID,Musculoskeletal (Other),Musculoskeletal,M05
+CETIRIZINE,37,2.965,7.614,185,CETIRIZINE,Respiratory (Other),Respiratory,R06
+BUMETANIDE,35,3.541,6.503,36,BUMETANIDE,Cardiovascular (Other),Cardiovascular,C03
+IBUPROFEN,35,2.708,5.446,156,IBUPROFEN,Anti-inflammatory (NSAID),Musculoskeletal,M01
+VENETOCLAX,34,2.588,5.544,60,VENETOCLAX,Antineoplastic,Antineoplastic/Immunomodulating,L01
+MEROPENEM,34,3.774,6.161,34,MEROPENEM,Antibacterial,Anti-infectives,J01
+CEFTRIAXONE,33,3.274,7.187,35,CEFTRIAXONE,Antibacterial,Anti-infectives,J01
+MACITENTAN,33,3.088,6.297,37,MACITENTAN,Cardiovascular (Other),Cardiovascular,C02
+HEPARIN,32,2.895,6.22,41,HEPARIN,Antithrombotic,Blood,B01
+MIDODRINE,26,3.464,8.523,31,MIDODRINE,Cardiovascular (Other),Cardiovascular,C01
+AMBRISENTAN,24,3.691,6.453,24,AMBRISENTAN,Cardiovascular (Other),Cardiovascular,C02
+RITUXIMAB,24,3.141,7.804,156,RITUXIMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
+BUDESONIDE / FORMOTEROL,20,2.653,6.307,104,BUDESONIDE / FORMOTEROL,Anti-asthmatic,Respiratory,R03
+METAMIZOLE,20,3.532,6.212,23,METAMIZOLE,Analgesic/Opioid,Nervous System,N02
+VALSARTAN,19,2.561,6.307,44,VALSARTAN,RAAS Inhibitor,Cardiovascular,C09
+METHOTREXATE,19,2.819,5.418,174,METHOTREXATE,Antineoplastic,Antineoplastic/Immunomodulating,L01
+VINCRISTINE,18,4.262,9.241,49,VINCRISTINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
+CYTARABINE,18,3.063,5.544,48,CYTARABINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
+SECUKINUMAB,18,4.146,8.36,40,SECUKINUMAB,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+DOXORUBICIN,17,3.082,5.556,56,DOXORUBICIN,Antineoplastic,Antineoplastic/Immunomodulating,L01
+FEBUXOSTAT,16,3.407,5.427,16,FEBUXOSTAT,Musculoskeletal (Other),Musculoskeletal,M04
+AMPHOTERICIN B,15,2.841,6.503,18,AMPHOTERICIN B,Anti-infective (Other),Anti-infectives,J02
+VENLAFAXINE,15,2.856,8.145,92,VENLAFAXINE,Psychoanaleptic,Nervous System,N06
+LEFLUNOMIDE,13,3.782,7.64,54,LEFLUNOMIDE,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+TEDUGLUTIDE,13,3.801,5.818,13,TEDUGLUTIDE,Alimentary/Metabolism,Alimentary/Metabolism,A16
+NOREPINEPHRINE,13,4.46,7.74,13,NOREPINEPHRINE,Cardiovascular (Other),Cardiovascular,C01
+OXAZEPAM,13,3.6,8.214,23,OXAZEPAM,Psycholeptic,Nervous System,N05
+LEUCOVORIN,12,2.935,7.368,34,LEUCOVORIN,Various,Various,V03
+AZACITIDINE,11,3.573,5.89,17,AZACITIDINE,Antineoplastic,Antineoplastic/Immunomodulating,L01
+NAPROXEN,11,2.826,5.476,81,NAPROXEN,Anti-inflammatory (NSAID),Musculoskeletal,M01
+CANDESARTAN,11,4.443,8.36,62,CANDESARTAN,RAAS Inhibitor,Cardiovascular,C09
+DESOXIMETASONE,11,4.107,6.704,13,DESOXIMETASONE,Dermatological,Dermatologicals,D07
+METHADONE,10,3.443,6.338,14,METHADONE,Nervous System (Other),Nervous System,N07
+MESNA,9,3.79,5.74,9,MESNA,Respiratory (Other),Respiratory,R05
+ETANERCEPT,9,3.9,8.061,37,ETANERCEPT,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+EPCORITAMAB,9,4.465,6.365,9,EPCORITAMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
+CEFEPIME,9,4.293,6.331,9,CEFEPIME,Antibacterial,Anti-infectives,J01
+MIDAZOLAM,8,2.78,5.418,28,MIDAZOLAM,Psycholeptic,Nervous System,N05
+LINEZOLID,8,3.271,5.454,19,LINEZOLID,Antibacterial,Anti-infectives,J01
+AZTREONAM,7,3.454,5.545,7,AZTREONAM,Antibacterial,Anti-infectives,J01
+TOBRAMYCIN,7,3.713,5.545,7,TOBRAMYCIN,Antibacterial,Anti-infectives,J01
+ALCOHOL,7,4.622,9.106,11,ALCOHOL,Various,Various,V03
+PEMETREXED,7,3.83,7.04,18,PEMETREXED,Antineoplastic,Antineoplastic/Immunomodulating,L01
+NALOXONE,6,3.376,7.421,10,NALOXONE,Various,Various,V03
+COCAINE,6,3.88,6.338,20,COCAINE,Anesthetic,Nervous System,N01
+CYCLOBENZAPRINE,6,3.07,5.737,82,CYCLOBENZAPRINE,Musculoskeletal (Other),Musculoskeletal,M03
+SARILUMAB,6,4.522,8.214,9,SARILUMAB,Immunosuppressant,Antineoplastic/Immunomodulating,L04
+LENVATINIB,5,4.005,5.674,9,LENVATINIB,Antineoplastic,Antineoplastic/Immunomodulating,L01
+FLUOROURACIL,5,3.23,6.982,30,FLUOROURACIL,Antineoplastic,Antineoplastic/Immunomodulating,L01
+CHLORHEXIDINE,2,5.001,7.614,2,CHLORHEXIDINE,Dermatological,Dermatologicals,D08
+ELTROMBOPAG,2,4.367,5.427,7,ELTROMBOPAG,Blood (Other),Blood,B02
+MAGNESIUM SULFATE,2,4.934,5.556,3,MAGNESIUM SULFATE,Alimentary/Metabolism,Alimentary/Metabolism,A06
+ISATUXIMAB,2,4.039,5.955,5,ISATUXIMAB,Antineoplastic,Antineoplastic/Immunomodulating,L01
+FOSTAMATINIB,2,6.992,8.556,2,FOSTAMATINIB,Blood (Other),Blood,B02
+DALTEPARIN,2,5.284,6.462,2,DALTEPARIN,Antithrombotic,Blood,B01
+COVID-19 VACCINE MRNA,2,5.717,5.89,2,COVID-19 VACCINE MRNA,Anti-infective (Other),Anti-infectives,J07
+CLOSTRIDIUM BUTYRICUM SPORES STRAIN M-55,2,5.093,5.647,2,CLOSTRIDIUM BUTYRICUM SPORES STRAIN M-55,Alimentary/Metabolism,Alimentary/Metabolism,A07
+EMTRICITABINE / TENOFOVIR DISOPROXIL,1,8.271,8.271,9,EMTRICITABINE / TENOFOVIR DISOPROXIL,Antiviral,Anti-infectives,J05
+LOPINAVIR / RITONAVIR,1,8.271,8.271,2,LOPINAVIR / RITONAVIR,Antiviral,Anti-infectives,J05
+ERENUMAB,1,7.7,7.7,8,ERENUMAB,Analgesic/Opioid,Nervous System,N02
+LEMBOREXANT,1,5.818,5.818,1,LEMBOREXANT,Psycholeptic,Nervous System,N05

@@ -1,12 +1,12 @@
 MEASURE,K,N,PERCENT,CI_LOW,CI_HIGH,CLUSTER_CI_LOW,CLUSTER_CI_HIGH
-H1 signals that are signals in H2,5389.0,9807.0,54.950546,53.964083,55.933132,51.306988,58.560751
-Base rate: all tested pairs that are signals in H2,11215.0,51379.0,21.827984,21.472917,22.187264,19.082563,24.469423
-H1 non-signals that are signals in H2,5826.0,41572.0,14.01424,13.683872,14.351258,,
-H1 signals with ROR above 2 in H2,6855.0,9807.0,69.899052,68.983572,70.798948,66.596381,73.130453
-Base rate: all tested pairs with ROR above 2 in H2,20219.0,51379.0,39.352654,38.931041,39.775858,,
-H1 signals with ROR above 1 in H2,9503.0,9807.0,96.900173,96.538372,97.225247,96.068847,97.63164
-Base rate: all tested pairs with ROR above 1 in H2,41029.0,51379.0,79.855583,79.506552,80.20015,,
-H2 signals that were signals in H1,5389.0,11215.0,48.051716,47.127868,48.976899,44.207067,51.525573
-"H1 signals with 100+ H1 reports and at most 90% serious, signals in H2",1134.0,1642.0,69.062119,66.784027,71.251228,61.319415,75.940226
-Random split: first-part signals that are signals in the second part (mean of 5),,,61.687527,,,,
-Random split: base rate (mean of 5),,,20.785978,,,,
+H1 signals that are signals in H2,5138.0,9124.0,56.313021,55.292837,57.327891,52.30113,59.992209
+Base rate: all tested pairs that are signals in H2,10662.0,49231.0,21.657086,21.29545,22.023145,18.981436,24.357241
+H1 non-signals that are signals in H2,5524.0,40107.0,13.773157,13.439356,14.113897,,
+H1 signals with ROR above 2 in H2,6439.0,9124.0,70.572117,69.62853,71.498389,66.97525,74.004718
+Base rate: all tested pairs with ROR above 2 in H2,19056.0,49231.0,38.707319,38.277957,39.138442,,
+H1 signals with ROR above 1 in H2,8911.0,9124.0,97.665498,97.335024,97.955851,96.927864,98.222831
+Base rate: all tested pairs with ROR above 1 in H2,39313.0,49231.0,79.854157,79.497535,80.206121,,
+H2 signals that were signals in H1,5138.0,10662.0,48.189833,47.242207,49.138763,44.228886,51.674877
+"H1 signals with 100+ H1 reports and at most 90% serious, signals in H2",1095.0,1570.0,69.745223,67.427061,71.966996,61.004353,76.650338
+Random split: first-part signals that are signals in the second part (mean of 5),,,62.436896,,,,
+Random split: base rate (mean of 5),,,20.884835,,,,

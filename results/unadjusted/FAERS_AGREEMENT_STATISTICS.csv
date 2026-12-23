@@ -1,15 +1,15 @@
 PAIRS,N,STATISTIC,VALUE,CI_LOW,CI_HIGH
-All pairs tested in both halves,51379,AGREEMENT_PCT,80.0619,78.3441,81.6806
-All pairs tested in both halves,51379,CHANCE_AGREEMENT_PCT,67.4173,64.3463,70.599
-All pairs tested in both halves,51379,KAPPA,0.3881,0.3574,0.4149
-All pairs tested in both halves,51379,LOG_ROR_PEARSON,0.5462,0.5185,0.5734
-All pairs tested in both halves,51379,SPEARMAN,0.5278,0.4998,0.5548
-Without odds ratios of 1.8 to 2.2 in either half,40857,AGREEMENT_PCT,81.7167,80.1357,83.1729
-Without odds ratios of 1.8 to 2.2 in either half,40857,CHANCE_AGREEMENT_PCT,67.2158,64.0271,70.154
-Without odds ratios of 1.8 to 2.2 in either half,40857,KAPPA,0.4423,0.4101,0.4702
-Without odds ratios of 1.8 to 2.2 in either half,40857,LOG_ROR_PEARSON,0.5768,0.548,0.6053
-Without odds ratios of 1.8 to 2.2 in either half,40857,SPEARMAN,0.5682,0.5384,0.5941
-Full-year signals,16033,LOG_ROR_PEARSON,0.1749,0.1303,0.2192
-Full-year signals,16033,SPEARMAN,0.0912,0.0535,0.1269
-Full-year high-confidence signals,4428,LOG_ROR_PEARSON,0.1674,0.1,0.2301
-Full-year high-confidence signals,4428,SPEARMAN,0.1294,0.065,0.1843
+All pairs tested in both halves,49231,AGREEMENT_PCT,80.6829,79.2236,82.1853
+All pairs tested in both halves,49231,CHANCE_AGREEMENT_PCT,67.8373,64.8507,70.9403
+All pairs tested in both halves,49231,KAPPA,0.3994,0.3657,0.4298
+All pairs tested in both halves,49231,LOG_ROR_PEARSON,0.5582,0.5304,0.5834
+All pairs tested in both halves,49231,SPEARMAN,0.5386,0.507,0.5649
+Without odds ratios of 1.8 to 2.2 in either half,39031,AGREEMENT_PCT,82.3781,80.846,83.9141
+Without odds ratios of 1.8 to 2.2 in either half,39031,CHANCE_AGREEMENT_PCT,67.5938,64.309,70.7256
+Without odds ratios of 1.8 to 2.2 in either half,39031,KAPPA,0.4562,0.4224,0.4894
+Without odds ratios of 1.8 to 2.2 in either half,39031,LOG_ROR_PEARSON,0.5908,0.563,0.6141
+Without odds ratios of 1.8 to 2.2 in either half,39031,SPEARMAN,0.5805,0.5522,0.6053
+Full-year signals,15463,LOG_ROR_PEARSON,0.1778,0.1294,0.2246
+Full-year signals,15463,SPEARMAN,0.0869,0.05,0.1229
+Full-year high-confidence signals,4236,LOG_ROR_PEARSON,0.2038,0.1229,0.279
+Full-year high-confidence signals,4236,SPEARMAN,0.1626,0.0929,0.227

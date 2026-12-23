@@ -1,32 +1,32 @@
 Id,FREQ,Label,drug_class,NUM_DRUGS,ELIGIBLE,PCT_OF_ELIGIBLE
-Alimentary/Metabolism,1243,Alimentary/Metabolism,Alimentary/Metabolism,59,3625,34.29
-Cardiovascular (Other),922,Cardiovascular (Other),Cardiovascular (Other),38,1707,54.01
-Analgesic/Opioid,609,Analgesic/Opioid,Analgesic/Opioid,18,1656,36.78
-Psycholeptic,515,Psycholeptic,Psycholeptic,29,1222,42.14
-Antibacterial,508,Antibacterial,Antibacterial,29,897,56.63
-Antithrombotic,472,Antithrombotic,Antithrombotic,13,968,48.76
-Antineoplastic,376,Antineoplastic,Antineoplastic,51,1443,26.06
-Antidiabetic,373,Antidiabetic,Antidiabetic,20,970,38.45
-Corticosteroid,368,Corticosteroid,Corticosteroid,9,1126,32.68
-Blood (Other),304,Blood (Other),Blood (Other),23,823,36.94
-Psychoanaleptic,272,Psychoanaleptic,Psychoanaleptic,18,1280,21.25
-Anti-asthmatic,252,Anti-asthmatic,Anti-asthmatic,19,1213,20.77
-Beta Blocker,225,Beta Blocker,Beta Blocker,7,625,36.0
-Musculoskeletal (Other),191,Musculoskeletal (Other),Musculoskeletal (Other),11,634,30.13
-Lipid Modifying,178,Lipid Modifying,Lipid Modifying,9,891,19.98
-Immunosuppressant,172,Immunosuppressant,Immunosuppressant,27,1133,15.18
-Respiratory (Other),148,Respiratory (Other),Respiratory (Other),21,670,22.09
-RAAS Inhibitor,145,RAAS Inhibitor,RAAS Inhibitor,13,714,20.31
-Various,137,Various,Various,5,172,79.65
-Anti-infective (Other),133,Anti-infective (Other),Anti-infective (Other),14,343,38.78
-Genitourinary,131,Genitourinary,Genitourinary,9,442,29.64
-Antiepileptic,130,Antiepileptic,Antiepileptic,11,515,25.24
-Anti-inflammatory (NSAID),105,Anti-inflammatory (NSAID),Anti-inflammatory (NSAID),7,504,20.83
-Antiviral,104,Antiviral,Antiviral,10,298,34.9
-Anesthetic,85,Anesthetic,Anesthetic,7,222,38.29
-Nervous System (Other),72,Nervous System (Other),Nervous System (Other),13,231,31.17
-Hormonal,67,Hormonal,Hormonal,4,349,19.2
-Antineoplastic/Immuno (Other),46,Antineoplastic/Immuno (Other),Antineoplastic/Immuno (Other),7,190,24.21
-Antiparasitic,26,Antiparasitic,Antiparasitic,2,112,23.21
-Dermatological,20,Dermatological,Dermatological,5,137,14.6
-Sensory,2,Sensory,Sensory,1,35,5.71
+Alimentary/Metabolism,1225,Alimentary/Metabolism,Alimentary/Metabolism,61,3523,34.77
+Cardiovascular (Other),903,Cardiovascular (Other),Cardiovascular (Other),36,1645,54.89
+Analgesic/Opioid,603,Analgesic/Opioid,Analgesic/Opioid,17,1603,37.62
+Psycholeptic,459,Psycholeptic,Psycholeptic,29,1139,40.3
+Antithrombotic,449,Antithrombotic,Antithrombotic,12,915,49.07
+Antibacterial,446,Antibacterial,Antibacterial,29,804,55.47
+Antineoplastic,362,Antineoplastic,Antineoplastic,52,1331,27.2
+Antidiabetic,359,Antidiabetic,Antidiabetic,21,935,38.4
+Corticosteroid,333,Corticosteroid,Corticosteroid,9,1050,31.71
+Blood (Other),298,Blood (Other),Blood (Other),19,814,36.61
+Anti-asthmatic,253,Anti-asthmatic,Anti-asthmatic,21,1187,21.31
+Psychoanaleptic,252,Psychoanaleptic,Psychoanaleptic,17,1216,20.72
+Beta Blocker,203,Beta Blocker,Beta Blocker,7,606,33.5
+Musculoskeletal (Other),188,Musculoskeletal (Other),Musculoskeletal (Other),12,617,30.47
+Lipid Modifying,177,Lipid Modifying,Lipid Modifying,9,867,20.42
+Immunosuppressant,169,Immunosuppressant,Immunosuppressant,25,1070,15.79
+RAAS Inhibitor,148,RAAS Inhibitor,RAAS Inhibitor,13,689,21.48
+Genitourinary,143,Genitourinary,Genitourinary,9,425,33.65
+Respiratory (Other),140,Respiratory (Other),Respiratory (Other),21,667,20.99
+Various,136,Various,Various,4,168,80.95
+Antiepileptic,115,Antiepileptic,Antiepileptic,12,466,24.68
+Anti-inflammatory (NSAID),112,Anti-inflammatory (NSAID),Anti-inflammatory (NSAID),7,494,22.67
+Anti-infective (Other),112,Anti-infective (Other),Anti-infective (Other),13,310,36.13
+Antiviral,95,Antiviral,Antiviral,8,288,32.99
+Anesthetic,75,Anesthetic,Anesthetic,8,203,36.95
+Nervous System (Other),72,Nervous System (Other),Nervous System (Other),13,218,33.03
+Hormonal,63,Hormonal,Hormonal,2,332,18.98
+Antineoplastic/Immuno (Other),42,Antineoplastic/Immuno (Other),Antineoplastic/Immuno (Other),7,171,24.56
+Antiparasitic,24,Antiparasitic,Antiparasitic,2,109,22.02
+Dermatological,21,Dermatological,Dermatological,5,132,15.91
+Sensory,1,Sensory,Sensory,1,34,2.94

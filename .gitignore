@@ -63,3 +63,13 @@ data/intermediate/FAERS_ALL_CASES.csv
 # Pairs marked as listed or not listed in DrugBank (licensed): local only
 data/validated/
 data/intermediate/FAERS_STRICT_REPEAT_CASES.csv
+
+# Case-level tables rebuilt by notebook 02, and other large files rebuilt by the notebooks
+data/intermediate/FAERS_CASE_NUMBERS.csv
+data/intermediate/FAERS_COPY_FIELDS.csv
+data/intermediate/FAERS_INDICATIONS.csv
+data/intermediate/FAERS_NO_OUTCOME_CASE_DRUGS.csv
+data/intermediate/20*/
+data/interaction/FDA_LABEL_EXTRACT.jsonl*
+data/interaction/ROR_PRR_IC.csv
+data/interaction/PAIRS_WITH_LABEL_STATUS.csv

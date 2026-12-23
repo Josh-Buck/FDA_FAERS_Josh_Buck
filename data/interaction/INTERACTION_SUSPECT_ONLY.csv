@@ -1,0 +1,5 @@
+Data,Pairs,High-confidence,"High-confidence above product, own cutoff","High-confidence above product, real data's cutoff"
+Real data,19729,258,108,108
+"Made up, each drug alone, draw 1",19729,297,30,45
+"Made up, each drug alone, draw 2",19729,274,23,44
+"Made up, each drug alone, draw 3",19729,291,29,50

@@ -1,21 +1,21 @@
 class,degree,degree_centrality,NUM_DRUGS,FREQ,PCT_OF_ELIGIBLE
-Alimentary/Metabolism,27,0.931,34,213,5.88
-Cardiovascular (Other),24,0.828,27,234,13.71
-Antibacterial,23,0.793,25,204,22.74
-Various,21,0.724,4,81,47.09
-Corticosteroid,21,0.724,6,80,7.1
-Analgesic/Opioid,20,0.69,15,139,8.39
-Psycholeptic,20,0.69,24,139,11.37
-Blood (Other),19,0.655,15,66,8.02
-Antithrombotic,19,0.655,8,63,6.51
-Antineoplastic,18,0.621,33,129,8.94
-Anti-inflammatory (NSAID),18,0.621,6,48,9.52
-Musculoskeletal (Other),18,0.621,4,33,5.21
-Immunosuppressant,16,0.552,12,57,5.03
-Respiratory (Other),16,0.552,10,35,5.22
-Psychoanaleptic,15,0.517,13,77,6.02
-Antidiabetic,14,0.483,11,35,3.61
-Anesthetic,13,0.448,7,35,15.77
-Antiepileptic,13,0.448,5,29,5.63
-Anti-asthmatic,12,0.414,17,41,3.38
-RAAS Inhibitor,12,0.414,7,24,3.36
+Cardiovascular (Other),25,0.862,24,223,13.56
+Alimentary/Metabolism,24,0.828,34,194,5.51
+Antibacterial,23,0.793,22,163,20.27
+Various,22,0.759,4,84,50.0
+Analgesic/Opioid,21,0.724,15,127,7.92
+Psycholeptic,20,0.69,20,112,9.83
+Corticosteroid,20,0.69,6,68,6.48
+Antineoplastic,19,0.655,32,121,9.09
+Musculoskeletal (Other),19,0.655,4,37,6.0
+Antithrombotic,17,0.586,8,60,6.56
+Anti-inflammatory (NSAID),17,0.586,6,47,9.51
+Blood (Other),16,0.552,12,62,7.62
+Immunosuppressant,16,0.552,14,55,5.14
+Psychoanaleptic,15,0.517,12,57,4.69
+Respiratory (Other),15,0.517,11,36,5.4
+Antidiabetic,14,0.483,13,39,4.17
+Antiepileptic,14,0.483,5,30,6.44
+Anesthetic,13,0.448,7,28,13.79
+RAAS Inhibitor,12,0.414,6,25,3.63
+Genitourinary,11,0.379,3,36,8.47

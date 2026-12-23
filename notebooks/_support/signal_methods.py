@@ -9,6 +9,8 @@ from scipy import sparse
 from scipy.stats import chi2 as chi2_dist
 from scipy.stats import norm
 
+from ingredients import shares_ingredient
+
 Z = 1.96  # same multiplier as notebook 03
 
 def bh_fdr(p):
@@ -80,12 +82,6 @@ def information_component(observed, expected):
     """IC and its lower 95% limit, with the usual shrinkage of 0.5 (Noren et al. 2013)."""
     ic = np.log2((observed + 0.5) / (expected + 0.5))
     return ic, ic - 3.3 * (observed + 0.5) ** -0.5 - 2.0 * (observed + 0.5) ** -1.5
-
-
-def shares_ingredient(a, b):
-    """Notebook 03's same-drug check: a component of one name appears inside the other."""
-    parts = [[p.strip() for p in re.split(r"[/\\\\]", name) if len(p.strip()) > 3] for name in (a, b)]
-    return any(p in b for p in parts[0]) or any(p in a for p in parts[1])
 
 
 def flag_signals(table):
@@ -509,16 +505,15 @@ def odds_ratio_at_equal_count(flagged, labeled, n, drug_a, drug_b, draws=1000, s
 
 
 def reference_metrics(in_reference, signal, ror, score_columns):
-    """Notebook 08's validation metrics for any reference set, plus an AUC per score."""
+    """Notebook 14's validation metrics for any reference set, plus an AUC per score."""
     from sklearn.metrics import roc_auc_score
     ref = np.asarray(in_reference, dtype=bool)
     pos = np.asarray(signal, dtype=bool)
-    neg = np.asarray(ror) < 1.0
+    neg = ~pos  # every pair that is not a signal, as in notebook 14
     tp, fp = (pos & ref).sum(), (pos & ~ref).sum()
     fn, tn = (neg & ref).sum(), (neg & ~ref).sum()
     rows = []
-    for label, k, n in [("Sensitivity (all reference pairs)", tp, ref.sum()),
-                        ("Sensitivity (definite calls only)", tp, tp + fn),
+    for label, k, n in [("Sensitivity", tp, tp + fn),
                         ("Specificity", tn, tn + fp),
                         ("PPV", tp, tp + fp), ("NPV", tn, tn + fn)]:
         lower, upper = wilson_ci(k, n)

@@ -1,21 +1,21 @@
 class,degree,betweenness_centrality,NUM_DRUGS,FREQ,PCT_OF_ELIGIBLE
-Cardiovascular (Other),24,0.493,27,234,13.71
-Alimentary/Metabolism,27,0.483,34,213,5.88
-Antibacterial,23,0.254,25,204,22.74
-Analgesic/Opioid,20,0.172,15,139,8.39
-Antineoplastic,18,0.163,33,129,8.94
-Immunosuppressant,16,0.096,12,57,5.03
-Anti-inflammatory (NSAID),18,0.067,6,48,9.52
-Psycholeptic,20,0.037,24,139,11.37
-Corticosteroid,21,0.012,6,80,7.1
-Various,21,0.0,4,81,47.09
-Psychoanaleptic,15,0.0,13,77,6.02
-Blood (Other),19,0.0,15,66,8.02
-Antithrombotic,19,0.0,8,63,6.51
-Anti-infective (Other),9,0.0,11,45,13.12
-Genitourinary,11,0.0,3,32,7.24
-Anti-asthmatic,12,0.0,17,41,3.38
-Anesthetic,13,0.0,7,35,15.77
-Antidiabetic,14,0.0,11,35,3.61
-Respiratory (Other),16,0.0,10,35,5.22
-Antiepileptic,13,0.0,5,29,5.63
+Cardiovascular (Other),25,0.422,24,223,13.56
+Alimentary/Metabolism,24,0.399,34,194,5.51
+Analgesic/Opioid,21,0.241,15,127,7.92
+Antibacterial,23,0.222,22,163,20.27
+Antineoplastic,19,0.2,32,121,9.09
+Corticosteroid,20,0.067,6,68,6.48
+Respiratory (Other),15,0.067,11,36,5.4
+Immunosuppressant,16,0.043,14,55,5.14
+Psycholeptic,20,0.017,20,112,9.83
+Psychoanaleptic,15,0.002,12,57,4.69
+Various,22,0.0,4,84,50.0
+Antithrombotic,17,0.0,8,60,6.56
+Blood (Other),16,0.0,12,62,7.62
+Genitourinary,11,0.0,3,36,8.47
+Anti-asthmatic,9,0.0,17,40,3.37
+Antidiabetic,14,0.0,13,39,4.17
+Antiepileptic,14,0.0,5,30,6.44
+Musculoskeletal (Other),19,0.0,4,37,6.0
+Anti-inflammatory (NSAID),17,0.0,6,47,9.51
+Anti-infective (Other),10,0.0,8,32,10.32

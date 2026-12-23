@@ -1,345 +1,344 @@
 CLASS_1,CLASS_2,ELIGIBLE_PAIRS,HC_SIGNALS,PCT
-Alimentary/Metabolism,Various,29,25,86.21
-Antibacterial,Antithrombotic,42,32,76.19
-Cardiovascular (Other),Cardiovascular (Other),130,98,75.38
-Antibacterial,Antiviral,23,16,69.57
-Antithrombotic,Psycholeptic,36,24,66.67
-Antithrombotic,Cardiovascular (Other),104,69,66.35
-Blood (Other),Cardiovascular (Other),66,43,65.15
-Analgesic/Opioid,Various,20,13,65.0
-Analgesic/Opioid,Antithrombotic,54,35,64.81
-Antithrombotic,Blood (Other),28,18,64.29
-Antithrombotic,Antithrombotic,22,14,63.64
+Cardiovascular (Other),Cardiovascular (Other),121,98,80.99
+Alimentary/Metabolism,Various,29,23,79.31
+Antibacterial,Antithrombotic,36,27,75.0
+Cardiovascular (Other),Genitourinary,52,36,69.23
+Antibacterial,Antiviral,22,15,68.18
+Analgesic/Opioid,Cardiovascular (Other),95,64,67.37
+Antithrombotic,Cardiovascular (Other),100,67,67.0
+Antithrombotic,Blood (Other),27,18,66.67
+Blood (Other),Cardiovascular (Other),65,43,66.15
+Antithrombotic,Antithrombotic,20,13,65.0
+Antibacterial,Cardiovascular (Other),39,25,64.1
+Antidiabetic,Corticosteroid,25,16,64.0
 Anti-inflammatory (NSAID),Psycholeptic,22,14,63.64
-Cardiovascular (Other),Genitourinary,55,35,63.64
-Alimentary/Metabolism,Antibacterial,120,75,62.5
-Antibacterial,Antineoplastic,53,33,62.26
-Analgesic/Opioid,Cardiovascular (Other),98,61,62.24
-Antineoplastic,Cardiovascular (Other),34,21,61.76
-Antibacterial,Corticosteroid,72,44,61.11
-Antibacterial,Cardiovascular (Other),41,25,60.98
-Cardiovascular (Other),Corticosteroid,50,30,60.0
-Cardiovascular (Other),Psycholeptic,62,37,59.68
-Antibacterial,Antibacterial,128,75,58.59
-Antidiabetic,Corticosteroid,26,15,57.69
-Antidiabetic,Cardiovascular (Other),89,51,57.3
-Nervous System (Other),Psycholeptic,21,12,57.14
-Corticosteroid,Psycholeptic,34,19,55.88
-Analgesic/Opioid,Antineoplastic,56,31,55.36
-Antibacterial,Respiratory (Other),22,12,54.55
-Alimentary/Metabolism,Cardiovascular (Other),304,164,53.95
-Antibacterial,Blood (Other),30,16,53.33
-Antineoplastic,Antiviral,40,21,52.5
-Analgesic/Opioid,Psycholeptic,120,63,52.5
-Anti-infective (Other),Antibacterial,67,35,52.24
-Antidiabetic,Antithrombotic,52,27,51.92
-Anti-asthmatic,Cardiovascular (Other),95,49,51.58
-Antithrombotic,Corticosteroid,33,17,51.52
-Antithrombotic,Psychoanaleptic,39,20,51.28
-Musculoskeletal (Other),Psycholeptic,24,12,50.0
-Anti-infective (Other),Antineoplastic,32,16,50.0
-Beta Blocker,Cardiovascular (Other),68,34,50.0
-Beta Blocker,Psycholeptic,34,17,50.0
-Analgesic/Opioid,Antidiabetic,60,30,50.0
-Anti-asthmatic,Antithrombotic,40,20,50.0
-Alimentary/Metabolism,Antithrombotic,146,71,48.63
-Anti-infective (Other),Corticosteroid,33,16,48.48
-Analgesic/Opioid,Antibacterial,52,25,48.08
-Alimentary/Metabolism,Antineoplastic,139,66,47.48
-Cardiovascular (Other),Hormonal,32,15,46.88
-Analgesic/Opioid,Corticosteroid,54,25,46.3
-Alimentary/Metabolism,Psycholeptic,175,81,46.29
-Antibacterial,Immunosuppressant,44,20,45.45
-Antidiabetic,Psycholeptic,31,14,45.16
-Antidiabetic,Musculoskeletal (Other),20,9,45.0
-Antineoplastic,Antithrombotic,40,18,45.0
-Cardiovascular (Other),Musculoskeletal (Other),40,18,45.0
-Blood (Other),Corticosteroid,34,15,44.12
-Alimentary/Metabolism,Antidiabetic,148,65,43.92
-Antidiabetic,Blood (Other),28,12,42.86
-Antidiabetic,Beta Blocker,42,18,42.86
-Cardiovascular (Other),Psychoanaleptic,68,29,42.65
-Alimentary/Metabolism,Antiepileptic,52,22,42.31
-Psycholeptic,Psycholeptic,127,53,41.73
-Analgesic/Opioid,Blood (Other),46,19,41.3
-Anti-infective (Other),Immunosuppressant,22,9,40.91
-Antineoplastic,Blood (Other),49,20,40.82
-Blood (Other),Blood (Other),30,12,40.0
-Anesthetic,Psycholeptic,25,10,40.0
-Alimentary/Metabolism,Beta Blocker,100,40,40.0
-Alimentary/Metabolism,Nervous System (Other),38,15,39.47
-Alimentary/Metabolism,Analgesic/Opioid,254,99,38.98
-Analgesic/Opioid,Beta Blocker,36,14,38.89
-Anti-infective (Other),Anti-infective (Other),26,10,38.46
-Antithrombotic,Musculoskeletal (Other),26,10,38.46
-Blood (Other),Psycholeptic,34,13,38.24
-Antithrombotic,Beta Blocker,32,12,37.5
-Cardiovascular (Other),Lipid Modifying,82,30,36.59
-Alimentary/Metabolism,Blood (Other),150,54,36.0
-Antiepileptic,Psycholeptic,95,34,35.79
-Corticosteroid,Musculoskeletal (Other),31,11,35.48
+Antithrombotic,Psycholeptic,32,20,62.5
+Analgesic/Opioid,Antithrombotic,53,33,62.26
+Nervous System (Other),Psycholeptic,21,13,61.9
+Antineoplastic,Cardiovascular (Other),33,20,60.61
+Antibacterial,Antibacterial,115,69,60.0
+Alimentary/Metabolism,Antibacterial,107,64,59.81
+Anti-infective (Other),Antineoplastic,22,13,59.09
+Cardiovascular (Other),Corticosteroid,50,29,58.0
+Alimentary/Metabolism,Cardiovascular (Other),294,168,57.14
+Antidiabetic,Cardiovascular (Other),87,49,56.32
+Cardiovascular (Other),Psycholeptic,59,33,55.93
+Analgesic/Opioid,Antineoplastic,54,30,55.56
+Antibacterial,Corticosteroid,65,36,55.38
+Antibacterial,Antineoplastic,47,26,55.32
+Antibacterial,Blood (Other),29,16,55.17
+Antibacterial,Respiratory (Other),20,11,55.0
+Antidiabetic,Psycholeptic,31,17,54.84
+Anti-infective (Other),Corticosteroid,28,15,53.57
+Antithrombotic,Corticosteroid,32,17,53.12
+Antidiabetic,Antithrombotic,49,26,53.06
+Antineoplastic,Antiviral,36,19,52.78
+Blood (Other),Genitourinary,21,11,52.38
+Alimentary/Metabolism,Antithrombotic,141,73,51.77
+Cardiovascular (Other),Hormonal,29,15,51.72
+Analgesic/Opioid,Antidiabetic,60,31,51.67
+Anti-asthmatic,Cardiovascular (Other),91,47,51.65
+Analgesic/Opioid,Antibacterial,49,25,51.02
+Beta Blocker,Cardiovascular (Other),67,34,50.75
+Analgesic/Opioid,Psycholeptic,113,57,50.44
+Anti-infective (Other),Antibacterial,60,30,50.0
+Alimentary/Metabolism,Antineoplastic,130,65,50.0
+Antithrombotic,Psychoanaleptic,38,19,50.0
+Beta Blocker,Psycholeptic,31,15,48.39
+Corticosteroid,Psycholeptic,29,14,48.28
+Anti-asthmatic,Antithrombotic,40,19,47.5
+Alimentary/Metabolism,Psycholeptic,169,75,44.38
+Alimentary/Metabolism,Antidiabetic,142,63,44.37
+Antineoplastic,Antithrombotic,34,15,44.12
+Antithrombotic,Genitourinary,25,11,44.0
+Antibacterial,Lipid Modifying,21,9,42.86
+Analgesic/Opioid,Corticosteroid,54,23,42.59
+Antidiabetic,Beta Blocker,40,17,42.5
+Analgesic/Opioid,Blood (Other),45,19,42.22
+Blood (Other),Psycholeptic,36,15,41.67
+Antineoplastic,Blood (Other),48,20,41.67
+Alimentary/Metabolism,Analgesic/Opioid,253,105,41.5
+Alimentary/Metabolism,Antiepileptic,49,20,40.82
+Alimentary/Metabolism,Anesthetic,27,11,40.74
+Antidiabetic,Musculoskeletal (Other),20,8,40.0
+Antineoplastic,Lipid Modifying,25,10,40.0
+Corticosteroid,Musculoskeletal (Other),28,11,39.29
+Anti-inflammatory (NSAID),Corticosteroid,23,9,39.13
+Psycholeptic,Psycholeptic,113,44,38.94
+Cardiovascular (Other),Psychoanaleptic,67,26,38.81
+Analgesic/Opioid,Anesthetic,32,12,37.5
+Alimentary/Metabolism,Nervous System (Other),35,13,37.14
+Alimentary/Metabolism,Beta Blocker,97,36,37.11
+Antithrombotic,Lipid Modifying,41,15,36.59
+Musculoskeletal (Other),Psycholeptic,22,8,36.36
+Antibacterial,Immunosuppressant,33,12,36.36
+Analgesic/Opioid,Beta Blocker,36,13,36.11
+Antithrombotic,Beta Blocker,31,11,35.48
+Blood (Other),Corticosteroid,31,11,35.48
+Cardiovascular (Other),Respiratory (Other),43,15,34.88
 Antithrombotic,Respiratory (Other),23,8,34.78
-Antibacterial,Lipid Modifying,23,8,34.78
-Cardiovascular (Other),RAAS Inhibitor,81,28,34.57
-Alimentary/Metabolism,Anesthetic,29,10,34.48
-Cardiovascular (Other),Respiratory (Other),44,15,34.09
-Musculoskeletal (Other),Psychoanaleptic,36,12,33.33
+Immunosuppressant,Musculoskeletal (Other),23,8,34.78
+Blood (Other),Blood (Other),26,9,34.62
+Antithrombotic,Musculoskeletal (Other),26,9,34.62
+Analgesic/Opioid,Nervous System (Other),26,9,34.62
+Cardiovascular (Other),Lipid Modifying,78,27,34.62
+Cardiovascular (Other),RAAS Inhibitor,78,27,34.62
+Antiepileptic,Psycholeptic,85,29,34.12
+Anti-inflammatory (NSAID),Immunosuppressant,45,15,33.33
+Antidiabetic,Blood (Other),27,9,33.33
 Anti-asthmatic,Antidiabetic,42,14,33.33
-Antiviral,Corticosteroid,21,7,33.33
-Alimentary/Metabolism,Corticosteroid,163,54,33.13
-Alimentary/Metabolism,Genitourinary,76,25,32.89
-Anti-inflammatory (NSAID),Immunosuppressant,46,15,32.61
-Analgesic/Opioid,Anesthetic,37,12,32.43
-Antineoplastic,Lipid Modifying,25,8,32.0
-Antidiabetic,Lipid Modifying,70,22,31.43
-Antithrombotic,Lipid Modifying,42,13,30.95
-Anti-inflammatory (NSAID),Corticosteroid,26,8,30.77
-Antithrombotic,Genitourinary,26,8,30.77
-Anti-asthmatic,Beta Blocker,26,8,30.77
-Alimentary/Metabolism,Alimentary/Metabolism,400,121,30.25
-Analgesic/Opioid,Nervous System (Other),27,8,29.63
-Anti-asthmatic,Genitourinary,24,7,29.17
-Psychoanaleptic,Psycholeptic,159,46,28.93
-Anti-asthmatic,Antibacterial,45,13,28.89
-Alimentary/Metabolism,Anti-infective (Other),35,10,28.57
-Alimentary/Metabolism,Antiviral,42,12,28.57
-Cardiovascular (Other),Immunosuppressant,36,10,27.78
-Genitourinary,Psychoanaleptic,29,8,27.59
-Analgesic/Opioid,Anti-inflammatory (NSAID),51,14,27.45
-Analgesic/Opioid,Respiratory (Other),51,14,27.45
-Antidiabetic,Antidiabetic,99,27,27.27
-Anti-asthmatic,Blood (Other),41,11,26.83
-Analgesic/Opioid,RAAS Inhibitor,45,12,26.67
+Alimentary/Metabolism,Antiviral,40,13,32.5
+Cardiovascular (Other),Musculoskeletal (Other),40,13,32.5
+Anti-asthmatic,Genitourinary,22,7,31.82
+Antidiabetic,Lipid Modifying,66,21,31.82
+Alimentary/Metabolism,Blood (Other),151,48,31.79
+Alimentary/Metabolism,Alimentary/Metabolism,389,122,31.36
+Alimentary/Metabolism,Genitourinary,74,23,31.08
+Genitourinary,Psychoanaleptic,26,8,30.77
+Anti-infective (Other),Anti-infective (Other),23,7,30.43
+Alimentary/Metabolism,Corticosteroid,155,47,30.32
+Musculoskeletal (Other),Psychoanaleptic,33,10,30.3
+Anesthetic,Psycholeptic,20,6,30.0
+Anti-asthmatic,Antibacterial,44,13,29.55
+Alimentary/Metabolism,Musculoskeletal (Other),109,32,29.36
+Analgesic/Opioid,RAAS Inhibitor,41,12,29.27
+Alimentary/Metabolism,Anti-infective (Other),31,9,29.03
+Analgesic/Opioid,Respiratory (Other),53,15,28.3
+Analgesic/Opioid,Anti-inflammatory (NSAID),50,14,28.0
+Anti-asthmatic,Blood (Other),43,12,27.91
+Nervous System (Other),Nervous System (Other),22,6,27.27
+Anti-asthmatic,Musculoskeletal (Other),30,8,26.67
+Analgesic/Opioid,Genitourinary,30,8,26.67
+Antineoplastic,Musculoskeletal (Other),30,8,26.67
 Analgesic/Opioid,Musculoskeletal (Other),57,15,26.32
 Antithrombotic,RAAS Inhibitor,42,11,26.19
-Antidiabetic,Psychoanaleptic,54,14,25.93
-Analgesic/Opioid,Psychoanaleptic,113,29,25.66
-Alimentary/Metabolism,Antineoplastic/Immuno (Other),20,5,25.0
-Alimentary/Metabolism,Musculoskeletal (Other),110,27,24.55
-Analgesic/Opioid,Antiepileptic,37,9,24.32
-Antineoplastic,Musculoskeletal (Other),33,8,24.24
-Psycholeptic,Respiratory (Other),33,8,24.24
-Anti-asthmatic,Musculoskeletal (Other),29,7,24.14
-Analgesic/Opioid,Genitourinary,30,7,23.33
-Antineoplastic,Corticosteroid,149,34,22.82
-Nervous System (Other),Nervous System (Other),22,5,22.73
-Immunosuppressant,Musculoskeletal (Other),22,5,22.73
-Beta Blocker,Psychoanaleptic,40,9,22.5
-Antidiabetic,RAAS Inhibitor,63,14,22.22
+Psychoanaleptic,Psycholeptic,142,37,26.06
+Corticosteroid,RAAS Inhibitor,27,7,25.93
+Blood (Other),Immunosuppressant,39,10,25.64
+Antidiabetic,RAAS Inhibitor,59,15,25.42
+Beta Blocker,Immunosuppressant,20,5,25.0
+Analgesic/Opioid,Antiepileptic,36,9,25.0
+Alimentary/Metabolism,RAAS Inhibitor,104,26,25.0
+Psycholeptic,RAAS Inhibitor,24,6,25.0
+Antineoplastic,Corticosteroid,133,33,24.81
+Antidiabetic,Antidiabetic,98,24,24.49
+Analgesic/Opioid,Psychoanaleptic,107,26,24.3
+Antidiabetic,Psychoanaleptic,54,13,24.07
+Blood (Other),Respiratory (Other),25,6,24.0
+Anti-asthmatic,Beta Blocker,25,6,24.0
+Blood (Other),Musculoskeletal (Other),21,5,23.81
+Antineoplastic,Antineoplastic/Immuno (Other),56,13,23.21
+Anti-inflammatory (NSAID),Cardiovascular (Other),26,6,23.08
 Lipid Modifying,Musculoskeletal (Other),27,6,22.22
-Corticosteroid,RAAS Inhibitor,27,6,22.22
-Lipid Modifying,Psycholeptic,36,8,22.22
 Anti-asthmatic,Psycholeptic,41,9,21.95
-Alimentary/Metabolism,Psychoanaleptic,190,41,21.58
-Beta Blocker,Lipid Modifying,28,6,21.43
-Alimentary/Metabolism,Respiratory (Other),122,26,21.31
-Alimentary/Metabolism,RAAS Inhibitor,104,22,21.15
-Psycholeptic,RAAS Inhibitor,24,5,20.83
-Antiviral,Immunosuppressant,24,5,20.83
-Corticosteroid,Respiratory (Other),39,8,20.51
-Antidiabetic,Genitourinary,20,4,20.0
-Respiratory (Other),Respiratory (Other),20,4,20.0
-Alimentary/Metabolism,Lipid Modifying,150,30,20.0
-Antineoplastic,Antineoplastic/Immuno (Other),61,12,19.67
-Blood (Other),Immunosuppressant,41,8,19.51
-Analgesic/Opioid,Immunosuppressant,67,13,19.4
-Anti-inflammatory (NSAID),Cardiovascular (Other),26,5,19.23
-Beta Blocker,Immunosuppressant,21,4,19.05
-Blood (Other),Musculoskeletal (Other),21,4,19.05
-Analgesic/Opioid,Analgesic/Opioid,101,19,18.81
-Analgesic/Opioid,Anti-asthmatic,70,13,18.57
-Immunosuppressant,Respiratory (Other),22,4,18.18
-Corticosteroid,Lipid Modifying,22,4,18.18
-Alimentary/Metabolism,Anti-asthmatic,200,36,18.0
-Anti-asthmatic,RAAS Inhibitor,34,6,17.65
-Alimentary/Metabolism,Immunosuppressant,152,25,16.45
-Blood (Other),Respiratory (Other),25,4,16.0
-Musculoskeletal (Other),RAAS Inhibitor,25,4,16.0
-Blood (Other),Psychoanaleptic,38,6,15.79
-Antithrombotic,Immunosuppressant,39,6,15.38
-Beta Blocker,RAAS Inhibitor,33,5,15.15
-Alimentary/Metabolism,Hormonal,55,8,14.55
-Blood (Other),RAAS Inhibitor,21,3,14.29
-Lipid Modifying,Psychoanaleptic,43,6,13.95
-Immunosuppressant,RAAS Inhibitor,30,4,13.33
-Lipid Modifying,Respiratory (Other),24,3,12.5
-Alimentary/Metabolism,Anti-inflammatory (NSAID),81,10,12.35
-Immunosuppressant,Lipid Modifying,33,4,12.12
-Blood (Other),Lipid Modifying,25,3,12.0
-Psychoanaleptic,RAAS Inhibitor,35,4,11.43
+Alimentary/Metabolism,Psychoanaleptic,186,40,21.51
+Musculoskeletal (Other),RAAS Inhibitor,24,5,20.83
+Alimentary/Metabolism,Respiratory (Other),125,26,20.8
+Cardiovascular (Other),Immunosuppressant,34,7,20.59
+Blood (Other),Psychoanaleptic,39,8,20.51
+Alimentary/Metabolism,Anti-asthmatic,194,39,20.1
+Beta Blocker,Psychoanaleptic,40,8,20.0
+Anti-asthmatic,RAAS Inhibitor,30,6,20.0
+Analgesic/Opioid,Lipid Modifying,42,8,19.05
+Lipid Modifying,Psychoanaleptic,42,8,19.05
+Alimentary/Metabolism,Lipid Modifying,150,28,18.67
+Lipid Modifying,Psycholeptic,33,6,18.18
+Corticosteroid,Respiratory (Other),39,7,17.95
+Alimentary/Metabolism,Immunosuppressant,148,26,17.57
+Immunosuppressant,Respiratory (Other),23,4,17.39
+Alimentary/Metabolism,Anti-inflammatory (NSAID),81,14,17.28
+Immunosuppressant,RAAS Inhibitor,29,5,17.24
+Psycholeptic,Respiratory (Other),29,5,17.24
+Analgesic/Opioid,Analgesic/Opioid,99,17,17.17
+Blood (Other),Lipid Modifying,25,4,16.0
+Analgesic/Opioid,Immunosuppressant,63,10,15.87
+Analgesic/Opioid,Anti-asthmatic,65,10,15.38
+Immunosuppressant,Lipid Modifying,33,5,15.15
+Alimentary/Metabolism,Dermatological,20,3,15.0
+Antiepileptic,Psychoanaleptic,43,6,13.95
+Corticosteroid,Corticosteroid,22,3,13.64
+Corticosteroid,Lipid Modifying,22,3,13.64
+Alimentary/Metabolism,Hormonal,52,7,13.46
+Anti-asthmatic,Corticosteroid,49,6,12.24
+Beta Blocker,RAAS Inhibitor,33,4,12.12
+Psychoanaleptic,RAAS Inhibitor,34,4,11.76
+Antithrombotic,Immunosuppressant,35,4,11.43
+Beta Blocker,Lipid Modifying,27,3,11.11
 Anti-inflammatory (NSAID),Psychoanaleptic,37,4,10.81
-Corticosteroid,Immunosuppressant,102,11,10.78
-Antiepileptic,Psychoanaleptic,48,5,10.42
+Anti-asthmatic,Anti-asthmatic,134,14,10.45
+Corticosteroid,Immunosuppressant,96,10,10.42
+Blood (Other),RAAS Inhibitor,20,2,10.0
 Anti-asthmatic,Respiratory (Other),60,6,10.0
-Nervous System (Other),Psychoanaleptic,30,3,10.0
-Anti-asthmatic,Corticosteroid,51,5,9.8
-Analgesic/Opioid,Lipid Modifying,43,4,9.3
-Corticosteroid,Corticosteroid,22,2,9.09
-Anti-asthmatic,Immunosuppressant,33,3,9.09
-Antidiabetic,Immunosuppressant,22,2,9.09
+Anti-asthmatic,Immunosuppressant,31,3,9.68
+Lipid Modifying,Respiratory (Other),23,2,8.7
 Anti-asthmatic,Lipid Modifying,46,4,8.7
-Antineoplastic,Antineoplastic,430,36,8.37
-Anti-asthmatic,Anti-asthmatic,135,11,8.15
-Immunosuppressant,Immunosuppressant,127,9,7.09
-Lipid Modifying,RAAS Inhibitor,43,3,6.98
-Anti-asthmatic,Psychoanaleptic,60,4,6.67
-Corticosteroid,Psychoanaleptic,32,2,6.25
+Anti-asthmatic,Psychoanaleptic,59,5,8.47
+Genitourinary,Lipid Modifying,24,2,8.33
+Antineoplastic,Antineoplastic,399,33,8.27
+Immunosuppressant,Immunosuppressant,126,10,7.94
+Corticosteroid,Psychoanaleptic,27,2,7.41
+Nervous System (Other),Psychoanaleptic,27,2,7.41
+Immunosuppressant,Psychoanaleptic,30,2,6.67
 Hormonal,Immunosuppressant,20,1,5.0
-Antiviral,Antiviral,21,1,4.76
-Antineoplastic/Immuno (Other),Antineoplastic/Immuno (Other),22,1,4.55
-Psychoanaleptic,Psychoanaleptic,77,3,3.9
-Psychoanaleptic,Respiratory (Other),28,1,3.57
-Immunosuppressant,Psychoanaleptic,29,1,3.45
-Antineoplastic,Immunosuppressant,143,2,1.4
-Antiepileptic,Antiepileptic,104,1,0.96
+Lipid Modifying,RAAS Inhibitor,43,2,4.65
+Antineoplastic,Immunosuppressant,133,6,4.51
+Psychoanaleptic,Respiratory (Other),27,1,3.7
+Antiepileptic,Antiepileptic,98,3,3.06
+Antiviral,Antiviral,35,1,2.86
+Psychoanaleptic,Psychoanaleptic,71,2,2.82
 Anti-asthmatic,Anti-inflammatory (NSAID),20,0,0.0
 Lipid Modifying,Lipid Modifying,20,0,0.0
-Genitourinary,Lipid Modifying,25,0,0.0
+Alimentary/Metabolism,Antineoplastic/Immuno (Other),18,4,
 Alimentary/Metabolism,Antiparasitic,18,2,
-Alimentary/Metabolism,Dermatological,18,2,
 Alimentary/Metabolism,Sensory,5,0,
-Analgesic/Opioid,Anti-infective (Other),16,5,
+Analgesic/Opioid,Anti-infective (Other),15,5,
 Analgesic/Opioid,Antineoplastic/Immuno (Other),9,3,
 Analgesic/Opioid,Antiparasitic,6,2,
-Analgesic/Opioid,Antiviral,16,7,
+Analgesic/Opioid,Antiviral,14,6,
 Analgesic/Opioid,Dermatological,11,3,
-Analgesic/Opioid,Hormonal,15,5,
-Analgesic/Opioid,Sensory,4,0,
-Anesthetic,Anesthetic,15,7,
-Anesthetic,Anti-asthmatic,7,1,
+Analgesic/Opioid,Hormonal,14,5,
+Analgesic/Opioid,Sensory,3,0,
+Analgesic/Opioid,Various,18,14,
+Anesthetic,Anesthetic,13,7,
+Anesthetic,Anti-asthmatic,8,0,
 Anesthetic,Anti-infective (Other),3,0,
-Anesthetic,Anti-inflammatory (NSAID),7,3,
+Anesthetic,Anti-inflammatory (NSAID),6,3,
 Anesthetic,Antibacterial,7,3,
 Anesthetic,Antidiabetic,2,0,
-Anesthetic,Antiepileptic,6,4,
-Anesthetic,Antineoplastic,1,0,
+Anesthetic,Antiepileptic,5,3,
+Anesthetic,Antineoplastic,1,1,
 Anesthetic,Antiparasitic,1,0,
 Anesthetic,Antithrombotic,6,3,
 Anesthetic,Antiviral,2,0,
-Anesthetic,Beta Blocker,1,0,
-Anesthetic,Blood (Other),7,3,
-Anesthetic,Cardiovascular (Other),13,8,
-Anesthetic,Corticosteroid,9,6,
-Anesthetic,Genitourinary,3,2,
-Anesthetic,Hormonal,3,0,
+Anesthetic,Beta Blocker,2,0,
+Anesthetic,Blood (Other),8,3,
+Anesthetic,Cardiovascular (Other),12,7,
+Anesthetic,Corticosteroid,9,4,
+Anesthetic,Genitourinary,3,1,
+Anesthetic,Hormonal,2,0,
 Anesthetic,Lipid Modifying,3,0,
-Anesthetic,Musculoskeletal (Other),11,4,
+Anesthetic,Musculoskeletal (Other),8,3,
 Anesthetic,Nervous System (Other),1,1,
 Anesthetic,Psychoanaleptic,10,4,
 Anesthetic,RAAS Inhibitor,2,0,
-Anesthetic,Respiratory (Other),8,1,
+Anesthetic,Respiratory (Other),7,0,
 Anesthetic,Various,3,3,
-Anti-asthmatic,Anti-infective (Other),14,0,
-Anti-asthmatic,Antiepileptic,18,4,
-Anti-asthmatic,Antineoplastic,16,4,
+Anti-asthmatic,Anti-infective (Other),15,0,
+Anti-asthmatic,Antiepileptic,17,4,
+Anti-asthmatic,Antineoplastic,15,4,
 Anti-asthmatic,Antineoplastic/Immuno (Other),1,0,
 Anti-asthmatic,Antiparasitic,3,0,
 Anti-asthmatic,Antiviral,7,0,
-Anti-asthmatic,Dermatological,19,2,
-Anti-asthmatic,Hormonal,14,2,
-Anti-asthmatic,Nervous System (Other),8,2,
-Anti-asthmatic,Sensory,1,0,
-Anti-asthmatic,Various,13,11,
-Anti-infective (Other),Anti-inflammatory (NSAID),4,1,
+Anti-asthmatic,Dermatological,17,2,
+Anti-asthmatic,Hormonal,14,1,
+Anti-asthmatic,Nervous System (Other),9,2,
+Anti-asthmatic,Sensory,2,0,
+Anti-asthmatic,Various,13,12,
+Anti-infective (Other),Anti-inflammatory (NSAID),5,2,
 Anti-infective (Other),Antidiabetic,2,0,
-Anti-infective (Other),Antiepileptic,5,3,
+Anti-infective (Other),Antiepileptic,3,1,
 Anti-infective (Other),Antineoplastic/Immuno (Other),1,1,
 Anti-infective (Other),Antiparasitic,1,0,
-Anti-infective (Other),Antithrombotic,9,5,
-Anti-infective (Other),Antiviral,9,7,
-Anti-infective (Other),Beta Blocker,2,1,
-Anti-infective (Other),Blood (Other),9,2,
-Anti-infective (Other),Cardiovascular (Other),10,4,
+Anti-infective (Other),Antithrombotic,9,2,
+Anti-infective (Other),Antiviral,8,6,
+Anti-infective (Other),Beta Blocker,3,1,
+Anti-infective (Other),Blood (Other),8,1,
+Anti-infective (Other),Cardiovascular (Other),9,3,
 Anti-infective (Other),Dermatological,1,0,
 Anti-infective (Other),Genitourinary,2,0,
-Anti-infective (Other),Hormonal,5,1,
+Anti-infective (Other),Hormonal,4,0,
+Anti-infective (Other),Immunosuppressant,18,8,
 Anti-infective (Other),Lipid Modifying,6,1,
-Anti-infective (Other),Musculoskeletal (Other),3,2,
+Anti-infective (Other),Musculoskeletal (Other),4,3,
 Anti-infective (Other),Nervous System (Other),1,0,
-Anti-infective (Other),Psychoanaleptic,9,1,
-Anti-infective (Other),Psycholeptic,6,2,
+Anti-infective (Other),Psychoanaleptic,9,0,
+Anti-infective (Other),Psycholeptic,7,2,
 Anti-infective (Other),RAAS Inhibitor,2,0,
-Anti-infective (Other),Respiratory (Other),8,1,
-Anti-inflammatory (NSAID),Anti-inflammatory (NSAID),10,1,
-Anti-inflammatory (NSAID),Antibacterial,14,4,
+Anti-infective (Other),Respiratory (Other),9,1,
+Anti-infective (Other),Various,1,1,
+Anti-inflammatory (NSAID),Anti-inflammatory (NSAID),11,1,
+Anti-inflammatory (NSAID),Antibacterial,10,2,
 Anti-inflammatory (NSAID),Antidiabetic,14,1,
 Anti-inflammatory (NSAID),Antiepileptic,9,1,
-Anti-inflammatory (NSAID),Antineoplastic,10,2,
+Anti-inflammatory (NSAID),Antineoplastic,10,3,
 Anti-inflammatory (NSAID),Antiparasitic,5,0,
-Anti-inflammatory (NSAID),Antithrombotic,14,3,
+Anti-inflammatory (NSAID),Antithrombotic,14,4,
 Anti-inflammatory (NSAID),Antiviral,2,0,
 Anti-inflammatory (NSAID),Beta Blocker,9,1,
-Anti-inflammatory (NSAID),Blood (Other),17,3,
-Anti-inflammatory (NSAID),Dermatological,4,3,
+Anti-inflammatory (NSAID),Blood (Other),18,4,
+Anti-inflammatory (NSAID),Dermatological,2,1,
 Anti-inflammatory (NSAID),Genitourinary,7,0,
 Anti-inflammatory (NSAID),Hormonal,5,0,
-Anti-inflammatory (NSAID),Lipid Modifying,13,1,
+Anti-inflammatory (NSAID),Lipid Modifying,12,1,
 Anti-inflammatory (NSAID),Musculoskeletal (Other),16,4,
 Anti-inflammatory (NSAID),Nervous System (Other),3,0,
 Anti-inflammatory (NSAID),RAAS Inhibitor,15,4,
-Anti-inflammatory (NSAID),Respiratory (Other),15,1,
+Anti-inflammatory (NSAID),Respiratory (Other),15,2,
 Anti-inflammatory (NSAID),Various,2,2,
-Antibacterial,Antidiabetic,13,10,
-Antibacterial,Antiepileptic,5,4,
-Antibacterial,Antineoplastic/Immuno (Other),4,4,
-Antibacterial,Antiparasitic,4,3,
-Antibacterial,Beta Blocker,14,9,
-Antibacterial,Dermatological,3,0,
-Antibacterial,Genitourinary,6,2,
-Antibacterial,Hormonal,15,5,
-Antibacterial,Musculoskeletal (Other),13,11,
-Antibacterial,Psychoanaleptic,14,9,
+Antibacterial,Antidiabetic,10,7,
+Antibacterial,Antiepileptic,4,3,
+Antibacterial,Antineoplastic/Immuno (Other),1,1,
+Antibacterial,Antiparasitic,3,2,
+Antibacterial,Beta Blocker,13,8,
+Antibacterial,Dermatological,2,0,
+Antibacterial,Genitourinary,6,3,
+Antibacterial,Hormonal,14,6,
+Antibacterial,Musculoskeletal (Other),13,10,
+Antibacterial,Psychoanaleptic,12,8,
 Antibacterial,Psycholeptic,11,9,
-Antibacterial,RAAS Inhibitor,8,3,
+Antibacterial,RAAS Inhibitor,7,3,
 Antibacterial,Various,4,3,
-Antidiabetic,Antiepileptic,8,3,
-Antidiabetic,Antineoplastic,9,5,
+Antidiabetic,Antiepileptic,8,2,
+Antidiabetic,Antineoplastic,8,4,
 Antidiabetic,Antineoplastic/Immuno (Other),5,0,
 Antidiabetic,Antiparasitic,1,0,
-Antidiabetic,Antiviral,5,1,
+Antidiabetic,Antiviral,4,1,
 Antidiabetic,Dermatological,5,0,
+Antidiabetic,Genitourinary,18,4,
 Antidiabetic,Hormonal,16,5,
-Antidiabetic,Nervous System (Other),4,2,
-Antidiabetic,Respiratory (Other),15,4,
+Antidiabetic,Immunosuppressant,19,2,
+Antidiabetic,Nervous System (Other),4,3,
+Antidiabetic,Respiratory (Other),14,3,
 Antidiabetic,Sensory,1,0,
 Antidiabetic,Various,4,4,
-Antiepileptic,Antineoplastic,6,3,
-Antiepileptic,Antithrombotic,13,6,
-Antiepileptic,Antiviral,2,2,
-Antiepileptic,Beta Blocker,11,3,
+Antiepileptic,Antineoplastic,6,4,
+Antiepileptic,Antithrombotic,8,4,
+Antiepileptic,Antiviral,2,1,
+Antiepileptic,Beta Blocker,10,2,
 Antiepileptic,Blood (Other),11,2,
-Antiepileptic,Cardiovascular (Other),19,9,
-Antiepileptic,Corticosteroid,15,3,
-Antiepileptic,Genitourinary,3,1,
+Antiepileptic,Cardiovascular (Other),16,9,
+Antiepileptic,Corticosteroid,12,2,
+Antiepileptic,Genitourinary,2,1,
 Antiepileptic,Hormonal,7,0,
-Antiepileptic,Immunosuppressant,3,1,
-Antiepileptic,Lipid Modifying,11,3,
-Antiepileptic,Musculoskeletal (Other),8,2,
-Antiepileptic,Nervous System (Other),6,2,
-Antiepileptic,RAAS Inhibitor,5,1,
-Antiepileptic,Respiratory (Other),8,2,
-Antineoplastic,Antiparasitic,4,1,
-Antineoplastic,Beta Blocker,17,7,
-Antineoplastic,Dermatological,4,1,
+Antiepileptic,Immunosuppressant,2,0,
+Antiepileptic,Lipid Modifying,10,3,
+Antiepileptic,Musculoskeletal (Other),6,2,
+Antiepileptic,Nervous System (Other),5,1,
+Antiepileptic,RAAS Inhibitor,4,0,
+Antiepileptic,Respiratory (Other),8,3,
+Antineoplastic,Antiparasitic,3,0,
+Antineoplastic,Beta Blocker,14,6,
+Antineoplastic,Dermatological,5,1,
 Antineoplastic,Genitourinary,3,2,
-Antineoplastic,Hormonal,16,5,
+Antineoplastic,Hormonal,15,6,
 Antineoplastic,Psychoanaleptic,11,0,
-Antineoplastic,Psycholeptic,10,6,
-Antineoplastic,RAAS Inhibitor,15,2,
-Antineoplastic,Respiratory (Other),17,8,
+Antineoplastic,Psycholeptic,9,5,
+Antineoplastic,RAAS Inhibitor,13,2,
+Antineoplastic,Respiratory (Other),18,9,
 Antineoplastic,Sensory,1,0,
 Antineoplastic,Various,19,4,
-Antineoplastic/Immuno (Other),Antithrombotic,10,2,
-Antineoplastic/Immuno (Other),Antiviral,3,2,
+Antineoplastic/Immuno (Other),Antineoplastic/Immuno (Other),19,1,
+Antineoplastic/Immuno (Other),Antithrombotic,9,2,
+Antineoplastic/Immuno (Other),Antiviral,3,3,
 Antineoplastic/Immuno (Other),Beta Blocker,3,1,
 Antineoplastic/Immuno (Other),Blood (Other),1,0,
 Antineoplastic/Immuno (Other),Cardiovascular (Other),6,4,
-Antineoplastic/Immuno (Other),Corticosteroid,10,6,
+Antineoplastic/Immuno (Other),Corticosteroid,9,5,
 Antineoplastic/Immuno (Other),Genitourinary,3,0,
 Antineoplastic/Immuno (Other),Hormonal,4,0,
 Antineoplastic/Immuno (Other),Immunosuppressant,3,1,
-Antineoplastic/Immuno (Other),Lipid Modifying,9,2,
-Antineoplastic/Immuno (Other),Musculoskeletal (Other),12,1,
+Antineoplastic/Immuno (Other),Lipid Modifying,8,1,
+Antineoplastic/Immuno (Other),Musculoskeletal (Other),9,1,
 Antineoplastic/Immuno (Other),RAAS Inhibitor,2,0,
 Antineoplastic/Immuno (Other),Various,1,1,
 Antiparasitic,Antithrombotic,3,1,
@@ -351,105 +350,107 @@ Antiparasitic,Corticosteroid,9,4,
 Antiparasitic,Dermatological,1,1,
 Antiparasitic,Genitourinary,2,1,
 Antiparasitic,Hormonal,1,0,
-Antiparasitic,Immunosuppressant,19,3,
+Antiparasitic,Immunosuppressant,18,3,
 Antiparasitic,Lipid Modifying,3,0,
 Antiparasitic,Musculoskeletal (Other),5,1,
 Antiparasitic,Psychoanaleptic,5,0,
 Antiparasitic,RAAS Inhibitor,3,1,
 Antiparasitic,Respiratory (Other),2,0,
 Antiparasitic,Various,1,1,
-Antithrombotic,Antiviral,10,3,
-Antithrombotic,Dermatological,5,0,
+Antithrombotic,Antiviral,9,3,
+Antithrombotic,Dermatological,4,1,
 Antithrombotic,Hormonal,8,3,
-Antithrombotic,Nervous System (Other),13,5,
-Antithrombotic,Sensory,4,1,
+Antithrombotic,Nervous System (Other),10,3,
+Antithrombotic,Sensory,3,0,
 Antithrombotic,Various,7,7,
-Antiviral,Beta Blocker,5,2,
-Antiviral,Blood (Other),7,3,
+Antiviral,Beta Blocker,5,3,
+Antiviral,Blood (Other),7,2,
 Antiviral,Cardiovascular (Other),9,2,
-Antiviral,Genitourinary,3,0,
+Antiviral,Corticosteroid,19,3,
+Antiviral,Genitourinary,2,0,
 Antiviral,Hormonal,2,0,
+Antiviral,Immunosuppressant,17,4,
 Antiviral,Lipid Modifying,5,2,
-Antiviral,Musculoskeletal (Other),5,1,
-Antiviral,Psychoanaleptic,12,2,
-Antiviral,Psycholeptic,10,6,
+Antiviral,Musculoskeletal (Other),5,2,
+Antiviral,Psychoanaleptic,10,2,
+Antiviral,Psycholeptic,10,5,
 Antiviral,RAAS Inhibitor,4,0,
 Antiviral,Respiratory (Other),6,0,
 Antiviral,Various,1,0,
 Beta Blocker,Beta Blocker,2,1,
-Beta Blocker,Blood (Other),19,8,
-Beta Blocker,Corticosteroid,16,8,
+Beta Blocker,Blood (Other),18,8,
+Beta Blocker,Corticosteroid,15,5,
 Beta Blocker,Dermatological,3,0,
-Beta Blocker,Genitourinary,12,1,
-Beta Blocker,Hormonal,8,3,
-Beta Blocker,Musculoskeletal (Other),17,6,
-Beta Blocker,Nervous System (Other),5,2,
-Beta Blocker,Respiratory (Other),16,3,
+Beta Blocker,Genitourinary,12,4,
+Beta Blocker,Hormonal,6,1,
+Beta Blocker,Musculoskeletal (Other),17,5,
+Beta Blocker,Nervous System (Other),5,1,
+Beta Blocker,Respiratory (Other),17,2,
 Beta Blocker,Sensory,1,0,
 Beta Blocker,Various,2,2,
 Blood (Other),Dermatological,3,1,
-Blood (Other),Genitourinary,19,10,
 Blood (Other),Hormonal,6,2,
-Blood (Other),Nervous System (Other),5,2,
+Blood (Other),Nervous System (Other),4,2,
 Blood (Other),Sensory,1,0,
 Blood (Other),Various,7,6,
 Cardiovascular (Other),Dermatological,8,2,
-Cardiovascular (Other),Nervous System (Other),9,5,
+Cardiovascular (Other),Nervous System (Other),9,6,
 Cardiovascular (Other),Sensory,3,1,
 Cardiovascular (Other),Various,18,18,
-Corticosteroid,Dermatological,14,2,
-Corticosteroid,Genitourinary,12,2,
-Corticosteroid,Hormonal,11,1,
-Corticosteroid,Nervous System (Other),3,0,
+Corticosteroid,Dermatological,12,2,
+Corticosteroid,Genitourinary,12,3,
+Corticosteroid,Hormonal,9,1,
+Corticosteroid,Nervous System (Other),3,2,
 Corticosteroid,Sensory,1,0,
 Corticosteroid,Various,5,3,
 Dermatological,Dermatological,1,0,
 Dermatological,Genitourinary,1,0,
 Dermatological,Hormonal,3,0,
-Dermatological,Immunosuppressant,8,1,
+Dermatological,Immunosuppressant,7,1,
 Dermatological,Lipid Modifying,6,0,
 Dermatological,Musculoskeletal (Other),2,1,
 Dermatological,Psychoanaleptic,5,0,
 Dermatological,Psycholeptic,2,0,
 Dermatological,RAAS Inhibitor,2,0,
-Dermatological,Respiratory (Other),8,1,
-Genitourinary,Genitourinary,8,0,
+Dermatological,Respiratory (Other),9,2,
+Genitourinary,Genitourinary,8,1,
 Genitourinary,Hormonal,12,2,
-Genitourinary,Immunosuppressant,7,1,
-Genitourinary,Musculoskeletal (Other),7,4,
+Genitourinary,Immunosuppressant,7,2,
+Genitourinary,Musculoskeletal (Other),6,4,
 Genitourinary,Nervous System (Other),3,3,
-Genitourinary,Psycholeptic,15,2,
+Genitourinary,Psycholeptic,14,3,
 Genitourinary,RAAS Inhibitor,17,0,
-Genitourinary,Respiratory (Other),8,1,
+Genitourinary,Respiratory (Other),7,0,
 Genitourinary,Sensory,1,0,
 Genitourinary,Various,3,3,
 Hormonal,Hormonal,2,0,
 Hormonal,Lipid Modifying,8,0,
 Hormonal,Musculoskeletal (Other),11,1,
 Hormonal,Nervous System (Other),8,2,
-Hormonal,Psychoanaleptic,19,0,
-Hormonal,Psycholeptic,18,2,
+Hormonal,Psychoanaleptic,18,0,
+Hormonal,Psycholeptic,17,2,
 Hormonal,RAAS Inhibitor,12,2,
-Hormonal,Respiratory (Other),10,1,
+Hormonal,Respiratory (Other),10,0,
 Hormonal,Sensory,2,0,
 Hormonal,Various,1,1,
 Immunosuppressant,Nervous System (Other),6,1,
-Immunosuppressant,Psycholeptic,10,2,
+Immunosuppressant,Psycholeptic,10,3,
 Immunosuppressant,Various,2,1,
-Lipid Modifying,Nervous System (Other),12,2,
+Lipid Modifying,Nervous System (Other),11,2,
 Lipid Modifying,Sensory,3,0,
-Lipid Modifying,Various,5,5,
+Lipid Modifying,Various,4,4,
 Musculoskeletal (Other),Musculoskeletal (Other),5,0,
-Musculoskeletal (Other),Nervous System (Other),2,0,
-Musculoskeletal (Other),Respiratory (Other),15,4,
-Musculoskeletal (Other),Various,1,1,
+Musculoskeletal (Other),Nervous System (Other),1,0,
+Musculoskeletal (Other),Respiratory (Other),17,3,
+Musculoskeletal (Other),Various,2,2,
 Nervous System (Other),RAAS Inhibitor,2,0,
 Nervous System (Other),Respiratory (Other),2,0,
-Psychoanaleptic,Various,10,9,
+Psychoanaleptic,Various,7,7,
 Psycholeptic,Various,7,7,
 RAAS Inhibitor,RAAS Inhibitor,1,0,
-RAAS Inhibitor,Respiratory (Other),14,3,
+RAAS Inhibitor,Respiratory (Other),12,2,
 RAAS Inhibitor,Sensory,1,0,
 RAAS Inhibitor,Various,2,2,
+Respiratory (Other),Respiratory (Other),19,2,
 Respiratory (Other),Various,5,5,
 Sensory,Sensory,6,0,

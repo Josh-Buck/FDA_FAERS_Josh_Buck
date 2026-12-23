@@ -1,31 +1,31 @@
 NUMBER,ADJUSTED,UNADJUSTED
-Pairs tested,111991,111991
-Signals,3084,24114
-Signals (% of pairs),2.7537927154860657,21.532087399880346
-High-confidence signals,1066,4430
-"Median odds ratio, all pairs",1.04614841361637,1.7248757389223008
-"Median odds ratio, high-confidence",2.3547545351121935,2.568943935384376
-Pairs tested in both halves,51379.0,51379.0
-First-half signals (tested again),1139.0,9807.0
-First-half signals that repeat,418.0,5389.0
-Repeat (%),36.698859,54.950546
-"Repeat, low (drugs resampled)",28.94544,51.306988
-"Repeat, high (drugs resampled)",44.347039,58.560751
-Base rate (%),2.473773,21.827984
-Repeat / base rate,14.835176469304177,2.5174356917248977
-Repeat in random splits (%),56.361628,61.687527
-"Repeat, high-confidence type (%)",48.370927,69.062119
-Cohen kappa,0.3313,0.3881
-Correlation of log odds ratios,0.4817,0.5462
-Spearman correlation,0.4546,0.5278
-Same-class pairs that are signals (%),4.21,21.04
-Different-class pairs that are signals (%),2.913,22.912
-Same-class signals that repeat (%),45.63,56.13
-Different-class signals that repeat (%),34.65,55.2
-Mixed model slope,0.3940228109363516,0.4522561058501265
-Mixed model ICC,0.0518617587646727,0.0478513112714761
-Drugs in the network,329,513
+Pairs tested,106970,106970
+Signals,2676,23875
+Signals (% of pairs),2.5016359727026267,22.319341871552773
+High-confidence signals,968,4239
+"Median odds ratio, all pairs",1.0387649772232175,1.7107659938146869
+"Median odds ratio, high-confidence",2.3726642543595213,2.5666799795687707
+Pairs tested in both halves,49231.0,49231.0
+First-half signals (tested again),987.0,9124.0
+First-half signals that repeat,368.0,5138.0
+Repeat (%),37.284701,56.313021
+"Repeat, low (drugs resampled)",28.949899,52.30113
+"Repeat, high (drugs resampled)",45.13022,59.992209
+Base rate (%),2.279052,21.657086
+Repeat / base rate,16.359741243288877,2.6002122815599478
+Repeat in random splits (%),55.096143,62.436896
+"Repeat, high-confidence type (%)",47.752809,69.745223
+Cohen kappa,0.3348,0.3994
+Correlation of log odds ratios,0.4912,0.5582
+Spearman correlation,0.4625,0.5386
+Same-class pairs that are signals (%),3.812,21.201
+Different-class pairs that are signals (%),2.575,23.396
+Same-class signals that repeat (%),46.47,55.74
+Different-class signals that repeat (%),35.04,56.67
+Mixed model slope,0.4092389725654895,0.4695145431190488
+Mixed model ICC,0.0512632916727586,0.0475806000239466
+Drugs in the network,310,506
 Largest hub,OXYGEN,FUROSEMIDE
-Its partners,71,229
+Its partners,73,226
 Class in the most signals,Cardiovascular (Other),Alimentary/Metabolism
-Its signals,234,1243
+Its signals,223,1225

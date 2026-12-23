@@ -1,0 +1,7 @@
+Data,Adjusted high-confidence,"Above product, own cutoff","Above product, real data's cutoff",Robust
+"Made up, draw 1, penalty 10",966,3,32,3
+"Made up, draw 2, penalty 1",1050,5,25,7
+"Made up, draw 3, penalty 1",974,4,22,5
+"Made up, draw 4, penalty 1",931,5,14,8
+"Made up, draw 5, penalty 0.1",1006,6,31,10
+Real data,968,237,237,100

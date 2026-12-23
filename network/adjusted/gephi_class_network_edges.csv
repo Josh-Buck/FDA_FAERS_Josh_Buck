@@ -1,219 +1,211 @@
 Source,Target,DDI_COUNT,AVG_ROR,MAX_ROR,ELIGIBLE,PCT_OF_ELIGIBLE,Weight,Type
-Alimentary/Metabolism,Cardiovascular (Other),39,2.21,2.77,304,12.83,39,Undirected
-Alimentary/Metabolism,Antineoplastic,29,2.83,5.04,139,20.86,29,Undirected
-Analgesic/Opioid,Psycholeptic,27,2.71,6.39,120,22.5,27,Undirected
-Antibacterial,Corticosteroid,23,2.81,4.58,72,31.94,23,Undirected
-Psychoanaleptic,Psycholeptic,21,2.53,5.05,159,13.21,21,Undirected
-Alimentary/Metabolism,Antibacterial,18,2.54,3.76,120,15.0,18,Undirected
-Blood (Other),Cardiovascular (Other),18,2.66,4.47,66,27.27,18,Undirected
-Analgesic/Opioid,Cardiovascular (Other),17,2.14,2.71,98,17.35,17,Undirected
-Cardiovascular (Other),Various,15,2.52,5.39,18,83.33,15,Undirected
-Anti-infective (Other),Antibacterial,15,2.53,3.72,67,22.39,15,Undirected
-Cardiovascular (Other),Genitourinary,15,2.57,3.32,55,27.27,15,Undirected
-Antibacterial,Antineoplastic,14,2.57,3.5,53,26.42,14,Undirected
-Antibacterial,Immunosuppressant,14,2.41,3.46,44,31.82,14,Undirected
-Alimentary/Metabolism,Analgesic/Opioid,13,2.42,3.67,254,5.12,13,Undirected
-Antithrombotic,Cardiovascular (Other),12,2.45,3.0,104,11.54,12,Undirected
-Analgesic/Opioid,Psychoanaleptic,12,3.35,6.82,113,10.62,12,Undirected
-Alimentary/Metabolism,Various,12,2.52,4.53,29,41.38,12,Undirected
-Antibacterial,Antithrombotic,11,2.5,3.29,42,26.19,11,Undirected
-Alimentary/Metabolism,Psycholeptic,11,2.52,3.56,175,6.29,11,Undirected
-Anti-asthmatic,Cardiovascular (Other),10,2.27,2.69,95,10.53,10,Undirected
-Alimentary/Metabolism,Psychoanaleptic,10,2.63,4.15,190,5.26,10,Undirected
-Anti-infective (Other),Antineoplastic,10,3.11,5.08,32,31.25,10,Undirected
-Alimentary/Metabolism,Blood (Other),9,2.68,4.22,150,6.0,9,Undirected
-Antiepileptic,Psycholeptic,9,2.31,2.87,95,9.47,9,Undirected
-Antibacterial,Cardiovascular (Other),9,2.78,4.51,41,21.95,9,Undirected
-Anti-inflammatory (NSAID),Immunosuppressant,9,3.59,6.4,46,19.57,9,Undirected
-Cardiovascular (Other),Psycholeptic,9,2.32,2.79,62,14.52,9,Undirected
-Anti-asthmatic,Various,8,2.3,2.73,13,61.54,8,Undirected
-Psychoanaleptic,Various,8,2.76,4.62,10,80.0,8,Undirected
-Cardiovascular (Other),Corticosteroid,8,3.0,4.88,50,16.0,8,Undirected
-Analgesic/Opioid,Immunosuppressant,7,4.02,5.56,67,10.45,7,Undirected
-Antineoplastic,Antiviral,7,2.95,4.69,40,17.5,7,Undirected
-Analgesic/Opioid,Antineoplastic,7,2.96,5.25,56,12.5,7,Undirected
-Analgesic/Opioid,Antibacterial,7,2.56,3.1,52,13.46,7,Undirected
-Analgesic/Opioid,Anesthetic,7,3.12,5.26,37,18.92,7,Undirected
-Antineoplastic,Cardiovascular (Other),6,2.47,3.72,34,17.65,6,Undirected
-Analgesic/Opioid,Various,6,4.08,8.29,20,30.0,6,Undirected
-Anti-infective (Other),Corticosteroid,6,2.45,3.02,33,18.18,6,Undirected
-Analgesic/Opioid,Corticosteroid,6,2.63,3.61,54,11.11,6,Undirected
-Alimentary/Metabolism,Antiepileptic,6,2.37,2.8,52,11.54,6,Undirected
-Antibacterial,Antiviral,6,2.62,3.27,23,26.09,6,Undirected
-Cardiovascular (Other),Psychoanaleptic,6,2.39,2.86,68,8.82,6,Undirected
-Alimentary/Metabolism,Antithrombotic,6,2.59,3.73,146,4.11,6,Undirected
-Anti-inflammatory (NSAID),Psycholeptic,5,2.72,3.43,22,22.73,5,Undirected
-Analgesic/Opioid,Nervous System (Other),5,2.22,2.3,27,18.52,5,Undirected
-Alimentary/Metabolism,Musculoskeletal (Other),5,2.34,2.66,110,4.55,5,Undirected
-Antineoplastic,Blood (Other),5,2.64,3.53,49,10.2,5,Undirected
-Antineoplastic,Corticosteroid,5,2.6,3.72,149,3.36,5,Undirected
-Anesthetic,Psycholeptic,5,3.19,4.91,25,20.0,5,Undirected
-Antibacterial,Respiratory (Other),5,2.72,3.59,22,22.73,5,Undirected
-Cardiovascular (Other),Hormonal,5,2.21,2.36,32,15.62,5,Undirected
-Psycholeptic,Various,5,3.28,6.81,7,71.43,5,Undirected
-Antineoplastic,Respiratory (Other),5,2.49,2.82,17,29.41,5,Undirected
-Antineoplastic,Antineoplastic/Immuno (Other),5,2.6,3.02,61,8.2,5,Undirected
-Antineoplastic,Psycholeptic,5,2.99,4.49,10,50.0,5,Undirected
-Alimentary/Metabolism,Antidiabetic,5,2.7,3.91,148,3.38,5,Undirected
-Anesthetic,Cardiovascular (Other),4,2.37,2.88,13,30.77,4,Undirected
-Analgesic/Opioid,Antithrombotic,4,2.56,3.1,54,7.41,4,Undirected
-Antibacterial,Blood (Other),4,2.27,2.42,30,13.33,4,Undirected
-Antineoplastic,Musculoskeletal (Other),4,2.61,3.27,33,12.12,4,Undirected
-Cardiovascular (Other),Lipid Modifying,4,2.46,2.8,82,4.88,4,Undirected
-Antithrombotic,Various,4,2.59,3.24,7,57.14,4,Undirected
-Antibacterial,Antidiabetic,4,2.55,3.85,13,30.77,4,Undirected
-Antidiabetic,Psychoanaleptic,4,2.27,2.49,54,7.41,4,Undirected
-Analgesic/Opioid,Anti-inflammatory (NSAID),4,2.27,2.6,51,7.84,4,Undirected
-Anti-asthmatic,Antibacterial,4,3.13,4.93,45,8.89,4,Undirected
-Alimentary/Metabolism,Anesthetic,4,2.39,2.86,29,13.79,4,Undirected
-Alimentary/Metabolism,Corticosteroid,4,2.29,2.53,163,2.45,4,Undirected
-Analgesic/Opioid,Antidiabetic,4,2.28,2.55,60,6.67,4,Undirected
-Blood (Other),Genitourinary,4,2.56,3.06,19,21.05,4,Undirected
-Cardiovascular (Other),RAAS Inhibitor,4,2.58,3.05,81,4.94,4,Undirected
-Corticosteroid,Immunosuppressant,4,3.43,4.92,102,3.92,4,Undirected
-Alimentary/Metabolism,Anti-inflammatory (NSAID),3,2.13,2.25,81,3.7,3,Undirected
-Alimentary/Metabolism,Genitourinary,3,2.23,2.37,76,3.95,3,Undirected
-Anti-infective (Other),Immunosuppressant,3,2.73,3.78,22,13.64,3,Undirected
-Anesthetic,Various,3,2.29,2.74,3,100.0,3,Undirected
-Analgesic/Opioid,Antiepileptic,3,2.54,3.04,37,8.11,3,Undirected
-Anti-inflammatory (NSAID),Corticosteroid,3,2.71,3.26,26,11.54,3,Undirected
-Anti-inflammatory (NSAID),Dermatological,3,3.18,4.56,4,75.0,3,Undirected
-Anti-inflammatory (NSAID),RAAS Inhibitor,3,2.22,2.34,15,20.0,3,Undirected
-Anti-inflammatory (NSAID),Antibacterial,3,2.51,2.88,14,21.43,3,Undirected
-Antibacterial,Antineoplastic/Immuno (Other),3,2.49,2.73,4,75.0,3,Undirected
-Antithrombotic,Blood (Other),3,2.53,3.18,28,10.71,3,Undirected
-Antibacterial,Hormonal,3,2.59,3.0,15,20.0,3,Undirected
-Antineoplastic,Antithrombotic,3,2.11,2.18,40,7.5,3,Undirected
-Blood (Other),Various,3,2.65,3.37,7,42.86,3,Undirected
-Beta Blocker,Cardiovascular (Other),3,2.5,3.08,68,4.41,3,Undirected
-Alimentary/Metabolism,Immunosuppressant,3,2.48,2.77,152,1.97,3,Undirected
-Alimentary/Metabolism,Respiratory (Other),3,2.63,3.05,122,2.46,3,Undirected
-Alimentary/Metabolism,RAAS Inhibitor,3,2.65,3.22,104,2.88,3,Undirected
-Nervous System (Other),Psycholeptic,3,3.19,3.4,21,14.29,3,Undirected
-Antidiabetic,Antithrombotic,3,2.47,2.99,52,5.77,3,Undirected
-Antibacterial,Psycholeptic,3,2.51,2.72,11,27.27,3,Undirected
-Immunosuppressant,Musculoskeletal (Other),3,2.67,2.99,22,13.64,3,Undirected
-Psycholeptic,Respiratory (Other),3,2.77,3.35,33,9.09,3,Undirected
-Respiratory (Other),Various,3,2.26,2.68,5,60.0,3,Undirected
-Psychoanaleptic,RAAS Inhibitor,3,2.21,2.3,35,8.57,3,Undirected
-Lipid Modifying,Psychoanaleptic,2,2.2,2.29,43,4.65,2,Undirected
-Corticosteroid,Psycholeptic,2,2.01,2.01,34,5.88,2,Undirected
-Musculoskeletal (Other),RAAS Inhibitor,2,3.37,4.52,25,8.0,2,Undirected
-Corticosteroid,Musculoskeletal (Other),2,2.74,2.9,31,6.45,2,Undirected
-Cardiovascular (Other),Musculoskeletal (Other),2,2.33,2.63,40,5.0,2,Undirected
-Genitourinary,Various,2,2.21,2.29,3,66.67,2,Undirected
-Blood (Other),Corticosteroid,2,3.51,4.46,34,5.88,2,Undirected
-Genitourinary,Psychoanaleptic,2,2.44,2.87,29,6.9,2,Undirected
-Musculoskeletal (Other),Psychoanaleptic,2,2.28,2.44,36,5.56,2,Undirected
-Antiviral,Corticosteroid,2,2.51,2.84,21,9.52,2,Undirected
-Antithrombotic,Respiratory (Other),2,2.13,2.15,23,8.7,2,Undirected
-Antithrombotic,Musculoskeletal (Other),2,2.16,2.26,26,7.69,2,Undirected
-Antiparasitic,Corticosteroid,2,2.5,2.87,9,22.22,2,Undirected
-Antithrombotic,Corticosteroid,2,2.15,2.21,33,6.06,2,Undirected
-Antithrombotic,Psycholeptic,2,2.39,2.73,36,5.56,2,Undirected
-Antineoplastic/Immuno (Other),Corticosteroid,2,2.53,3.0,10,20.0,2,Undirected
-Antineoplastic,Lipid Modifying,2,2.48,2.66,25,8.0,2,Undirected
-Antidiabetic,Cardiovascular (Other),2,2.24,2.34,89,2.25,2,Undirected
-Antiparasitic,Cardiovascular (Other),2,2.3,2.37,7,28.57,2,Undirected
-Immunosuppressant,RAAS Inhibitor,2,3.54,4.02,30,6.67,2,Undirected
-Antidiabetic,Various,2,2.24,2.27,4,50.0,2,Undirected
-Antidiabetic,Corticosteroid,2,2.33,2.4,26,7.69,2,Undirected
-Anti-asthmatic,Antidiabetic,2,3.08,3.99,42,4.76,2,Undirected
-Anti-inflammatory (NSAID),Antineoplastic,2,2.25,2.38,10,20.0,2,Undirected
-Anti-asthmatic,RAAS Inhibitor,2,2.59,3.18,34,5.88,2,Undirected
-Anesthetic,Anti-inflammatory (NSAID),2,2.33,2.45,7,28.57,2,Undirected
-Alimentary/Metabolism,Antineoplastic/Immuno (Other),2,2.06,2.09,20,10.0,2,Undirected
-Alimentary/Metabolism,Anti-infective (Other),2,2.18,2.3,35,5.71,2,Undirected
-Alimentary/Metabolism,Nervous System (Other),2,2.11,2.21,38,5.26,2,Undirected
-Analgesic/Opioid,Respiratory (Other),2,3.24,4.35,51,3.92,2,Undirected
-Anti-asthmatic,Antithrombotic,2,2.19,2.22,40,5.0,2,Undirected
-Anti-inflammatory (NSAID),Antithrombotic,2,2.56,3.05,14,14.29,2,Undirected
-Anti-inflammatory (NSAID),Musculoskeletal (Other),2,2.77,3.5,16,12.5,2,Undirected
-Alimentary/Metabolism,Lipid Modifying,2,2.29,2.45,150,1.33,2,Undirected
-Cardiovascular (Other),Respiratory (Other),2,2.11,2.19,44,4.55,2,Undirected
-Beta Blocker,Psycholeptic,2,2.28,2.29,34,5.88,2,Undirected
-Beta Blocker,Hormonal,2,2.14,2.15,8,25.0,2,Undirected
-Antibacterial,Various,2,2.34,2.36,4,50.0,2,Undirected
-Antiepileptic,Psychoanaleptic,2,2.1,2.15,48,4.17,2,Undirected
-Antibacterial,Lipid Modifying,2,2.32,2.49,23,8.7,2,Undirected
-Anti-infective (Other),Antiepileptic,1,2.16,2.16,5,20.0,1,Undirected
-Anesthetic,Blood (Other),1,3.07,3.07,7,14.29,1,Undirected
-Anesthetic,Antithrombotic,1,2.94,2.94,6,16.67,1,Undirected
-Analgesic/Opioid,RAAS Inhibitor,1,2.1,2.1,45,2.22,1,Undirected
-Anesthetic,Corticosteroid,1,2.54,2.54,9,11.11,1,Undirected
-Anesthetic,Nervous System (Other),1,4.92,4.92,1,100.0,1,Undirected
-Analgesic/Opioid,Antineoplastic/Immuno (Other),1,2.41,2.41,9,11.11,1,Undirected
-Analgesic/Opioid,Anti-infective (Other),1,2.72,2.72,16,6.25,1,Undirected
-Analgesic/Opioid,Blood (Other),1,2.3,2.3,46,2.17,1,Undirected
-Anesthetic,Musculoskeletal (Other),1,2.15,2.15,11,9.09,1,Undirected
-Alimentary/Metabolism,Hormonal,1,2.89,2.89,55,1.82,1,Undirected
-Alimentary/Metabolism,Beta Blocker,1,2.04,2.04,100,1.0,1,Undirected
-Alimentary/Metabolism,Dermatological,1,2.69,2.69,18,5.56,1,Undirected
-Alimentary/Metabolism,Anti-asthmatic,1,2.03,2.03,200,0.5,1,Undirected
-Anti-asthmatic,Blood (Other),1,2.06,2.06,41,2.44,1,Undirected
-Anesthetic,Genitourinary,1,2.11,2.11,3,33.33,1,Undirected
-Anesthetic,Psychoanaleptic,1,2.95,2.95,10,10.0,1,Undirected
-Anti-inflammatory (NSAID),Various,1,2.03,2.03,2,50.0,1,Undirected
-Anti-inflammatory (NSAID),Psychoanaleptic,1,2.2,2.2,37,2.7,1,Undirected
-Anti-inflammatory (NSAID),Lipid Modifying,1,2.01,2.01,13,7.69,1,Undirected
-Anti-inflammatory (NSAID),Blood (Other),1,2.65,2.65,17,5.88,1,Undirected
-Anti-inflammatory (NSAID),Antiepileptic,1,2.02,2.02,9,11.11,1,Undirected
-Anti-inflammatory (NSAID),Antidiabetic,1,2.07,2.07,14,7.14,1,Undirected
-Anti-infective (Other),Musculoskeletal (Other),1,2.52,2.52,3,33.33,1,Undirected
-Anti-infective (Other),Cardiovascular (Other),1,2.36,2.36,10,10.0,1,Undirected
-Anti-asthmatic,Antiepileptic,1,2.12,2.12,18,5.56,1,Undirected
-Anti-asthmatic,Corticosteroid,1,2.08,2.08,51,1.96,1,Undirected
-Anti-asthmatic,Beta Blocker,1,2.31,2.31,26,3.85,1,Undirected
-Anti-asthmatic,Antineoplastic,1,2.09,2.09,16,6.25,1,Undirected
-Antiparasitic,Immunosuppressant,1,2.16,2.16,19,5.26,1,Undirected
-Antiparasitic,Dermatological,1,2.58,2.58,1,100.0,1,Undirected
-Antithrombotic,Psychoanaleptic,1,3.22,3.22,39,2.56,1,Undirected
-Antiparasitic,Various,1,2.98,2.98,1,100.0,1,Undirected
-Antidiabetic,Musculoskeletal (Other),1,2.09,2.09,20,5.0,1,Undirected
-Antidiabetic,Lipid Modifying,1,2.7,2.7,70,1.43,1,Undirected
-Antibacterial,Antiparasitic,1,2.66,2.66,4,25.0,1,Undirected
-Antibacterial,Beta Blocker,1,2.21,2.21,14,7.14,1,Undirected
-Antibacterial,Psychoanaleptic,1,2.18,2.18,14,7.14,1,Undirected
-Antibacterial,Antiepileptic,1,2.74,2.74,5,20.0,1,Undirected
-Antineoplastic,RAAS Inhibitor,1,2.07,2.07,15,6.67,1,Undirected
-Antineoplastic/Immuno (Other),Beta Blocker,1,2.01,2.01,3,33.33,1,Undirected
-Antiepileptic,Respiratory (Other),1,2.36,2.36,8,12.5,1,Undirected
-Antineoplastic,Hormonal,1,2.29,2.29,16,6.25,1,Undirected
-Antidiabetic,Blood (Other),1,2.15,2.15,28,3.57,1,Undirected
-Antidiabetic,Respiratory (Other),1,2.19,2.19,15,6.67,1,Undirected
-Antiepileptic,Antithrombotic,1,2.34,2.34,13,7.69,1,Undirected
-Antiepileptic,Blood (Other),1,3.17,3.17,11,9.09,1,Undirected
-Antiepileptic,Cardiovascular (Other),1,2.62,2.62,19,5.26,1,Undirected
-Antiepileptic,Nervous System (Other),1,2.05,2.05,6,16.67,1,Undirected
-Antithrombotic,Nervous System (Other),1,2.17,2.17,13,7.69,1,Undirected
-Antithrombotic,Genitourinary,1,2.45,2.45,26,3.85,1,Undirected
-Corticosteroid,Dermatological,1,2.11,2.11,14,7.14,1,Undirected
-Corticosteroid,Genitourinary,1,2.21,2.21,12,8.33,1,Undirected
-Dermatological,Immunosuppressant,1,2.6,2.6,8,12.5,1,Undirected
-Corticosteroid,Various,1,2.1,2.1,5,20.0,1,Undirected
-Blood (Other),Immunosuppressant,1,2.44,2.44,41,2.44,1,Undirected
-Blood (Other),Respiratory (Other),1,2.04,2.04,25,4.0,1,Undirected
-Blood (Other),Musculoskeletal (Other),1,2.12,2.12,21,4.76,1,Undirected
-Blood (Other),Dermatological,1,3.45,3.45,3,33.33,1,Undirected
-Antiviral,Immunosuppressant,1,4.42,4.42,24,4.17,1,Undirected
-Beta Blocker,Various,1,2.56,2.56,2,50.0,1,Undirected
-Cardiovascular (Other),Immunosuppressant,1,2.1,2.1,36,2.78,1,Undirected
-Blood (Other),Lipid Modifying,1,2.07,2.07,25,4.0,1,Undirected
-Dermatological,Respiratory (Other),1,3.32,3.32,8,12.5,1,Undirected
-Genitourinary,Immunosuppressant,1,2.01,2.01,7,14.29,1,Undirected
-Lipid Modifying,Psycholeptic,1,2.44,2.44,36,2.78,1,Undirected
-Lipid Modifying,Musculoskeletal (Other),1,2.37,2.37,27,3.7,1,Undirected
-Immunosuppressant,Respiratory (Other),1,2.25,2.25,22,4.55,1,Undirected
-Immunosuppressant,Psycholeptic,1,2.39,2.39,10,10.0,1,Undirected
-Hormonal,Various,1,2.12,2.12,1,100.0,1,Undirected
-Genitourinary,Psycholeptic,1,2.11,2.11,15,6.67,1,Undirected
-Genitourinary,Respiratory (Other),1,2.29,2.29,8,12.5,1,Undirected
-Hormonal,Nervous System (Other),1,2.19,2.19,8,12.5,1,Undirected
-Dermatological,Musculoskeletal (Other),1,4.61,4.61,2,50.0,1,Undirected
-Musculoskeletal (Other),Various,1,2.24,2.24,1,100.0,1,Undirected
-Lipid Modifying,Various,1,2.24,2.24,5,20.0,1,Undirected
-Musculoskeletal (Other),Psycholeptic,1,2.59,2.59,24,4.17,1,Undirected
-Musculoskeletal (Other),Respiratory (Other),1,2.44,2.44,15,6.67,1,Undirected
-Psycholeptic,RAAS Inhibitor,1,2.2,2.2,24,4.17,1,Undirected
-RAAS Inhibitor,Respiratory (Other),1,2.06,2.06,14,7.14,1,Undirected
-RAAS Inhibitor,Various,1,2.48,2.48,2,50.0,1,Undirected
+Alimentary/Metabolism,Cardiovascular (Other),36,2.29,2.85,294,12.24,36,Undirected
+Alimentary/Metabolism,Antineoplastic,24,2.94,5.09,130,18.46,24,Undirected
+Analgesic/Opioid,Psycholeptic,21,2.88,7.37,113,18.58,21,Undirected
+Antibacterial,Corticosteroid,17,2.87,4.41,65,26.15,17,Undirected
+Cardiovascular (Other),Genitourinary,17,2.63,3.5,52,32.69,17,Undirected
+Alimentary/Metabolism,Antibacterial,15,2.69,3.87,107,14.02,15,Undirected
+Cardiovascular (Other),Various,15,2.53,5.55,18,83.33,15,Undirected
+Blood (Other),Cardiovascular (Other),15,2.72,4.25,65,23.08,15,Undirected
+Alimentary/Metabolism,Various,14,2.55,5.14,29,48.28,14,Undirected
+Analgesic/Opioid,Cardiovascular (Other),14,2.27,2.71,95,14.74,14,Undirected
+Anti-asthmatic,Cardiovascular (Other),13,2.31,3.04,91,14.29,13,Undirected
+Alimentary/Metabolism,Analgesic/Opioid,13,2.42,3.54,253,5.14,13,Undirected
+Antibacterial,Antineoplastic,13,2.62,3.7,47,27.66,13,Undirected
+Antithrombotic,Cardiovascular (Other),12,2.45,3.13,100,12.0,12,Undirected
+Psychoanaleptic,Psycholeptic,11,2.42,3.38,142,7.75,11,Undirected
+Anti-inflammatory (NSAID),Immunosuppressant,9,3.73,6.24,45,20.0,9,Undirected
+Alimentary/Metabolism,Antithrombotic,9,2.56,4.19,141,6.38,9,Undirected
+Anti-infective (Other),Antibacterial,9,2.55,3.15,60,15.0,9,Undirected
+Antibacterial,Cardiovascular (Other),9,2.76,3.68,39,23.08,9,Undirected
+Analgesic/Opioid,Psychoanaleptic,9,3.46,5.94,107,8.41,9,Undirected
+Antiepileptic,Psycholeptic,9,2.39,2.76,85,10.59,9,Undirected
+Analgesic/Opioid,Various,8,4.64,10.0,18,44.44,8,Undirected
+Cardiovascular (Other),Psycholeptic,8,2.38,3.15,59,13.56,8,Undirected
+Antibacterial,Antithrombotic,8,2.69,2.99,36,22.22,8,Undirected
+Antibacterial,Immunosuppressant,8,2.52,3.61,33,24.24,8,Undirected
+Anti-asthmatic,Various,8,2.35,2.91,13,61.54,8,Undirected
+Analgesic/Opioid,Antibacterial,8,2.36,2.64,49,16.33,8,Undirected
+Anti-infective (Other),Antineoplastic,7,3.35,5.3,22,31.82,7,Undirected
+Antineoplastic,Blood (Other),7,2.5,3.49,48,14.58,7,Undirected
+Cardiovascular (Other),Corticosteroid,7,3.09,4.67,50,14.0,7,Undirected
+Alimentary/Metabolism,Psycholeptic,7,2.73,4.17,169,4.14,7,Undirected
+Alimentary/Metabolism,Blood (Other),7,2.56,4.29,151,4.64,7,Undirected
+Alimentary/Metabolism,Antidiabetic,7,2.48,4.07,142,4.93,7,Undirected
+Alimentary/Metabolism,Antiepileptic,7,2.35,2.85,49,14.29,7,Undirected
+Anti-inflammatory (NSAID),Psycholeptic,6,2.63,3.82,22,27.27,6,Undirected
+Antineoplastic,Corticosteroid,6,2.6,3.73,133,4.51,6,Undirected
+Analgesic/Opioid,Antineoplastic,6,3.22,5.52,54,11.11,6,Undirected
+Analgesic/Opioid,Immunosuppressant,6,4.05,5.65,63,9.52,6,Undirected
+Alimentary/Metabolism,Psychoanaleptic,6,2.79,3.78,186,3.23,6,Undirected
+Antineoplastic,Antineoplastic/Immuno (Other),6,2.49,3.05,56,10.71,6,Undirected
+Anti-infective (Other),Corticosteroid,5,2.63,3.08,28,17.86,5,Undirected
+Analgesic/Opioid,Anti-inflammatory (NSAID),5,2.33,2.62,50,10.0,5,Undirected
+Alimentary/Metabolism,Corticosteroid,5,2.12,2.22,155,3.23,5,Undirected
+Alimentary/Metabolism,Genitourinary,5,2.34,2.81,74,6.76,5,Undirected
+Antineoplastic,Respiratory (Other),5,2.71,3.29,18,27.78,5,Undirected
+Antineoplastic,Antiviral,5,3.3,5.51,36,13.89,5,Undirected
+Antineoplastic,Cardiovascular (Other),5,2.45,3.6,33,15.15,5,Undirected
+Blood (Other),Genitourinary,5,2.43,2.86,21,23.81,5,Undirected
+Psychoanaleptic,Various,5,2.69,3.37,7,71.43,5,Undirected
+Analgesic/Opioid,Anesthetic,5,2.94,4.0,32,15.62,5,Undirected
+Psycholeptic,Various,5,2.94,5.37,7,71.43,5,Undirected
+Antibacterial,Antiviral,5,2.58,3.04,22,22.73,5,Undirected
+Antibacterial,Respiratory (Other),5,2.77,3.65,20,25.0,5,Undirected
+Cardiovascular (Other),Psychoanaleptic,4,2.44,2.76,67,5.97,4,Undirected
+Antidiabetic,Psychoanaleptic,4,2.37,2.68,54,7.41,4,Undirected
+Antineoplastic,Psycholeptic,4,3.37,4.69,9,44.44,4,Undirected
+Antidiabetic,Antithrombotic,4,2.17,2.43,49,8.16,4,Undirected
+Immunosuppressant,Musculoskeletal (Other),4,2.98,4.44,23,17.39,4,Undirected
+Antineoplastic,Musculoskeletal (Other),4,2.6,3.33,30,13.33,4,Undirected
+Cardiovascular (Other),Lipid Modifying,4,2.4,3.17,78,5.13,4,Undirected
+Analgesic/Opioid,Blood (Other),4,2.19,2.69,45,8.89,4,Undirected
+Analgesic/Opioid,Nervous System (Other),4,2.41,2.95,26,15.38,4,Undirected
+Analgesic/Opioid,Corticosteroid,4,2.61,3.26,54,7.41,4,Undirected
+Analgesic/Opioid,Antithrombotic,4,2.86,3.87,53,7.55,4,Undirected
+Alimentary/Metabolism,Musculoskeletal (Other),4,2.27,2.67,109,3.67,4,Undirected
+Antithrombotic,Various,4,2.87,3.93,7,57.14,4,Undirected
+Immunosuppressant,RAAS Inhibitor,4,3.58,5.54,29,13.79,4,Undirected
+Anesthetic,Psycholeptic,3,2.88,3.45,20,15.0,3,Undirected
+Anesthetic,Various,3,2.25,2.49,3,100.0,3,Undirected
+Anti-asthmatic,Antithrombotic,3,2.21,2.46,40,7.5,3,Undirected
+Anti-inflammatory (NSAID),Psychoanaleptic,3,2.06,2.12,37,8.11,3,Undirected
+Alimentary/Metabolism,Immunosuppressant,3,2.47,2.67,148,2.03,3,Undirected
+Alimentary/Metabolism,Respiratory (Other),3,2.64,3.19,125,2.4,3,Undirected
+Analgesic/Opioid,Antidiabetic,3,2.18,2.37,60,5.0,3,Undirected
+Anti-inflammatory (NSAID),Corticosteroid,3,2.63,3.23,23,13.04,3,Undirected
+Anti-asthmatic,Antibacterial,3,2.47,2.6,44,6.82,3,Undirected
+Anti-inflammatory (NSAID),Antineoplastic,3,2.17,2.33,10,30.0,3,Undirected
+Antithrombotic,Blood (Other),3,2.71,3.11,27,11.11,3,Undirected
+Cardiovascular (Other),Musculoskeletal (Other),3,2.41,2.61,40,7.5,3,Undirected
+Cardiovascular (Other),Hormonal,3,2.17,2.25,29,10.34,3,Undirected
+Analgesic/Opioid,Respiratory (Other),3,2.97,4.7,53,5.66,3,Undirected
+Alimentary/Metabolism,Anesthetic,3,2.17,2.26,27,11.11,3,Undirected
+Antibacterial,Psycholeptic,3,2.69,3.57,11,27.27,3,Undirected
+Cardiovascular (Other),Respiratory (Other),3,2.27,2.31,43,6.98,3,Undirected
+Beta Blocker,Cardiovascular (Other),3,2.26,2.58,67,4.48,3,Undirected
+Blood (Other),Various,3,2.82,3.43,7,42.86,3,Undirected
+Cardiovascular (Other),RAAS Inhibitor,3,2.64,3.16,78,3.85,3,Undirected
+Antineoplastic,Lipid Modifying,3,2.32,2.54,25,12.0,3,Undirected
+Antibacterial,Blood (Other),3,2.53,2.81,29,10.34,3,Undirected
+Anti-inflammatory (NSAID),RAAS Inhibitor,3,2.33,2.53,15,20.0,3,Undirected
+Corticosteroid,Respiratory (Other),3,2.11,2.12,39,7.69,3,Undirected
+Nervous System (Other),Psycholeptic,3,3.54,3.92,21,14.29,3,Undirected
+Respiratory (Other),Various,3,2.21,2.43,5,60.0,3,Undirected
+Psychoanaleptic,RAAS Inhibitor,3,2.22,2.34,34,8.82,3,Undirected
+Corticosteroid,Musculoskeletal (Other),2,2.92,3.27,28,7.14,2,Undirected
+Musculoskeletal (Other),RAAS Inhibitor,2,3.48,4.44,24,8.33,2,Undirected
+Musculoskeletal (Other),Various,2,2.83,3.62,2,100.0,2,Undirected
+Genitourinary,Various,2,2.23,2.3,3,66.67,2,Undirected
+Immunosuppressant,Psycholeptic,2,3.85,5.46,10,20.0,2,Undirected
+Antithrombotic,Corticosteroid,2,2.37,2.42,32,6.25,2,Undirected
+Antibacterial,Various,2,2.15,2.21,4,50.0,2,Undirected
+Antidiabetic,Blood (Other),2,2.13,2.26,27,7.41,2,Undirected
+Antineoplastic/Immuno (Other),Corticosteroid,2,2.69,3.1,9,22.22,2,Undirected
+Antiepileptic,Cardiovascular (Other),2,2.24,2.47,16,12.5,2,Undirected
+Antiepileptic,Psychoanaleptic,2,2.14,2.2,43,4.65,2,Undirected
+Antithrombotic,Musculoskeletal (Other),2,2.18,2.32,26,7.69,2,Undirected
+Antiparasitic,Corticosteroid,2,2.39,2.75,9,22.22,2,Undirected
+Antidiabetic,Psycholeptic,2,2.17,2.28,31,6.45,2,Undirected
+Anti-inflammatory (NSAID),Antibacterial,2,2.33,2.49,10,20.0,2,Undirected
+Anesthetic,Anti-inflammatory (NSAID),2,2.19,2.23,6,33.33,2,Undirected
+Alimentary/Metabolism,RAAS Inhibitor,2,2.73,2.88,104,1.92,2,Undirected
+Anti-inflammatory (NSAID),Antithrombotic,2,2.4,2.69,14,14.29,2,Undirected
+Anti-asthmatic,RAAS Inhibitor,2,3.02,4.02,30,6.67,2,Undirected
+Anesthetic,Cardiovascular (Other),2,2.17,2.25,12,16.67,2,Undirected
+Alimentary/Metabolism,Lipid Modifying,2,2.45,2.71,150,1.33,2,Undirected
+Alimentary/Metabolism,Nervous System (Other),2,2.16,2.3,35,5.71,2,Undirected
+Anti-infective (Other),Immunosuppressant,2,2.14,2.18,18,11.11,2,Undirected
+Alimentary/Metabolism,Anti-infective (Other),2,2.07,2.08,31,6.45,2,Undirected
+Anti-inflammatory (NSAID),Musculoskeletal (Other),2,2.8,3.56,16,12.5,2,Undirected
+Dermatological,Respiratory (Other),2,3.71,3.75,9,22.22,2,Undirected
+Musculoskeletal (Other),Psychoanaleptic,2,2.34,2.68,33,6.06,2,Undirected
+Antidiabetic,Cardiovascular (Other),2,2.05,2.1,87,2.3,2,Undirected
+Antithrombotic,Psychoanaleptic,2,2.81,3.52,38,5.26,2,Undirected
+Beta Blocker,Psycholeptic,2,2.29,2.34,31,6.45,2,Undirected
+Corticosteroid,RAAS Inhibitor,2,2.03,2.04,27,7.41,2,Undirected
+Corticosteroid,Immunosuppressant,2,3.34,4.45,96,2.08,2,Undirected
+Musculoskeletal (Other),Psycholeptic,2,3.69,5.13,22,9.09,2,Undirected
+Antibacterial,Antidiabetic,2,2.2,2.21,10,20.0,2,Undirected
+Antibacterial,Hormonal,2,2.74,2.87,14,14.29,2,Undirected
+Antibacterial,Lipid Modifying,2,2.32,2.46,21,9.52,2,Undirected
+Antidiabetic,Various,2,2.21,2.24,4,50.0,2,Undirected
+Antibacterial,Psychoanaleptic,2,2.05,2.08,12,16.67,2,Undirected
+Antidiabetic,Respiratory (Other),2,2.1,2.19,14,14.29,2,Undirected
+Analgesic/Opioid,Antiepileptic,1,3.06,3.06,36,2.78,1,Undirected
+Analgesic/Opioid,Antineoplastic/Immuno (Other),1,2.06,2.06,9,11.11,1,Undirected
+Anesthetic,Antithrombotic,1,2.8,2.8,6,16.67,1,Undirected
+Analgesic/Opioid,Anti-asthmatic,1,2.25,2.25,65,1.54,1,Undirected
+Alimentary/Metabolism,Hormonal,1,2.61,2.61,52,1.92,1,Undirected
+Alimentary/Metabolism,Dermatological,1,2.53,2.53,20,5.0,1,Undirected
+Alimentary/Metabolism,Anti-asthmatic,1,2.13,2.13,194,0.52,1,Undirected
+Analgesic/Opioid,Anti-infective (Other),1,2.57,2.57,15,6.67,1,Undirected
+Analgesic/Opioid,Musculoskeletal (Other),1,2.1,2.1,57,1.75,1,Undirected
+Anesthetic,Antiepileptic,1,2.1,2.1,5,20.0,1,Undirected
+Anti-asthmatic,Antidiabetic,1,4.26,4.26,42,2.38,1,Undirected
+Anesthetic,Blood (Other),1,2.68,2.68,8,12.5,1,Undirected
+Anesthetic,Corticosteroid,1,2.98,2.98,9,11.11,1,Undirected
+Anti-inflammatory (NSAID),Lipid Modifying,1,2.04,2.04,12,8.33,1,Undirected
+Anti-inflammatory (NSAID),Blood (Other),1,2.81,2.81,18,5.56,1,Undirected
+Anti-inflammatory (NSAID),Cardiovascular (Other),1,2.11,2.11,26,3.85,1,Undirected
+Anti-inflammatory (NSAID),Dermatological,1,4.29,4.29,2,50.0,1,Undirected
+Anti-infective (Other),Various,1,2.15,2.15,1,100.0,1,Undirected
+Anti-infective (Other),Musculoskeletal (Other),1,2.25,2.25,4,25.0,1,Undirected
+Anti-inflammatory (NSAID),Antidiabetic,1,2.21,2.21,14,7.14,1,Undirected
+Anti-infective (Other),Cardiovascular (Other),1,2.2,2.2,9,11.11,1,Undirected
+Anesthetic,Genitourinary,1,2.32,2.32,3,33.33,1,Undirected
+Anti-asthmatic,Antiepileptic,1,2.41,2.41,17,5.88,1,Undirected
+Anesthetic,Nervous System (Other),1,5.33,5.33,1,100.0,1,Undirected
+Anesthetic,Psychoanaleptic,1,3.27,3.27,10,10.0,1,Undirected
+Anti-infective (Other),Antiepileptic,1,2.11,2.11,3,33.33,1,Undirected
+Antineoplastic/Immuno (Other),Beta Blocker,1,2.06,2.06,3,33.33,1,Undirected
+Antiparasitic,Cardiovascular (Other),1,2.3,2.3,7,14.29,1,Undirected
+Antineoplastic,Various,1,2.12,2.12,19,5.26,1,Undirected
+Anti-inflammatory (NSAID),Various,1,2.07,2.07,2,50.0,1,Undirected
+Antibacterial,Antiepileptic,1,2.11,2.11,4,25.0,1,Undirected
+Antibacterial,Antineoplastic/Immuno (Other),1,2.16,2.16,1,100.0,1,Undirected
+Antibacterial,Musculoskeletal (Other),1,2.04,2.04,13,7.69,1,Undirected
+Antidiabetic,Corticosteroid,1,2.37,2.37,25,4.0,1,Undirected
+Antidiabetic,Lipid Modifying,1,2.83,2.83,66,1.52,1,Undirected
+Antibacterial,Antiparasitic,1,2.91,2.91,3,33.33,1,Undirected
+Antiparasitic,Dermatological,1,2.36,2.36,1,100.0,1,Undirected
+Antineoplastic,RAAS Inhibitor,1,2.01,2.01,13,7.69,1,Undirected
+Antiepileptic,Respiratory (Other),1,2.62,2.62,8,12.5,1,Undirected
+Antiepileptic,Musculoskeletal (Other),1,2.13,2.13,6,16.67,1,Undirected
+Antiepileptic,Nervous System (Other),1,2.08,2.08,5,20.0,1,Undirected
+Antineoplastic,Antithrombotic,1,2.0,2.0,34,2.94,1,Undirected
+Antineoplastic,Hormonal,1,2.24,2.24,15,6.67,1,Undirected
+Antiepileptic,Antineoplastic,1,2.29,2.29,6,16.67,1,Undirected
+Antiepileptic,Blood (Other),1,2.83,2.83,11,9.09,1,Undirected
+Antithrombotic,Genitourinary,1,2.29,2.29,25,4.0,1,Undirected
+Antiparasitic,Genitourinary,1,2.13,2.13,2,50.0,1,Undirected
+Antiparasitic,Immunosuppressant,1,2.07,2.07,18,5.56,1,Undirected
+Antiparasitic,Various,1,2.86,2.86,1,100.0,1,Undirected
+Corticosteroid,Various,1,2.14,2.14,5,20.0,1,Undirected
+Corticosteroid,Genitourinary,1,2.32,2.32,12,8.33,1,Undirected
+Cardiovascular (Other),Immunosuppressant,1,2.12,2.12,34,2.94,1,Undirected
+Blood (Other),Immunosuppressant,1,2.79,2.79,39,2.56,1,Undirected
+Beta Blocker,Various,1,2.61,2.61,2,50.0,1,Undirected
+Antiviral,Corticosteroid,1,3.1,3.1,19,5.26,1,Undirected
+Antithrombotic,Psycholeptic,1,2.56,2.56,32,3.12,1,Undirected
+Antithrombotic,Respiratory (Other),1,2.18,2.18,23,4.35,1,Undirected
+Blood (Other),Dermatological,1,3.53,3.53,3,33.33,1,Undirected
+Blood (Other),Corticosteroid,1,4.5,4.5,31,3.23,1,Undirected
+Blood (Other),Musculoskeletal (Other),1,2.08,2.08,21,4.76,1,Undirected
+Genitourinary,Immunosuppressant,1,2.04,2.04,7,14.29,1,Undirected
+Lipid Modifying,Psycholeptic,1,2.5,2.5,33,3.03,1,Undirected
+Lipid Modifying,Psychoanaleptic,1,2.25,2.25,42,2.38,1,Undirected
+Lipid Modifying,Musculoskeletal (Other),1,2.46,2.46,27,3.7,1,Undirected
+Immunosuppressant,Respiratory (Other),1,3.06,3.06,23,4.35,1,Undirected
+Immunosuppressant,Nervous System (Other),1,2.04,2.04,6,16.67,1,Undirected
+Genitourinary,Psychoanaleptic,1,2.37,2.37,26,3.85,1,Undirected
+Genitourinary,Psycholeptic,1,2.08,2.08,14,7.14,1,Undirected
+Hormonal,Nervous System (Other),1,2.15,2.15,8,12.5,1,Undirected
+Dermatological,Immunosuppressant,1,2.45,2.45,7,14.29,1,Undirected
+Dermatological,Musculoskeletal (Other),1,3.94,3.94,2,50.0,1,Undirected
+Musculoskeletal (Other),Respiratory (Other),1,2.44,2.44,17,5.88,1,Undirected
+Lipid Modifying,Various,1,2.44,2.44,4,25.0,1,Undirected
+Psycholeptic,Respiratory (Other),1,2.81,2.81,29,3.45,1,Undirected
+Psycholeptic,RAAS Inhibitor,1,2.12,2.12,24,4.17,1,Undirected
+RAAS Inhibitor,Respiratory (Other),1,2.18,2.18,12,8.33,1,Undirected
+RAAS Inhibitor,Various,1,2.66,2.66,2,50.0,1,Undirected

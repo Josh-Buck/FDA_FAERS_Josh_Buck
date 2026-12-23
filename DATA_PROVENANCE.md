@@ -13,6 +13,17 @@ re-obtained, and how to rebuild the pipeline end to end.
 
 FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
 
+### FAERS 2024, the separate test year
+
+Downloaded from the portal above on 23 December 2026, for notebook 23 only. 2024 is never mixed into the 2025 results.
+
+| Quarter | File | Bytes | Last changed by FDA | SHA-256 (start) |
+|---|---|---|---|---|
+| Q1 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q1.zip | 67,446,377 | 23 Apr 2024 | 12a086c473666c2c |
+| Q2 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q2.zip | 67,008,112 | 30 Jul 2024 | 5d4d58828916a382 |
+| Q3 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q3.zip | 66,785,004 | 30 Oct 2024 | c13ce123e26e12d1 |
+| Q4 2024 | https://fis.fda.gov/content/Exports/faers_ascii_2024q4.zip | 68,830,688 | 28 Jan 2025 | 3866a1ccc5b08fcb |
+
 ## 2. Reproducibility anchors (CRITICAL: not identically re-obtainable, must preserve)
 
 - **`random.seed(42)`** in notebook 02 makes the 20-drug down-sampling and pair extraction deterministic. Do not change it.
@@ -31,7 +42,9 @@ Only notebook 02 needs the raw FAERS files, including FDA's deleted-case lists.
 1. 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13 (adjusted signals, the main version).
 2. 06 to 11 and 13 again with `SIGNAL_VERSION=unadjusted`.
 3. 04, and 14 for both versions (need the licensed DrugBank reference).
-4. 21, 16, 17, 18, 19, 20. Notebook 16 reads the list of repeated patients from 21, and 18 reads the output of 16.
+4. 21, 16, 17, 18, 19, 22. Notebook 16 reads the list of repeated patients from 21; 18 and 22 read the output of 16.
+5. 02 with `FAERS_YEAR=2024`, then 23 (the 2024 test).
+6. 20, which makes the comparison tables from all of the above.
 
 ## 5. Verification numbers (corrected run, December 2026)
 
