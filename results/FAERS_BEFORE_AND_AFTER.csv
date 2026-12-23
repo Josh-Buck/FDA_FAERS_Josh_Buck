@@ -1,0 +1,39 @@
+SECTION,NUMBER,BEFORE,CORRECTED_UNADJUSTED,CORRECTED_ADJUSTED_MAIN,NOTE
+Cases,Reports in the four quarterly files,"1,617,444","1,617,444",same for both,
+Cases,Unique cases,"1,469,305","1,465,808",same for both,After removing cases on FDA's deleted lists
+Cases,Cases analyzed (with an outcome),"823,213","778,138",same for both,Repeated reports removed
+Cases,Cases with a specified serious outcome (%),50.8,50.0,same for both,"All other cases have only ""other medically important"" events; none are non-serious"
+Cases,Analyzed cases with two or more drugs,"394,795","372,955",same for both,Drugs now counted by active ingredient
+Signals,Drug pairs tested,"226,153","111,991","111,991",Brand and generic names merged; 10 reports with an outcome required
+Signals,Signals,"52,203","24,114","3,084",
+Signals,Signals (% of pairs),23.1,21.5,2.8,
+Signals,High-confidence signals,"5,433","4,430","1,066",
+Signals,"Median odds ratio, high-confidence",2.80,2.57,2.35,
+Signals,Signals when no drug has an effect (mean of 5 tests),not tested,"8,103",0,Why the adjusted version leads
+First half against second half,First-half signals that repeat (%),80.3*,55.0,36.7,"*Pairs were chosen on the full year, so partly circular. The fair measure on the old data: 66.2%, against a base rate of 37.7%"
+First half against second half,Base rate: any pair that is a second-half signal (%),not reported,21.8,2.5,
+First half against second half,Repeat rate divided by base rate,not reported,2.5,14.9,
+First half against second half,Cohen's kappa,0.440,0.388,0.331,
+First half against second half,Pearson correlation,0.712 (raw),0.546 (log),0.482 (log),Now on log odds ratios
+First half against second half,Spearman correlation,0.622,0.528,0.455,
+First half against second half,"Correlation, high-confidence signals",0.220,0.167,-0.196,"Pairs are chosen partly on second-half data, so a low or negative value is expected; better left out"
+First half against second half,"Repeat rate at odds ratio above 2, and above 5 (%)","89.0, 91.5","55.0, 48.8","36.7, 30.7",Stronger signals do not repeat more often
+Drug classes,Same-class signals that repeat (%),75.1,56.1,45.6,
+Drug classes,Different-class signals that repeat (%),79.1,55.2,34.6,Intervals overlap in both versions: no clear difference
+Drug classes,Same-class pairs that are signals (%),not reported,21.0,4.2,
+Drug classes,Different-class pairs that are signals (%),not reported,22.9,2.9,
+Drug classes,Mixed model slope,0.471,0.452,0.394,
+Drug classes,Mixed model ICC,0.108,0.048,0.052,
+Drug classes,Class with the highest % serious (Figure 1),see old figure 1,Various 66.2,same for both,"Immunosuppressant is lowest, 42.0"
+Network,"Drug network: drugs, links","682, 5,501","513, 4,430","329, 1,066",Old file came from an earlier run
+Network,Largest hubs (number of partners),"Acetaminophen 260, Furosemide 230, Pantoprazole 185, Prednisone 153, Potassium Chloride 134","Furosemide 229, Acetaminophen 181, Pantoprazole 160, Apixaban 146, Potassium Chloride 135","Oxygen 71, Treprostinil 63, Vancomycin 45, Piperacillin / Tazobactam 40, Sodium Chloride 37",
+Network,"Class network: classes, links","26, 74","31, 352","30, 218","Now built from every high-confidence signal, not the top 200"
+Network,Classes in the most signals,"Immunosuppressant 102, Alimentary/Metabolism 47, Corticosteroid 32","Alimentary/Metabolism 1243, Cardiovascular (Other) 922, Analgesic/Opioid 609","Cardiovascular (Other) 234, Alimentary/Metabolism 213, Antibacterial 204",
+Network,Signals with an immunosuppressant,102 (ranked 1st),172 (ranked 16),57 (ranked 12),
+DrugBank,Sensitivity,0.285 or 0.534,0.228,0.033,
+DrugBank,Specificity,0.568,0.785,0.976,Old value left out pairs with an odds ratio of 1 to 2
+DrugBank,PPV,0.220,0.505,0.567,Compare with the share of checkable pairs that are listed
+DrugBank,NPV,0.842,0.515,0.513,
+DrugBank,Share of checkable pairs that are listed,not reported,0.489,0.489,
+DrugBank,AUC of the odds ratio,0.514,0.492,0.507,0.5 means no information
+DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,1.09,1.26,1 means no more often listed than other pairs

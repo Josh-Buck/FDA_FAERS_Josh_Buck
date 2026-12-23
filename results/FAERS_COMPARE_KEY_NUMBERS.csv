@@ -1,0 +1,31 @@
+NUMBER,ADJUSTED,UNADJUSTED
+Pairs tested,111991,111991
+Signals,3084,24114
+Signals (% of pairs),2.7537927154860657,21.532087399880346
+High-confidence signals,1066,4430
+"Median odds ratio, all pairs",1.04614841361637,1.7248757389223008
+"Median odds ratio, high-confidence",2.3547545351121935,2.568943935384376
+Pairs tested in both halves,51379.0,51379.0
+First-half signals (tested again),1139.0,9807.0
+First-half signals that repeat,418.0,5389.0
+Repeat (%),36.7,54.95
+"Repeat, low (drugs resampled)",28.95,51.31
+"Repeat, high (drugs resampled)",44.35,58.56
+Base rate (%),2.47,21.83
+Repeat / base rate,14.8582995951417,2.517178195144297
+Repeat in random splits (%),56.36,61.69
+"Repeat, high-confidence type (%)",48.37,69.06
+Cohen kappa,0.3313,0.3881
+Correlation of log odds ratios,0.4817,0.5462
+Spearman correlation,0.4546,0.5278
+Same-class pairs that are signals (%),4.21,21.04
+Different-class pairs that are signals (%),2.913,22.912
+Same-class signals that repeat (%),45.63,56.13
+Different-class signals that repeat (%),34.65,55.2
+Mixed model slope,0.3940228109363516,0.4522561058501265
+Mixed model ICC,0.0518617587646727,0.0478513112714761
+Drugs in the network,329,513
+Largest hub,OXYGEN,FUROSEMIDE
+Its partners,71,229
+Class in the most signals,Cardiovascular (Other),Alimentary/Metabolism
+Its signals,234,1243
