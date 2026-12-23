@@ -48,6 +48,7 @@ flowchart TD
     N03b --> N19["<b>19</b> Do the choices matter?"]
     N03b --> N21["<b>21</b> Single drugs or repeated patients?"]
     N03b --> N16["<b>16</b> Pair against single drugs"]
+    N21 --> N16
     N03b --> N17["<b>17</b> Other signal measures"]
     LAB[("FDA<br/>drug labels")] --> N18["<b>18</b> FDA label comparison"]
     N16 --> N18
@@ -93,9 +94,9 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 - **What an adjusted signal does not show:** in made-up data where each drug has its own effect and no pair has a combined effect, the same rule still finds 987 to 1,128 high-confidence signals and many of the same hubs. An adjusted signal or a hub is therefore not evidence of an interaction.
 - **Repeated patients:** under a stricter rule for finding one patient reported several times, 794 of the 1,066 high-confidence signals hold. The top hubs do not change.
 - **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.506, 95% interval 0.491 to 0.521; 0.5 is no information). High-confidence signals are not clearly more likely to be listed than other pairs with a similar number of reports (62.2% against 57.1%; odds ratio 1.26, 95% interval 0.88 to 1.77). A pair that is not listed is not evidence of a new interaction.
-- **Pair against single drugs:** of the 1,066 adjusted high-confidence signals, 246 are above what the two drugs would predict separately, 761 show no clear difference, and 59 are below. Only the first group points to a possible interaction.
+- **Pair against single drugs:** of the 1,066 adjusted high-confidence signals, 246 are above what the two drugs would predict separately, 761 show no clear difference, and 59 are below. In made-up data where each drug acts alone, 20 to 37 pass the same test. Of the 246, 87 also hold without adjustment, without reports of more than 20 drugs, and under the stricter rule for repeated patients. These 87 are the best candidates for a combined effect, and many are standard treatment combinations that need a clinical look.
 - **Other measures:** all three measures (odds ratio, PRR and IC) flag 1,567 of the 3,084 adjusted signals.
-- **FDA labels:** pairs named on a label are flagged slightly more often than other pairs with a similar number of reports (odds 1.31 times as high, 95% interval 1.09 to 1.58). The size of the odds ratio does not separate them (AUC 0.50).
+- **FDA labels:** there is no clear link between the signals and interactions named on drug labels (odds ratio 1.29 at a similar number of reports, 95% interval 0.82 to 1.97; AUC 0.50).
 
 ## Repository structure
 
@@ -129,7 +130,7 @@ pip install pandas numpy scikit-learn scipy statsmodels matplotlib seaborn netwo
 
 1. Download the FAERS 2025 ASCII files from the FDA link above. Set the environment variable `FAERS_RAW_DIR` to the folder that holds them.
 2. Run notebooks 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13.
-3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 16 to 21.
+3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 21, 16, 17, 18, 19 and 20 in that order.
 4. With a DrugBank license, run 04, and run 14 for both versions.
 
 Random steps use fixed seeds, and API responses are cached.

@@ -8,8 +8,8 @@ re-obtained, and how to rebuild the pipeline end to end.
 
 | Source | Where | Re-obtainable? | Action |
 |---|---|---|---|
-| FAERS Q1-Q4 2025 ASCII | `/Users/joshbuck/Downloads/faers_ascii_2025q1..Q4/ASCII/` | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
-| DrugBank 6.0 XML | `/Users/joshbuck/Downloads/full_database_drugbank.xml` | Only with a license | Keep your licensed copy; do NOT commit or redistribute. Record the release (DrugBank 6.0, 2024) |
+| FAERS Q1-Q4 2025 ASCII | Kept locally, in the folder set by `FAERS_RAW_DIR` | Yes, public FDA portal | Archive the 4 quarterly zips anyway, in case the FDA revises a quarter |
+| DrugBank 6.0 XML | Kept locally | Only with a license | Keep your licensed copy; do NOT commit or redistribute. Record the release (DrugBank 6.0, 2024) |
 
 FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html
 
@@ -26,37 +26,37 @@ FDA FAERS portal: https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.htm
 
 ## 4. Pipeline order to regenerate
 
-Notebooks run in sequence; only notebook 02 needs the raw FAERS files. Everything downstream reads CSVs.
-02 (data prep) -> 03 (ROR/signals) -> 04 (DrugBank validation) -> 05 (ATC) -> 07 (temporal) -> 08 (classes/validation) -> 09 (stats) -> 10 (figures) -> 11/13 (network/centrality) -> 14 (AUC).
+Only notebook 02 needs the raw FAERS files, including FDA's deleted-case lists.
 
-## 5. Verification checksums (latest seed=42 run, verified 2026-06-04)
+1. 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13 (adjusted signals, the main version).
+2. 06 to 11 and 13 again with `SIGNAL_VERSION=unadjusted`.
+3. 04, and 14 for both versions (need the licensed DrugBank reference).
+4. 21, 16, 17, 18, 19, 20. Notebook 16 reads the list of repeated patients from 21, and 18 reads the output of 16.
+
+## 5. Verification numbers (corrected run, December 2026)
 
 If a regeneration matches these, it reproduced correctly:
-- 1,617,444 raw demo -> 1,469,305 deduplicated cases
-- 7,801,018 raw drug -> 6,645,494 (cohort) -> 6,645,476 (cleaned)
-- 823,213 cases with outcome data; 418,587 serious (50.8%)
-- 64,552 names -> 59,316 mapped (91.9%) -> 30,575 concepts
-- 556,666 patients with 2+ drugs; median 1, mean 3.119 drugs/patient
-- 14,925,815 raw pair-observations; 2,211,481 unique pairs pre-filter
-- 226,153 final pairs; 8,321,499 observations; 5,323,633 serious (64.0%)
-- 52,203 signals; 5,433 high-confidence; 300 priority; 81 known / 69 novel / 61 cleaned
+- 1,617,444 reports -> 1,469,305 latest reports per case -> 1,465,808 after removing cases deleted by FDA
+- 820,383 cases with an outcome code -> 778,138 after removing repeated reports
+- 111,991 pairs tested
+- Adjusted: 3,084 signals, 1,066 high-confidence
+- Unadjusted: 24,114 signals, 4,430 high-confidence
 
-## 6. Known consistency caveat
+## 6. Earlier version
 
-The saved `results/` CSVs (temporal stability, the validation 2x2 table showing 52,319 signals) were
-produced before the seed=42 re-run; the current pipeline yields 52,203 signals. Re-run notebooks
-07/08/09 before final submission to bring downstream tables fully in sync. Conclusions do not change.
+The results before the December 2026 corrections (226,153 pairs, 52,203 signals, 5,433 high-confidence) are kept on the branch `pre-rerun-2026-12-23`. `results/FAERS_BEFORE_AND_AFTER.csv` compares the two.
 
 ## 7. Backup status and checklist
 
 **Already backed up on GitHub (tracked in git, pushed to the remote):**
 - `data/cache/` (RxNorm + ATC caches) - the irreplaceable reproducibility anchor; both files are tracked
-- `data/signals/` (5 files), `data/validated/` (7), `results/` (20), `figures/` (21), `network/` (8)
-- small intermediates: `FAERS_OUTCOME_FLAGS.csv`, `rxnorm_drug_mapping.csv`, `atc_class_summary.csv`
+- `data/signals/`, `results/`, `figures/`, `network/`
+- small intermediates: `FAERS_OUTCOME_FLAGS.csv`, `rxnorm_drug_mapping.csv`, `FAERS_INGREDIENT_MAPPING.csv`, `atc_class_summary.csv`
 - notebooks, README, `DATA_PROVENANCE.md`, `requirements-lock.txt`
 - the `v1-original-outputs` git tag is a pre-reorganization snapshot
 
 **Local-only, must be copied off-machine manually (external drive + cloud):**
 - [ ] FAERS Q1-Q4 2025 raw zips (also re-downloadable from the FDA portal)
 - [ ] DrugBank 6.0 XML (licensed; keep private, do not commit)
-- [ ] 3 large intermediates (`FAERS_DEMO_ALL.csv`, `FAERS_DRUG_PAIRS_2025.csv`, `FAERS_DRUG_PAIRS_RXNORM.csv`): gitignored for size, but regenerable from the raw files + caches via notebook 02 (seed=42)
+- [ ] Large intermediates (listed in `.gitignore`): regenerable from the raw files and caches with notebook 02 and, for the list of repeated patients, notebook 21
+- [ ] `data/validated/` (pair-level DrugBank results from notebook 04): keep private, do not commit
