@@ -21,10 +21,12 @@ Combined effects,Robust pairs that hold without their most common country,not te
 Combined effects,Robust pairs that hold without their most common manufacturer,not tested,,not tested,,98 of 100,
 Combined effects,Robust pairs that hold without their most common patient profile,not tested,,not tested,,100 of 100,
 Combined effects,Robust pairs that hold against all other cases,not tested,,not tested,,97 of 100,
+Combined effects,Robust pairs that hold without babies exposed before birth,not tested,,not tested,,99 of 100,
+Combined effects,Robust pairs that hold without articles of more than 200 cases,not tested,,not tested,,100 of 100,
 Combined effects,Robust pairs that hold with suspected and interacting drugs only,not tested,,not tested,,63 of 100,
 Combined effects,Robust pairs above the product again in 2024,not tested,,not tested,,44 of 98 (45%),Other pairs: 3.3%. 2024 is a separate test and is not part of the 2025 results
 Combined effects,"The same, without 2024 patients who look like another patient",not tested,,not tested,,36 of 98 (37%),Other pairs: 2.8%. 2024 is a separate test and is not part of the 2025 results
-Combined effects,Robust pairs that pass every check and appear again in 2024,not tested,,not tested,,16,
+Combined effects,Robust pairs that pass every check and appear again in 2024,not tested,,not tested,,15,
 First half against second half,First-half signals that repeat (%),80.3*,55.0,36.7,56.3,37.3,"*Pairs were chosen on the full year, so partly circular. The fair measure on the old data: 66.2%, against a base rate of 37.7%"
 First half against second half,Base rate: any pair that is a second-half signal (%),not reported,21.8,2.5,21.7,2.3,
 First half against second half,Repeat rate divided by base rate,not reported,2.5,14.8,2.6,16.4,
