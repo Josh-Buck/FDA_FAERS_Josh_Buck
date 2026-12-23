@@ -12,7 +12,7 @@ Signals,"Median odds ratio, high-confidence",2.80,2.57,2.35,
 Signals,Signals when no drug has an effect (mean of 5 tests),not tested,"8,103",0,Why the adjusted version leads
 First half against second half,First-half signals that repeat (%),80.3*,55.0,36.7,"*Pairs were chosen on the full year, so partly circular. The fair measure on the old data: 66.2%, against a base rate of 37.7%"
 First half against second half,Base rate: any pair that is a second-half signal (%),not reported,21.8,2.5,
-First half against second half,Repeat rate divided by base rate,not reported,2.5,14.9,
+First half against second half,Repeat rate divided by base rate,not reported,2.5,14.8,
 First half against second half,Cohen's kappa,0.440,0.388,0.331,
 First half against second half,Pearson correlation,0.712 (raw),0.546 (log),0.482 (log),Now on log odds ratios
 First half against second half,Spearman correlation,0.622,0.528,0.455,
@@ -32,8 +32,8 @@ Network,Classes in the most signals,"Immunosuppressant 102, Alimentary/Metabolis
 Network,Signals with an immunosuppressant,102 (ranked 1st),172 (ranked 16),57 (ranked 12),
 DrugBank,Sensitivity,0.285 or 0.534,0.228,0.033,
 DrugBank,Specificity,0.568,0.785,0.976,Old value left out pairs with an odds ratio of 1 to 2
-DrugBank,PPV,0.220,0.505,0.567,Compare with the share of checkable pairs that are listed
-DrugBank,NPV,0.842,0.515,0.513,
-DrugBank,Share of checkable pairs that are listed,not reported,0.489,0.489,
-DrugBank,AUC of the odds ratio,0.514,0.492,0.507,0.5 means no information
+DrugBank,PPV,0.220,0.503,0.565,Compare with the share of checkable pairs that are listed
+DrugBank,NPV,0.842,0.516,0.514,
+DrugBank,Share of checkable pairs that are listed,not reported,0.488,0.488,
+DrugBank,AUC of the odds ratio,0.514,0.491,0.506,0.5 means no information
 DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,1.09,1.26,1 means no more often listed than other pairs

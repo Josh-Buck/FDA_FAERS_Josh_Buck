@@ -1,12 +1,12 @@
 MEASURE,K,N,PERCENT,CI_LOW,CI_HIGH,CLUSTER_CI_LOW,CLUSTER_CI_HIGH
-H1 signals that are signals in H2,418.0,1139.0,36.7,33.95,39.54,28.95,44.35
-Base rate: all tested pairs that are signals in H2,1271.0,51379.0,2.47,2.34,2.61,1.88,3.15
-H1 non-signals that are signals in H2,853.0,50240.0,1.7,1.59,1.81,,
-H1 signals with ROR above 2 in H2,582.0,1139.0,51.1,48.2,53.99,43.48,58.0
-Base rate: all tested pairs with ROR above 2 in H2,8477.0,51379.0,16.5,16.18,16.82,,
-H1 signals with ROR above 1 in H2,1068.0,1139.0,93.77,92.21,95.03,90.45,96.58
-Base rate: all tested pairs with ROR above 1 in H2,27198.0,51379.0,52.94,52.5,53.37,,
-H2 signals that were signals in H1,418.0,1271.0,32.89,30.36,35.52,26.16,39.33
-"H1 signals with 100+ H1 reports and at most 90% serious, signals in H2",193.0,399.0,48.37,43.51,53.27,36.15,59.79
-Random split: first-part signals that are signals in the second part (mean of 5),,,56.36,,,,
-Random split: base rate (mean of 5),,,2.35,,,,
+H1 signals that are signals in H2,418.0,1139.0,36.698859,33.94882,39.538317,28.94544,44.347039
+Base rate: all tested pairs that are signals in H2,1271.0,51379.0,2.473773,2.342978,2.611675,1.875471,3.154628
+H1 non-signals that are signals in H2,853.0,50240.0,1.69785,1.58852,1.814567,,
+H1 signals with ROR above 2 in H2,582.0,1139.0,51.097454,48.195615,53.991915,43.477884,57.999975
+Base rate: all tested pairs with ROR above 2 in H2,8477.0,51379.0,16.498959,16.180521,16.822405,,
+H1 signals with ROR above 1 in H2,1068.0,1139.0,93.766462,92.209978,95.028719,90.449127,96.582836
+Base rate: all tested pairs with ROR above 1 in H2,27198.0,51379.0,52.936024,52.504227,53.367383,,
+H2 signals that were signals in H1,418.0,1271.0,32.88749,30.359624,35.518486,26.156438,39.333096
+"H1 signals with 100+ H1 reports and at most 90% serious, signals in H2",193.0,399.0,48.370927,43.506431,53.266493,36.145716,59.785358
+Random split: first-part signals that are signals in the second part (mean of 5),,,56.361628,,,,
+Random split: base rate (mean of 5),,,2.348913,,,,

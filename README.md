@@ -46,6 +46,7 @@ flowchart TD
     N08 --> N20
     N13 --> N20
     N03b --> N19["<b>19</b> Do the choices matter?"]
+    N03b --> N21["<b>21</b> Single drugs or repeated patients?"]
     N03b --> N16["<b>16</b> Pair against single drugs"]
     N03b --> N17["<b>17</b> Other signal measures"]
     LAB[("FDA<br/>drug labels")] --> N18["<b>18</b> FDA label comparison"]
@@ -77,6 +78,7 @@ flowchart TD
 | [18](notebooks/18_fda_label_reference.ipynb) | Are interactions named on FDA drug labels more often signals? |
 | [19](notebooks/19_sensitivity_checks.ipynb) | Do the results depend on the choices made? |
 | [20](notebooks/20_adjusted_vs_unadjusted.ipynb) | How do the two versions differ? |
+| [21](notebooks/21_single_drug_and_repeat_checks.ipynb) | Could single drugs or repeated patients explain the signals? |
 
 Notebook 12 is an old version of notebook 11. Do not run it.
 
@@ -84,11 +86,13 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 
 - **Cases:** 1,465,808 unique cases, of which 778,138 have an outcome code and remain after repeated reports are removed. 50.0% have a specified serious outcome (death, life-threatening, hospitalization, disability, congenital anomaly, required intervention). The others have only "other medically important" events, so both groups are serious reports.
 - **Signals:** 111,991 drug pairs tested; 3,084 adjusted signals (2.8%) and 1,066 high-confidence signals. Unadjusted: 24,114 and 4,430.
-- **Repeating within the year:** 36.7% of adjusted first-half signals are signals again in the second half (95% interval 28.9 to 44.4), against 2.5% of all pairs. Unadjusted: 55.0% against 21.8%.
+- **Repeating within the year:** 36.7% of adjusted first-half signals are signals again in the second half (95% interval 28.9 to 44.3), against 2.5% of all pairs. Unadjusted: 55.0% against 21.8%.
 - **What repeats:** signals with more reports repeat more often. Signals with larger odds ratios do not.
 - **Drug classes:** pairs within one class and across classes do not clearly differ in how often they repeat.
 - **Hubs:** Oxygen, treprostinil, vancomycin and piperacillin/tazobactam have the most adjusted signals. These are mostly drugs for very sick patients, so illness still plays a part. Oxygen and treprostinil lead only in reports from the United States.
-- **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.507, 95% interval 0.491 to 0.522; 0.5 is no information). High-confidence signals are listed a little more often than other pairs with a similar number of reports (62.2% against 57.1%). A pair that is not listed is not evidence of a new interaction.
+- **What an adjusted signal does not show:** in made-up data where each drug has its own effect and no pair has a combined effect, the same rule still finds 987 to 1,128 high-confidence signals and many of the same hubs. An adjusted signal or a hub is therefore not evidence of an interaction.
+- **Repeated patients:** under a stricter rule for finding one patient reported several times, 794 of the 1,066 high-confidence signals hold. The top hubs do not change.
+- **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.506, 95% interval 0.491 to 0.521; 0.5 is no information). High-confidence signals are not clearly more likely to be listed than other pairs with a similar number of reports (62.2% against 57.1%; odds ratio 1.26, 95% interval 0.88 to 1.77). A pair that is not listed is not evidence of a new interaction.
 - **Pair against single drugs:** of the 1,066 adjusted high-confidence signals, 246 are above what the two drugs would predict separately, 761 show no clear difference, and 59 are below. Only the first group points to a possible interaction.
 - **Other measures:** all three measures (odds ratio, PRR and IC) flag 1,567 of the 3,084 adjusted signals.
 - **FDA labels:** pairs named on a label are flagged slightly more often than other pairs with a similar number of reports (odds 1.31 times as high, 95% interval 1.09 to 1.58). The size of the odds ratio does not separate them (AUC 0.50).
@@ -125,7 +129,7 @@ pip install pandas numpy scikit-learn scipy statsmodels matplotlib seaborn netwo
 
 1. Download the FAERS 2025 ASCII files from the FDA link above. Set the environment variable `FAERS_RAW_DIR` to the folder that holds them.
 2. Run notebooks 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13.
-3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 16, 17, 18, 19 and 20.
+3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 16 to 21.
 4. With a DrugBank license, run 04, and run 14 for both versions.
 
 Random steps use fixed seeds, and API responses are cached.
