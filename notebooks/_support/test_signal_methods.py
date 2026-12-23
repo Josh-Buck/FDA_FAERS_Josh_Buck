@@ -111,6 +111,14 @@ def test_pair_counts_match_direct_count():
         assert r.N_BOTH == both.sum() and r.A_BOTH == y[both].sum()
 
 
+def test_pair_rows_match_direct_count():
+    dense = np.random.default_rng(4).random((200, 9)) < 0.3
+    i, j = np.array([0, 5, 2]), np.array([3, 1, 8])
+    pair, case = m.pair_rows(sparse.csr_matrix(dense.astype(np.int32)), i, j)
+    for k in range(3):
+        assert sorted(case[pair == k]) == np.flatnonzero(dense[:, i[k]] & dense[:, j[k]]).tolist()
+
+
 def test_names_follow_notebook_02():
     active_moiety, synonyms = m.ingredient_rules(ROOT / "notebooks/02_ddi_data_preparation.ipynb")
     assert active_moiety("Warfarin Sodium") == "WARFARIN"
@@ -136,3 +144,25 @@ def test_label_classes():
                                ["HMG-COA REDUCTASE INHIBITOR [EPC]"], "IBUPROFEN":
                                ["NONSTEROIDAL ANTI-INFLAMMATORY DRUG [EPC]"]})
     assert set().union(*(members[k] for k in named)) == {"KETOCONAZOLE", "IBUPROFEN"}
+
+
+def test_class_names_are_not_drug_mentions():
+    names = {"NOREPINEPHRINE", "INSULIN", "WARFARIN", "FOLIC ACID"}
+    text = "Use with serotonin and norepinephrine reuptake inhibitors, insulin or folic acid antagonists. Warfarin levels may rise."
+    assert m.drugs_in_text(text, names) == {"WARFARIN": False}
+
+
+def test_single_effect_risk_matches_observed_totals():
+    a, b, y, sick = simulate(0.6)
+    x = sparse.csr_matrix(np.column_stack([a, b]).astype(np.int32))
+    risk = m.single_effect_risk(x, y, sick.astype(float), penalty=1e-6)
+    assert risk.sum() == pytest.approx(y.sum(), rel=1e-6)
+    assert risk[a == 1].sum() == pytest.approx(y[a == 1].sum(), rel=1e-6)
+
+
+def test_odds_ratio_at_equal_count_is_one_without_a_link():
+    rng = np.random.default_rng(3)
+    drugs = rng.integers(0, 300, (20000, 2)).astype(str)
+    flagged, labeled = rng.random((2, 20000)) < 0.1
+    ratio, low, high = m.odds_ratio_at_equal_count(flagged, labeled, rng.integers(10, 1000, 20000), *drugs.T, draws=200)
+    assert low < 1 < high and 0.8 < ratio < 1.25
