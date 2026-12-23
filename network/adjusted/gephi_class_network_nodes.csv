@@ -1,0 +1,31 @@
+Id,FREQ,Label,drug_class,NUM_DRUGS,ELIGIBLE,PCT_OF_ELIGIBLE
+Cardiovascular (Other),234,Cardiovascular (Other),Cardiovascular (Other),27,1707,13.71
+Alimentary/Metabolism,213,Alimentary/Metabolism,Alimentary/Metabolism,34,3625,5.88
+Antibacterial,204,Antibacterial,Antibacterial,25,897,22.74
+Analgesic/Opioid,139,Analgesic/Opioid,Analgesic/Opioid,15,1656,8.39
+Psycholeptic,139,Psycholeptic,Psycholeptic,24,1222,11.37
+Antineoplastic,129,Antineoplastic,Antineoplastic,33,1443,8.94
+Various,81,Various,Various,4,172,47.09
+Corticosteroid,80,Corticosteroid,Corticosteroid,6,1126,7.1
+Psychoanaleptic,77,Psychoanaleptic,Psychoanaleptic,13,1280,6.02
+Blood (Other),66,Blood (Other),Blood (Other),15,823,8.02
+Antithrombotic,63,Antithrombotic,Antithrombotic,8,968,6.51
+Immunosuppressant,57,Immunosuppressant,Immunosuppressant,12,1133,5.03
+Anti-inflammatory (NSAID),48,Anti-inflammatory (NSAID),Anti-inflammatory (NSAID),6,504,9.52
+Anti-infective (Other),45,Anti-infective (Other),Anti-infective (Other),11,343,13.12
+Anti-asthmatic,41,Anti-asthmatic,Anti-asthmatic,17,1213,3.38
+Anesthetic,35,Anesthetic,Anesthetic,7,222,15.77
+Antidiabetic,35,Antidiabetic,Antidiabetic,11,970,3.61
+Respiratory (Other),35,Respiratory (Other),Respiratory (Other),10,670,5.22
+Musculoskeletal (Other),33,Musculoskeletal (Other),Musculoskeletal (Other),4,634,5.21
+Genitourinary,32,Genitourinary,Genitourinary,3,442,7.24
+Antiepileptic,29,Antiepileptic,Antiepileptic,5,515,5.63
+RAAS Inhibitor,24,RAAS Inhibitor,RAAS Inhibitor,7,714,3.36
+Lipid Modifying,18,Lipid Modifying,Lipid Modifying,4,891,2.02
+Antiviral,17,Antiviral,Antiviral,7,298,5.7
+Nervous System (Other),15,Nervous System (Other),Nervous System (Other),6,231,6.49
+Antineoplastic/Immuno (Other),14,Antineoplastic/Immuno (Other),Antineoplastic/Immuno (Other),2,190,7.37
+Hormonal,14,Hormonal,Hormonal,3,349,4.01
+Beta Blocker,12,Beta Blocker,Beta Blocker,4,625,1.92
+Dermatological,10,Dermatological,Dermatological,2,137,7.3
+Antiparasitic,8,Antiparasitic,Antiparasitic,2,112,7.14

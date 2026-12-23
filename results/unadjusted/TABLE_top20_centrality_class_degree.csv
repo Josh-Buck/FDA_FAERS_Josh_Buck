@@ -1,0 +1,21 @@
+class,degree,degree_centrality,NUM_DRUGS,FREQ,PCT_OF_ELIGIBLE
+Cardiovascular (Other),30,1.0,38,922,54.01
+Alimentary/Metabolism,29,0.967,59,1243,34.29
+Analgesic/Opioid,29,0.967,18,609,36.78
+Antithrombotic,29,0.967,13,472,48.76
+Corticosteroid,28,0.933,9,368,32.68
+Blood (Other),28,0.933,23,304,36.94
+Musculoskeletal (Other),28,0.933,11,191,30.13
+Immunosuppressant,28,0.933,27,172,15.18
+Antibacterial,27,0.9,29,508,56.63
+Psycholeptic,26,0.867,29,515,42.14
+Antineoplastic,26,0.867,51,376,26.06
+Beta Blocker,26,0.867,7,225,36.0
+Respiratory (Other),25,0.833,21,148,22.09
+Antidiabetic,24,0.8,20,373,38.45
+Psychoanaleptic,24,0.8,18,272,21.25
+Anti-asthmatic,24,0.8,19,252,20.77
+Lipid Modifying,24,0.8,9,178,19.98
+Various,24,0.8,5,137,79.65
+Antiepileptic,24,0.8,11,130,25.24
+RAAS Inhibitor,22,0.733,13,145,20.31

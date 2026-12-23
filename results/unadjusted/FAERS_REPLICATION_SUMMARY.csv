@@ -1,0 +1,12 @@
+MEASURE,K,N,PERCENT,CI_LOW,CI_HIGH,CLUSTER_CI_LOW,CLUSTER_CI_HIGH
+H1 signals that are signals in H2,5389.0,9807.0,54.95,53.96,55.93,51.31,58.56
+Base rate: all tested pairs that are signals in H2,11215.0,51379.0,21.83,21.47,22.19,19.08,24.47
+H1 non-signals that are signals in H2,5826.0,41572.0,14.01,13.68,14.35,,
+H1 signals with ROR above 2 in H2,6855.0,9807.0,69.9,68.98,70.8,66.6,73.13
+Base rate: all tested pairs with ROR above 2 in H2,20219.0,51379.0,39.35,38.93,39.78,,
+H1 signals with ROR above 1 in H2,9503.0,9807.0,96.9,96.54,97.23,96.07,97.63
+Base rate: all tested pairs with ROR above 1 in H2,41029.0,51379.0,79.86,79.51,80.2,,
+H2 signals that were signals in H1,5389.0,11215.0,48.05,47.13,48.98,44.21,51.53
+"H1 signals with 100+ H1 reports and at most 90% serious, signals in H2",1134.0,1642.0,69.06,66.78,71.25,61.32,75.94
+Random split: first-part signals that are signals in the second part (mean of 5),,,61.69,,,,
+Random split: base rate (mean of 5),,,20.79,,,,

@@ -64,7 +64,6 @@ ADENOSINE TRIPHOSPHATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ADINA RUBELLA ROOT EXTRACT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ADO-TRASTUZUMAB EMTANSINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ADULT MULTIVITAMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-AEROCHAMBER PLUS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AEROFACT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AFATINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AFLIBERCEPT,S01LA,S,Sensory Organs,S01,Hand-checked main use,S01L,Hand-checked main use,0,Sensory,False,False
@@ -73,7 +72,7 @@ AGALSIDASE BETA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AGOMELATINE,N06AX,N,Nervous System,N06,Other antidepressants,N06A,Other antidepressants,0,Psychoanaleptic,False,False
 AJMALINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALBENDAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ALBUMIN HUMAN,B05AA,B,Blood,B05,Blood substitutes and plasma protein fractions,B05A,Blood substitutes and plasma protein fractions,0,Blood (Other),False,False
+ALBUMIN HUMAN,B05AA,B,Blood,B05,Blood substitutes and plasma protein fractions,B05A,Blood substitutes and plasma protein fractions,0,Blood (Other),False,True
 ALBUMIN TANNATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALBUTEROL,R03AC,R,Respiratory,R03,Selective beta-2-adrenoreceptor agonists,R03A,Selective beta-2-adrenoreceptor agonists,2,Anti-asthmatic,False,True
 ALBUTEROL / BUDESONIDE,R03AC,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -87,19 +86,16 @@ ALECTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALEMTUZUMAB,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 ALENDRONIC ACID,M05BA,M,Musculoskeletal,M05,Bisphosphonates,M05B,Bisphosphonates,1,Musculoskeletal (Other),False,True
 ALENDRONIC ACID / CHOLECALCIFEROL,M05BB,M,Musculoskeletal,M05,Hand-checked main use,M05B,Hand-checked main use,0,Musculoskeletal (Other),False,False
-ALEXITOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALFACALCIDOL,A11CC,A,Alimentary/Metabolism,A11,Vitamin D and analogues,A11C,Vitamin D and analogues,1,Alimentary/Metabolism,False,True
 ALFENTANIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALFUZOSIN,G04CA,G,Genitourinary/Sex Hormones,G04,Hand-checked main use,G04C,Hand-checked main use,0,Genitourinary,False,True
 ALGLUCOSIDASE ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALIROCUMAB,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
 ALISKIREN,C09XA,C,Cardiovascular,C09,Renin-inhibitors,C09X,Renin-inhibitors,1,RAAS Inhibitor,False,False
-ALISKIREN / HYDROCHLOROTHIAZIDE,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALIZAPRIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALLECET,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 "ALLERGIC EXTRACT,CALVATIA",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALLOPURINOL,M04AA,M,Musculoskeletal,M04,Preparations inhibiting uric acid production,M04A,Preparations inhibiting uric acid production,1,Musculoskeletal (Other),False,True
-ALMAGATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALMOTRIPTAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALOE VERA LEAF,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALOGLIPTIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -112,7 +108,6 @@ ALPHA-PYRROLIDINOVALEROTHIOPHENONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified
 ALPHA-TOCOPHEROL,A11HA,A,Alimentary/Metabolism,A11,Hand-checked main use,A11H,Hand-checked main use,0,Alimentary/Metabolism,False,False
 "ALPHA-TOCOPHEROL ACETATE, D-",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 "ALPHA-TOCOPHEROL ACETATE, DL- / ASCORBIC ACID / CYANOCOBALAMIN / FLUORIDE ION / FOLIC ACID / NIACIN / PYRIDOXINE / RIBOFLAVIN / THIAMINE / VITAMIN A / VITAMIN D",A11GA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-"ALPHA-TOCOPHEROL, D-",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ALPHA1-PROTEINASE INHIBITOR HUMAN,B02AB,B,Blood,B02,Proteinase inhibitors,B02A,Proteinase inhibitors,0,Blood (Other),False,True
 ALPRAZOLAM,N05BA,N,Nervous System,N05,Benzodiazepine derivatives,N05B,Benzodiazepine derivatives,1,Psycholeptic,False,True
 ALPROSTADIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -159,7 +154,6 @@ AMLODIPINE / HYDROCHLOROTHIAZIDE / VALSARTAN,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,
 AMLODIPINE / INDAPAMIDE / PERINDOPRIL,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AMLODIPINE / OLMESARTAN,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AMLODIPINE / PERINDOPRIL,C09BB,C,Cardiovascular,C09,Hand-checked main use,C09B,Hand-checked main use,0,RAAS Inhibitor,False,False
-AMLODIPINE / RAMIPRIL,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AMLODIPINE / TELMISARTAN,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AMLODIPINE / VALSARTAN,C09DB,C,Cardiovascular,C09,Hand-checked main use,C09D,Hand-checked main use,0,RAAS Inhibitor,False,False
 AMMONIUM LACTATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -170,7 +164,6 @@ AMPHETAMINE,N06BA,N,Nervous System,N06,Centrally acting sympathomimetics,N06B,Ce
 AMPHETAMINE / DEXTROAMPHETAMINE,N06BA,N,Nervous System,N06,Hand-checked main use,N06B,Hand-checked main use,0,Psychoanaleptic,False,False
 AMPHOTERICIN B,J02AA,J,Anti-infectives,J02,Antibiotics,J02A,Antibiotics,4,Anti-infective (Other),False,True
 "AMPHOTERICIN B / DIMYRISTOYLPHOSPHATIDYLCHOLINE, DL- / DIMYRISTOYLPHOSPHATIDYLGLYCEROL, DL-",A01AB,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-AMPHOTERICIN B DEOXYCHOLATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AMPICILLIN,J01CA,J,Anti-infectives,J01,Hand-checked main use,J01C,Hand-checked main use,3,Antibacterial,False,True
 AMPICILLIN / SULBACTAM,J01CR,J,Anti-infectives,J01,Hand-checked main use,J01C,Hand-checked main use,0,Antibacterial,False,False
 AMRUBICIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -181,7 +174,6 @@ ANAGRELIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ANAKINRA,L04AC,L,Antineoplastic/Immunomodulating,L04,Interleukin inhibitors,L04A,Interleukin inhibitors,1,Immunosuppressant,False,True
 ANASTROZOLE,L02BG,L,Antineoplastic/Immunomodulating,L02,Aromatase inhibitors,L02B,Aromatase inhibitors,1,Antineoplastic/Immuno (Other),False,False
 ANDEXANET ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ANETHOLTRITHION,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ANF-RHO,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ANGIOTENSIN II,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ANHYDROUS CITRIC ACID / MAGNESIUM OXIDE / SODIUM PICOSULFATE,A02AA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -223,14 +215,12 @@ ASENAPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASIAN GINSENG,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASIAN GINSENG / GINGER / ZANTHOXYLUM PIPERITUM FRUIT PULP,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPARAGINASE,L01XX,L,Antineoplastic/Immunomodulating,L01,Other antineoplastic agents,L01X,Other antineoplastic agents,1,Antineoplastic,False,True
-ASPARAGINASE ERWINIA CHRYSANTHEMI,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPARAGINASE ERWINIA CHRYSANTHEMI (RECOMBINANT),,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPERGILLUS NIGER ALPHA-GALACTOSIDASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN,B01AC,B,Blood,B01,Platelet aggregation inhibitors excl. heparin,B01A,Platelet aggregation inhibitors excl. heparin,4,Antithrombotic,False,True
 ASPIRIN / CLOPIDOGREL,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN / DIHYDROXYALUMINUM AMINOACETATE / MAGNESIUM CARBONATE,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN / LANSOPRAZOLE,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ASPIRIN / MAGNESIUM OXIDE,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN / OXYCODONE,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN 325 MG ORAL TABLET [ASPIRIN 325 MG],,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ASPIRIN 81 MG,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -248,7 +238,7 @@ ATORVASTATIN / EZETIMIBE,C10BA,C,Cardiovascular,C10,Hand-checked main use,C10B,H
 ATOSIBAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ATOVAQUONE,P01BB,P,Antiparasitic,P01,Biguanides,P01B,Biguanides,2,Antiparasitic,False,True
 ATOVAQUONE 750MG/5ML SUSP,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ATRACURIUM,M03AC,M,Musculoskeletal,M03,Other quaternary ammonium compounds,M03A,Other quaternary ammonium compounds,1,Musculoskeletal (Other),False,True
+ATRACURIUM,M03AC,M,Musculoskeletal,M03,Other quaternary ammonium compounds,M03A,Other quaternary ammonium compounds,1,Musculoskeletal (Other),False,False
 ATROPINE,A03BA,A,Alimentary/Metabolism,A03,"Belladonna alkaloids, tertiary amines",A03B,"Belladonna alkaloids, tertiary amines",3,Alimentary/Metabolism,False,False
 ATROPINE / DIPHENOXYLATE,A07DA,A,Alimentary/Metabolism,A07,Hand-checked main use,A07D,Hand-checked main use,0,Alimentary/Metabolism,False,True
 AUMOLERTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -267,7 +257,7 @@ AZATHIOPRINE,L04AX,L,Antineoplastic/Immunomodulating,L04,Other immunosuppressant
 AZD-1222,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AZELAIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AZELASTINE,R01AC,R,Respiratory,R01,Hand-checked main use,R01A,Hand-checked main use,0,Respiratory (Other),False,False
-AZELASTINE / FLUTICASONE,R01AD,R,Respiratory,R01,Hand-checked main use,R01A,Hand-checked main use,0,Respiratory (Other),False,True
+AZELASTINE / FLUTICASONE,R01AD,R,Respiratory,R01,Hand-checked main use,R01A,Hand-checked main use,0,Respiratory (Other),False,False
 AZELNIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 AZILSARTAN KAMEDOXOMIL,C09CA,C,Cardiovascular,C09,Hand-checked main use,C09C,Hand-checked main use,0,RAAS Inhibitor,False,True
 AZILSARTAN KAMEDOXOMIL / CHLORTHALIDONE,C03BA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -285,7 +275,7 @@ BARICITINIB,L04AF,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L0
 BARNIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BASILIXIMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Interleukin inhibitors,L04A,Interleukin inhibitors,1,Immunosuppressant,False,True
 BD POSIFLUSH,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BECLOMETHASONE,R03BA,R,Respiratory,R03,Glucocorticoids,R03B,Glucocorticoids,4,Anti-asthmatic,False,True
+BECLOMETHASONE,R03BA,R,Respiratory,R03,Glucocorticoids,R03B,Glucocorticoids,4,Anti-asthmatic,False,False
 BECLOMETHASONE / FORMOTEROL,R03AK,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,False
 BECLOMETHASONE / FORMOTEROL / GLYCOPYRROLATE,R03AL,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,False
 BEDAQUILINE,J04AK,J,Anti-infectives,J04,Other drugs for treatment of tuberculosis,J04A,Other drugs for treatment of tuberculosis,1,Anti-infective (Other),False,True
@@ -300,11 +290,11 @@ BEMIPARIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BEMPEDOIC ACID,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
 BEMPEDOIC ACID / EZETIMIBE,C10BA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BENAZEPRIL,C09AA,C,Cardiovascular,C09,Hand-checked main use,C09A,Hand-checked main use,0,RAAS Inhibitor,False,False
-BENDAMUSTINE,L01AA,L,Antineoplastic/Immunomodulating,L01,Nitrogen mustard analogues,L01A,Nitrogen mustard analogues,1,Antineoplastic,False,True
+BENDAMUSTINE,L01AA,L,Antineoplastic/Immunomodulating,L01,Nitrogen mustard analogues,L01A,Nitrogen mustard analogues,1,Antineoplastic,False,False
 BENDROFLUMETHIAZIDE,C03AA,C,Cardiovascular,C03,Hand-checked main use,C03A,Hand-checked main use,0,Cardiovascular (Other),False,False
 BENFOTIAMINE / CYANOCOBALAMIN / PYRIDOXINE,A11HA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BENIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BENRALIZUMAB,R03DX,R,Respiratory,R03,Hand-checked main use,R03D,Hand-checked main use,0,Anti-asthmatic,False,False
+BENRALIZUMAB,R03DX,R,Respiratory,R03,Hand-checked main use,R03D,Hand-checked main use,0,Anti-asthmatic,False,True
 BENSERAZIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BENSERAZIDE / LEVODOPA,N04BA,N,Nervous System,N04,Dopa and dopa derivatives,N04B,Dopa and dopa derivatives,1,Nervous System (Other),False,True
 BENZALKONIUM CHLORIDE / CHLORHEXIDINE / ISOPROPYL MYRISTATE / PARAFFIN,D08AC,D,Dermatologicals,D08,Hand-checked main use,D08A,Hand-checked main use,0,Dermatological,False,False
@@ -315,13 +305,12 @@ BENZONATATE,R05DB,R,Respiratory,R05,Other cough suppressants,R05D,Other cough su
 BENZOYL PEROXIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BENZOYL PEROXIDE / CLINDAMYCIN,D10AF,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BENZOYLECGONINE,N01BX,N,Nervous System,N01,Other local anesthetics,N01B,Other local anesthetics,0,Anesthetic,False,True
-BENZTROPINE,N04AC,N,Nervous System,N04,Hand-checked main use,N04A,Hand-checked main use,0,Nervous System (Other),False,True
+BENZTROPINE,N04AC,N,Nervous System,N04,Hand-checked main use,N04A,Hand-checked main use,0,Nervous System (Other),False,False
 BENZYDAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BEPRIDIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BERAPROST,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BERBERINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BEROTRALSTAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BETA CAROTENE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETAHISTINE,N07CA,N,Nervous System,N07,Antivertigo preparations,N07C,Antivertigo preparations,1,Nervous System (Other),False,False
 BETAHISTINE MESILATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETAINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -329,9 +318,7 @@ BETAMETHASONE,H02AB,H,Systemic Hormones,H02,Glucocorticoids,H02A,Glucocorticoids
 BETAMETHASONE / CALCIPOTRIENE,D05AX,D,Dermatologicals,D05,Hand-checked main use,D05A,Hand-checked main use,0,Dermatological,False,False
 BETAMETHASONE / CLOTRIMAZOLE,D07CC,D,Dermatologicals,D07,Hand-checked main use,D07C,Hand-checked main use,0,Dermatological,False,False
 BETAMETHASONE / DEXCHLORPHENIRAMINE,A07EA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BETAMETHASONE / FUSIDIC ACID,A07EA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETAMETHASONE / GENTAMICIN,A07EA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,True,False
-BETAMETHASONE DIPROPIONATE / CALCIPOTRIENE TOPICAL FOAM [ENSTILAR],,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETAXOLOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETHANECHOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BETIBEGLOGENE AUTOTEMCEL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -347,7 +334,6 @@ BICYCLOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BIFIDOBACTERIUM ANIMALIS LACTIS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BIFIDOBACTERIUM LONGUM SUBSP INFANTIS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BILASTINE,R06AX,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,False
-BILBERRY,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BIMATOPROST,S01EE,S,Sensory Organs,S01,Hand-checked main use,S01E,Hand-checked main use,0,Sensory,False,False
 BIMATOPROST / TIMOLOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BIMEKIZUMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
@@ -367,7 +353,7 @@ BLACK COHOSH,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BLEOMYCIN,L01DC,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01D,Hand-checked main use,0,Antineoplastic,False,False
 BLINATUMOMAB,L01FX,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,False
 BLONANSERIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BORTEZOMIB,L01XG,L,Antineoplastic/Immunomodulating,L01,Proteasome inhibitors,L01X,Proteasome inhibitors,1,Antineoplastic,False,True
+BORTEZOMIB,L01XG,L,Antineoplastic/Immunomodulating,L01,Proteasome inhibitors,L01X,Proteasome inhibitors,1,Antineoplastic,False,False
 BOS TAURUS ADRENAL CORTEX CORTICOSTEROIDS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BOSENTAN,C02KX,C,Cardiovascular,C02,Hand-checked main use,C02K,Hand-checked main use,0,Cardiovascular (Other),False,True
 BOSUTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -376,7 +362,7 @@ BOTULINUM TOXIN TYPE A,M03AX,M,Musculoskeletal,M03,Other muscle relaxants,M03A,O
 BRENSOCATIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BRENTUXIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BRENTUXIMAB VEDOTIN,L01FX,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,False
-BREXPIPRAZOLE,N05AX,N,Nervous System,N05,Other antipsychotics,N05A,Other antipsychotics,1,Psycholeptic,False,True
+BREXPIPRAZOLE,N05AX,N,Nervous System,N05,Other antipsychotics,N05A,Other antipsychotics,1,Psycholeptic,False,False
 BREXUCABTAGENE AUTOLEUCEL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BREZTRI AEROSPHERE [BUDESONIDE;FORMOTEROL FUMARATE DIHYDRATE;GLYCOPYRR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BRIGATINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -394,7 +380,6 @@ BROMFENAC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BROMHEXINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BROMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BROMOCRIPTINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BROMPHENIRAMINE / DEXTROMETHORPHAN / PSEUDOEPHEDRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BROTIZOLAM,N05CD,N,Nervous System,N05,Hand-checked main use,N05C,Hand-checked main use,0,Psycholeptic,False,False
 BUDESONIDE,R03BA,R,Respiratory,R03,Glucocorticoids,R03B,Glucocorticoids,5,Anti-asthmatic,False,True
 BUDESONIDE / FORMOTEROL,R03AK,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,7,Anti-asthmatic,False,True
@@ -402,7 +387,7 @@ BUDESONIDE / FORMOTEROL / GLYCOPYRROLATE,R03AL,R,Respiratory,R03,Hand-checked ma
 BUDESONIDE / FORMOTEROL / GLYCOPYRRONIUM,R03AL,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,7,Anti-asthmatic,False,True
 BUDESONIDE / FORMOTEROL / GLYCOPYRRONIUM METERED DOSE INHALER [BREZTRI],A07EA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BUMETANIDE,C03CA,C,Cardiovascular,C03,"Sulfonamides, plain",C03C,"Sulfonamides, plain",2,Cardiovascular (Other),False,True
-BUPIVACAINE,N01BB,N,Nervous System,N01,Hand-checked main use,N01B,Hand-checked main use,0,Anesthetic,False,True
+BUPIVACAINE,N01BB,N,Nervous System,N01,Hand-checked main use,N01B,Hand-checked main use,0,Anesthetic,False,False
 BUPRENORPHINE,N02AE,N,Nervous System,N02,Oripavine derivatives,N02A,Oripavine derivatives,2,Analgesic/Opioid,False,True
 BUPRENORPHINE / NALOXONE,N07BC,N,Nervous System,N07,Hand-checked main use,N07B,Hand-checked main use,0,Nervous System (Other),False,True
 BUPROPION,N06AX,N,Nervous System,N06,Other antidepressants,N06A,Other antidepressants,2,Psychoanaleptic,False,True
@@ -413,7 +398,7 @@ BUSPIRONE,N05BE,N,Nervous System,N05,Azaspirodecanedione derivatives,N05B,Azaspi
 BUSULFAN,L01AB,L,Antineoplastic/Immunomodulating,L01,Alkyl sulfonates,L01A,Alkyl sulfonates,1,Antineoplastic,False,False
 BUTALBITAL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 BUTYLPHTHALIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-BUTYLSCOPOLAMINE,A03BB,A,Alimentary/Metabolism,A03,Hand-checked main use,A03B,Hand-checked main use,0,Alimentary/Metabolism,False,True
+BUTYLSCOPOLAMINE,A03BB,A,Alimentary/Metabolism,A03,Hand-checked main use,A03B,Hand-checked main use,0,Alimentary/Metabolism,False,False
 C,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CABAZITAXEL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CABERGOLINE,G02CB,G,Genitourinary/Sex Hormones,G02,Hand-checked main use,G02C,Hand-checked main use,0,Genitourinary,False,False
@@ -434,7 +419,6 @@ CALCITONIN SALMON,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CALCITRIOL,A11CC,A,Alimentary/Metabolism,A11,Vitamin D and analogues,A11C,Vitamin D and analogues,2,Alimentary/Metabolism,False,True
 CALCIUM,A12AA,A,Alimentary/Metabolism,A12,Calcium,A12A,Calcium,0,Alimentary/Metabolism,False,True
 CALCIUM / CHOLECALCIFEROL,A12AX,A,Alimentary/Metabolism,A12,Hand-checked main use,A12A,Hand-checked main use,0,Alimentary/Metabolism,False,True
-CALCIUM / CHOLECALCIFEROL / MAGNESIUM,A11CC,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CALCIUM / MAGNESIUM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CALCIUM / VITAMIN D,A12AX,A,Alimentary/Metabolism,A12,Hand-checked main use,A12A,Hand-checked main use,0,Alimentary/Metabolism,False,False
 CALCIUM ACETATE,V03AE,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use,0,Various,False,False
@@ -508,7 +492,6 @@ CARBOPROST,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CARBOXYMETHYLCELLULOSE,S01XA,S,Sensory Organs,S01,Hand-checked main use,S01X,Hand-checked main use,0,Sensory,False,False
 CARBOXYMETHYLCELLULOSE / GLYCERIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CARBOXYMETHYLCELLULOSE / GLYCERIN / POLYSORBATE 80,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-CARFENTANIL C-11,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CARFILZOMIB,L01XG,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01X,Hand-checked main use,0,Antineoplastic,False,False
 CARGLUMIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CARIPRAZINE,N05AX,N,Nervous System,N05,Hand-checked main use,N05A,Hand-checked main use,0,Psycholeptic,False,False
@@ -554,7 +537,7 @@ CENOBAMATE,N03AX,N,Nervous System,N03,Hand-checked main use,N03A,Hand-checked ma
 CENTRUM ADULTS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CEPHALEXIN,J01DB,J,Anti-infectives,J01,Hand-checked main use,J01D,Hand-checked main use,0,Antibacterial,False,True
 CERTOLIZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-CERTOLIZUMAB PEGOL,L04AB,L,Antineoplastic/Immunomodulating,L04,Tumor necrosis factor alpha (TNF-alpha) inhibitors,L04A,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,Immunosuppressant,False,True
+CERTOLIZUMAB PEGOL,L04AB,L,Antineoplastic/Immunomodulating,L04,Tumor necrosis factor alpha (TNF-alpha) inhibitors,L04A,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,Immunosuppressant,False,False
 CETIRIZINE,R06AE,R,Respiratory,R06,Piperazine derivatives,R06A,Piperazine derivatives,2,Respiratory (Other),False,True
 CETIRIZINE / PSEUDOEPHEDRINE,R06AE,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,False
 CETRABEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -594,7 +577,6 @@ CICLOPIROX,D01AE,D,Dermatologicals,D01,Hand-checked main use,D01A,Hand-checked m
 CIDOFOVIR,J05AB,J,Anti-infectives,J05,Hand-checked main use,J05A,Hand-checked main use,0,Antiviral,False,False
 CILASTATIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CILASTATIN / IMIPENEM,J01DH,J,Anti-infectives,J01,Hand-checked main use,J01D,Hand-checked main use,0,Antibacterial,False,False
-CILASTATIN / IMIPENEM / RELEBACTAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CILGAVIMAB / TIXAGEVIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CILNIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CILOSTAZOL,B01AC,B,Blood,B01,Hand-checked main use,B01A,Hand-checked main use,0,Antithrombotic,False,False
@@ -603,7 +585,6 @@ CIMETIDINE,A02BA,A,Alimentary/Metabolism,A02,Hand-checked main use,A02B,Hand-che
 CINACALCET,H05BX,H,Systemic Hormones,H05,Hand-checked main use,H05B,Hand-checked main use,0,Hormonal,False,False
 CINNAMON,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CINNARIZINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-CINNARIZINE / DIMENHYDRINATE,R06AA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CIPAGLUCOSIDASE ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CIPROFIBRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CIPROFLOXACIN,J01MA,J,Anti-infectives,J01,Fluoroquinolones,J01M,Fluoroquinolones,4,Antibacterial,False,True
@@ -614,16 +595,13 @@ CISPLATIN / CYTARABINE / DEXAMETHASONE,L01XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unc
 CITALOPRAM,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,True
 CITRACAL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CITRACAL + D3,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-CITRULLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CLADRIBINE,L01BB,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01B,Hand-checked main use,0,Antineoplastic,False,False
 CLARITHROMYCIN,J01FA,J,Anti-infectives,J01,Hand-checked main use,J01F,Hand-checked main use,0,Antibacterial,False,False
-CLASCOTERONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CLAVULANIC ACID,J01CR,J,Anti-infectives,J01,Combinations of penicillins,J01C,Combinations of penicillins,0,Antibacterial,False,False
 CLEMASTINE,R06AA,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,True
 CLENBUTEROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CLENIA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CLINDAMYCIN,J01FF,J,Anti-infectives,J01,Lincosamides,J01F,Lincosamides,3,Antibacterial,False,True
-CLIOQUINOL / FLUMETHASONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CLOBAZAM,N05BA,N,Nervous System,N05,Benzodiazepine derivatives,N05B,Benzodiazepine derivatives,1,Psycholeptic,False,True
 CLOBETASOL,D07AD,D,Dermatologicals,D07,Hand-checked main use,D07A,Hand-checked main use,0,Dermatological,False,True
 CLOBETASONE BUTYRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -712,7 +690,6 @@ CYCLOSERINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CYCLOSPORINE,L04AD,L,Antineoplastic/Immunomodulating,L04,Calcineurin inhibitors,L04A,Calcineurin inhibitors,2,Immunosuppressant,True,True
 CYPROHEPTADINE,R06AX,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,False
 CYPROTERONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-CYPROTERONE / ETHINYL ESTRADIOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CYSTEAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 CYTARABINE,L01XY,L,Antineoplastic/Immunomodulating,L01,Combinations of antineoplastic agents,L01X,Combinations of antineoplastic agents,2,Antineoplastic,False,True
 CYTARABINE / DAUNORUBICIN,L01XY,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -781,7 +758,7 @@ DESFLURANE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DESIPRAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DESLORATADINE,R06AX,R,Respiratory,R06,Other antihistamines for systemic use,R06A,Other antihistamines for systemic use,1,Respiratory (Other),False,True
 DESMETRAMADOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-DESMOPRESSIN,H01BA,H,Systemic Hormones,H01,Hand-checked main use,H01B,Hand-checked main use,0,Hormonal,False,False
+DESMOPRESSIN,H01BA,H,Systemic Hormones,H01,Hand-checked main use,H01B,Hand-checked main use,0,Hormonal,False,True
 DESOGESTREL,G03AC,G,Genitourinary/Sex Hormones,G03,Hand-checked main use,G03A,Hand-checked main use,0,Genitourinary,False,False
 DESOGESTREL / ETHINYL ESTRADIOL,G03AA,G,Genitourinary/Sex Hormones,G03,Hand-checked main use,G03A,Hand-checked main use,0,Genitourinary,False,False
 DESONIDE,D07AB,D,Dermatologicals,D07,Hand-checked main use,D07A,Hand-checked main use,0,Dermatological,False,False
@@ -798,7 +775,7 @@ DEXCHLORPHENIRAMINE,R06AB,R,Respiratory,R06,Hand-checked main use,R06A,Hand-chec
 DEXERYL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DEXKETOPROFEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DEXKETOPROFEN TROMETAMOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-DEXLANSOPRAZOLE,A02BC,A,Alimentary/Metabolism,A02,Hand-checked main use,A02B,Hand-checked main use,0,Alimentary/Metabolism,False,True
+DEXLANSOPRAZOLE,A02BC,A,Alimentary/Metabolism,A02,Hand-checked main use,A02B,Hand-checked main use,0,Alimentary/Metabolism,False,False
 DEXMEDETOMIDINE,N05CM,N,Nervous System,N05,Other hypnotics and sedatives,N05C,Other hypnotics and sedatives,1,Psycholeptic,False,True
 DEXMETHYLPHENIDATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DEXPANTHENOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -819,10 +796,9 @@ DIAMORPHINE,N02AA,N,Nervous System,N02,Hand-checked main use,N02A,Hand-checked m
 DIAZEPAM,N05BA,N,Nervous System,N05,Benzodiazepine derivatives,N05B,Benzodiazepine derivatives,1,Psycholeptic,False,True
 DIAZOXIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIAZOXIDE CHOLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-DIBUCAINE / PREDNISOLONE,A01AC,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DICLOFENAC,M01AB,M,Musculoskeletal,M01,Acetic acid derivatives and related substances,M01A,Acetic acid derivatives and related substances,4,Anti-inflammatory (NSAID),False,True
 DICLOFENAC / MISOPROSTOL,M01AB,M,Musculoskeletal,M01,Hand-checked main use,M01A,Hand-checked main use,0,Anti-inflammatory (NSAID),False,False
-DICYCLOMINE,A03AA,A,Alimentary/Metabolism,A03,Hand-checked main use,A03A,Hand-checked main use,0,Alimentary/Metabolism,False,True
+DICYCLOMINE,A03AA,A,Alimentary/Metabolism,A03,Hand-checked main use,A03A,Hand-checked main use,0,Alimentary/Metabolism,False,False
 DIDANOSINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIENOGEST,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIETARY SUPPLEMENT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -846,7 +822,6 @@ DIMETHYL FUMARATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIMETHYL SULFONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DINUTUXIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DINUTUXIMAB BETA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-DIOSMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIOSMIN / HESPERIDIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DIPHENHYDRAMINE,R06AA,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,3,Respiratory (Other),False,True
 DIPHENHYDRAMINE / LIDOCAINE / NYSTATIN,M01AE,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -889,7 +864,6 @@ DOPADEX SR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DOPAMINE,C01CA,C,Cardiovascular,C01,Hand-checked main use,C01C,Hand-checked main use,0,Cardiovascular (Other),False,False
 DORAVIRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DORDAVIPRONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-DORIPENEM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 DORNASE ALFA,R05CB,R,Respiratory,R05,Hand-checked main use,R05C,Hand-checked main use,0,Respiratory (Other),False,True
 DORZOLAMIDE,S01EC,S,Sensory Organs,S01,Hand-checked main use,S01E,Hand-checked main use,0,Sensory,False,False
 DORZOLAMIDE / TIMOLOL,S01ED,S,Sensory Organs,S01,Hand-checked main use,S01E,Hand-checked main use,0,Sensory,False,False
@@ -926,7 +900,6 @@ ECALLANTIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ECGONINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ECGONINE METHYL ESTER,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 "ECHINACEA, UNSPECIFIED",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ECODERM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ECONAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ECULIZUMAB,L04AJ,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 EDARAVONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -935,7 +908,7 @@ EFANESOCTOCOG ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EFAVIRENZ,J05AG,J,Anti-infectives,J05,Hand-checked main use,J05A,Hand-checked main use,0,Antiviral,False,False
 EFAVIRENZ / EMTRICITABINE / TENOFOVIR DISOPROXIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EFFER-K,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-EFGARTIGIMOD ALFA,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
+EFGARTIGIMOD ALFA,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 EFGARTIGIMOD ALFA / HYALURONIDASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EFINACONAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EFMOROCTOCOG ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -984,14 +957,13 @@ ENFUVIRTIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ENOXAPARIN,B01AB,B,Blood,B01,Heparin group,B01A,Heparin group,1,Antithrombotic,False,True
 ENSIFENTRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ENTACAPONE,N04BX,N,Nervous System,N04,Hand-checked main use,N04B,Hand-checked main use,0,Nervous System (Other),False,False
-ENTECAVIR,J05AF,J,Anti-infectives,J05,Nucleoside and nucleotide reverse transcriptase inhibitors,J05A,Nucleoside and nucleotide reverse transcriptase inhibitors,1,Antiviral,False,True
+ENTECAVIR,J05AF,J,Anti-infectives,J05,Nucleoside and nucleotide reverse transcriptase inhibitors,J05A,Nucleoside and nucleotide reverse transcriptase inhibitors,1,Antiviral,False,False
 ENTECAVIR ORAL TABLET,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ENTRECTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ENZALUTAMIDE,L02BB,L,Antineoplastic/Immunomodulating,L02,Hand-checked main use,L02B,Hand-checked main use,0,Antineoplastic/Immuno (Other),False,False
 EPCORITAMAB,L01FX,L,Antineoplastic/Immunomodulating,L01,Other monoclonal antibodies and antibody drug conjugates,L01F,Other monoclonal antibodies and antibody drug conjugates,1,Antineoplastic,False,True
 EPERISONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EPHEDRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-EPIMAZ,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EPINASTINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EPINEPHRINE,C01CA,C,Cardiovascular,C01,Adrenergic and dopaminergic agents,C01C,Adrenergic and dopaminergic agents,6,Cardiovascular (Other),False,True
 EPINEPHRINE / LIDOCAINE,A01AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1003,7 +975,6 @@ EPTIFIBATIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EPTINEZUMAB,N02CD,N,Nervous System,N02,Hand-checked main use,N02C,Hand-checked main use,0,Analgesic/Opioid,False,False
 EQUINE THYMOCYTE IMMUNE GLOBULIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERAVACYCLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ERDAFITINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERENUMAB,N02CD,N,Nervous System,N02,Hand-checked main use,N02C,Hand-checked main use,0,Analgesic/Opioid,False,True
 ERGOCALCIFEROL,A11CC,A,Alimentary/Metabolism,A11,Hand-checked main use,A11C,Hand-checked main use,0,Alimentary/Metabolism,False,True
 ERGOCALCIFEROL / PHYTONADIONE / RETINOL / TOCOPHEROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1013,7 +984,6 @@ ERTAPENEM,J01DH,J,Anti-infectives,J01,Hand-checked main use,J01D,Hand-checked ma
 ERTUGLIFLOZIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERTUGLIFLOZIN PIDOLATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERYTHROMYCIN,J01FA,J,Anti-infectives,J01,Macrolides,J01F,Macrolides,3,Antibacterial,False,True
-ERYTHROMYCIN / TRETINOIN,D10AF,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERYTHROMYCIN ESTOLATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERYTHROMYCIN LACTOBIONATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ERYTHROPED FORTE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1064,7 +1034,6 @@ EVOCALCET,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EVOLOCUMAB,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
 EXEMESTANE,L02BG,L,Antineoplastic/Immunomodulating,L02,Hand-checked main use,L02B,Hand-checked main use,0,Antineoplastic/Immuno (Other),False,False
 EXENATIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-EYEAZE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 EZETIMIBE,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,2,Lipid Modifying,False,True
 EZETIMIBE / ROSUVASTATIN,C10BA,C,Cardiovascular,C10,Hand-checked main use,C10B,Hand-checked main use,0,Lipid Modifying,False,False
 EZETIMIBE / SIMVASTATIN,C10BA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1078,7 +1047,6 @@ FEDRATINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FELBAMATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FELBINAC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FELODIPINE,C08CA,C,Cardiovascular,C08,Hand-checked main use,C08C,Hand-checked main use,0,Cardiovascular (Other),False,False
-FENBENDAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FENBID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FENFLURAMINE,N03AX,N,Nervous System,N03,Hand-checked main use,N03A,Hand-checked main use,0,Antiepileptic,False,False
 FENOFIBRATE,C10AB,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,2,Lipid Modifying,False,True
@@ -1092,7 +1060,7 @@ FERRIC DERISOMALTOSE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FERRIC MALTOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FERRIC POLYSACCHARIDE COMPLEX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FERROUS FUMARATE,B03AA,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,2,Blood (Other),False,True
-FERROUS GLUCONATE,B03AA,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,0,Blood (Other),False,True
+FERROUS GLUCONATE,B03AA,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,0,Blood (Other),False,False
 FERROUS GLYCINE SULFATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FERROUS SULFATE,B03AA,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,2,Blood (Other),False,True
 FERROUS SULFATE ANHYDROUS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1108,7 +1076,6 @@ FIG FRUIT OIL / SORBITOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,Fal
 FILGOTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FILGRASTIM,L03AA,L,Antineoplastic/Immunomodulating,L03,Colony stimulating factors,L03A,Colony stimulating factors,1,Antineoplastic/Immuno (Other),False,True
 FINASTERIDE,G04CB,G,Genitourinary/Sex Hormones,G04,Testosterone-5-alpha reductase inhibitors,G04C,Testosterone-5-alpha reductase inhibitors,2,Genitourinary,False,True
-FINASTERIDE / TAMSULOSIN,D11AX,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FINERENONE,C03DA,C,Cardiovascular,C03,Hand-checked main use,C03D,Hand-checked main use,0,Cardiovascular (Other),False,False
 FINGOLIMOD,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FISH OIL,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,True
@@ -1117,7 +1084,7 @@ FISH OIL / OMEGA-3 FATTY ACIDS,C10AX,C,Cardiovascular,C10,Hand-checked main use,
 FISHOIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLAVOXATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLAX SEED,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FLECAINIDE,C01BC,C,Cardiovascular,C01,Hand-checked main use,C01B,Hand-checked main use,0,Cardiovascular (Other),False,True
+FLECAINIDE,C01BC,C,Cardiovascular,C01,Hand-checked main use,C01B,Hand-checked main use,0,Cardiovascular (Other),False,False
 FLOXURIDINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUALPRAZOLAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUCLOXACILLIN,J01CF,J,Anti-infectives,J01,Hand-checked main use,J01C,Hand-checked main use,0,Antibacterial,False,False
@@ -1140,10 +1107,8 @@ FLUOROURACIL / LEUCOVORIN / OXALIPLATIN,L01BC,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Un
 FLUOXETINE,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,True
 FLUPENTIXOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUPHENAZINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FLURANDRENOLIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLURAZEPAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLURBIPROFEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FLUTAMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUTICASONA,R03BA,R,Respiratory,R03,Glucocorticoids,R03B,Glucocorticoids,0,Anti-asthmatic,False,False
 FLUTICASONE,R03BA,R,Respiratory,R03,Hand-checked main use,R03B,Hand-checked main use,4,Anti-asthmatic,False,True
 FLUTICASONE / FORMOTEROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1153,7 +1118,7 @@ FLUTICASONE / VILANTEROL TRIFENATATE,R03AK,R,Respiratory,R03,Hand-checked main u
 FLUTICASONE PROP 50MCG 120D NASAL INHL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUTIFORM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FLUVASTATIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FLUVOXAMINE,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,True
+FLUVOXAMINE,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,False
 FOLATE,B03BB,B,Blood,B03,Hand-checked main use,B03B,Hand-checked main use,0,Blood (Other),False,False
 FOLIC ACID,B03BB,B,Blood,B03,Hand-checked main use,B03B,Hand-checked main use,3,Blood (Other),False,True
 FOLIC ACID / IRON,B03AD,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1167,7 +1132,7 @@ FOMEPIZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FONDAPARINUX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FORMOTEROL,R03AC,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,False
 FORMOTEROL / GLYCOPYRROLATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FORMOTEROL / MOMETASONE,R03AK,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,False
+FORMOTEROL / MOMETASONE,R03AK,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,True
 FOSAMPRENAVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FOSAPREPITANT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FOSAPREPITANT DIMEGLUMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1177,7 +1142,7 @@ FOSFOMYCIN,J01XX,J,Anti-infectives,J01,Hand-checked main use,J01X,Hand-checked m
 FOSINOPRIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FOSNETUPITANT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FOSNETUPITANT / PALONOSETRON INJECTION [AKYNZEO],,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-FOSPHENYTOIN,N03AB,N,Nervous System,N03,Hydantoin derivatives,N03A,Hydantoin derivatives,1,Antiepileptic,True,True
+FOSPHENYTOIN,N03AB,N,Nervous System,N03,Hydantoin derivatives,N03A,Hydantoin derivatives,1,Antiepileptic,True,False
 FOSTAMATINIB,B02BX,B,Blood,B02,Other systemic hemostatics,B02B,Other systemic hemostatics,1,Blood (Other),False,True
 FOSTEMSAVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 FOTEMUSTINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1205,7 +1170,6 @@ GANIRELIX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 GARADACIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 GARLIC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 GATIFLOXACIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-GAXILOSE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 GEFITINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 GEMCITABINE,L01BC,L,Antineoplastic/Immunomodulating,L01,Pyrimidine analogues,L01B,Pyrimidine analogues,1,Antineoplastic,False,True
 GEMCITABINE / OXALIPLATIN,L01XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1265,12 +1229,9 @@ GUSELKUMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04
 HAIR SKIN NAILS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HALOBETASOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HALOPERIDOL,N05AD,N,Nervous System,N05,Butyrophenone derivatives,N05A,Butyrophenone derivatives,1,Psycholeptic,False,True
-HALOXAZOLAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HEMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HEPARIN,B01AB,B,Blood,B01,Heparin group,B01A,Heparin group,3,Antithrombotic,False,True
 HEPARINOIDS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-"HEPATITIS A VACCINE, INACTIVATED",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-HEPATITIS B VIRUS VACCINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HERBALS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,True
 HERBALS / MINERALS / VITAMINS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HERBALS / MITRAGYNINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1304,7 +1265,7 @@ HYDRALAZINE,C02DB,C,Cardiovascular,C02,Hydrazinophthalazine derivatives,C02D,Hyd
 HYDROCHLOROTHIAZIDE,C03AA,C,Cardiovascular,C03,Hand-checked main use,C03A,Hand-checked main use,3,Cardiovascular (Other),False,True
 HYDROCHLOROTHIAZIDE / IRBESARTAN,C09DA,C,Cardiovascular,C09,Hand-checked main use,C09D,Hand-checked main use,0,RAAS Inhibitor,False,False
 HYDROCHLOROTHIAZIDE / LISINOPRIL,C09BA,C,Cardiovascular,C09,Hand-checked main use,C09B,Hand-checked main use,0,RAAS Inhibitor,False,False
-HYDROCHLOROTHIAZIDE / LOSARTAN,C09DA,C,Cardiovascular,C09,Hand-checked main use,C09D,Hand-checked main use,0,RAAS Inhibitor,False,True
+HYDROCHLOROTHIAZIDE / LOSARTAN,C09DA,C,Cardiovascular,C09,Hand-checked main use,C09D,Hand-checked main use,0,RAAS Inhibitor,False,False
 HYDROCHLOROTHIAZIDE / OLMESARTAN,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HYDROCHLOROTHIAZIDE / RAMIPRIL,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HYDROCHLOROTHIAZIDE / SPIRONOLACTONE,C09XA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1318,7 +1279,6 @@ HYDROCORTISONE BUTYRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,Fals
 HYDROCORTISONE PROBUTATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HYDROMOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HYDROMORPHONE,N02AA,N,Nervous System,N02,Natural opium alkaloids,N02A,Natural opium alkaloids,1,Analgesic/Opioid,False,True
-HYDROMORPHONE / NALOXONE,N02AA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 HYDROXOCOBALAMIN,B03BA,B,Blood,B03,Hand-checked main use,B03B,Hand-checked main use,0,Blood (Other),False,False
 HYDROXYCHLOROQUINE,P01BA,P,Antiparasitic,P01,Aminoquinolines,P01B,Aminoquinolines,1,Antiparasitic,False,True
 HYDROXYUREA,L01XX,L,Antineoplastic/Immunomodulating,L01,Other antineoplastic agents,L01X,Other antineoplastic agents,1,Antineoplastic,False,True
@@ -1332,7 +1292,6 @@ IBERDOMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IBRITUMOMAB TIUXETAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IBRUTINIB,L01EL,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01E,Hand-checked main use,0,Antineoplastic,False,False
 IBUPROFEN,M01AE,M,Musculoskeletal,M01,Hand-checked main use,M01A,Hand-checked main use,6,Anti-inflammatory (NSAID),False,True
-IBUPROFEN / PSEUDOEPHEDRINE,N02AJ,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ICATIBANT,B06AC,B,Blood,B06,Drugs used in hereditary angioedema,B06A,Drugs used in hereditary angioedema,1,Blood (Other),False,True
 ICODEXTRIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ICOSAPENT ETHYL,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
@@ -1340,7 +1299,6 @@ IDARUBICIN,L01DB,L,Antineoplastic/Immunomodulating,L01,Anthracyclines and relate
 IDECABTAGENE VICLEUCEL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IDELALISIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IDURSULFASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-IFENPRODIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IFOSFAMIDE,L01AA,L,Antineoplastic/Immunomodulating,L01,Nitrogen mustard analogues,L01A,Nitrogen mustard analogues,1,Antineoplastic,False,True
 IGURATIMOD,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ILAPRAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1348,11 +1306,11 @@ ILOPROST,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IMATINIB,L01EA,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01E,Hand-checked main use,0,Antineoplastic,False,False
 IMEGLIMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IMIGLUCERASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-IMIPENEM,J01DH,J,Anti-infectives,J01,Hand-checked main use,J01D,Hand-checked main use,0,Antibacterial,False,True
+IMIPENEM,J01DH,J,Anti-infectives,J01,Hand-checked main use,J01D,Hand-checked main use,0,Antibacterial,False,False
 IMIPRAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IMIQUIMOD,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IMMUNE GLOBULIN NOS,J06BA,J,Anti-infectives,J06,Hand-checked main use,J06B,Hand-checked main use,0,Anti-infective (Other),False,True
-IMMUNOGLOBULIN A,J06BA,J,Anti-infectives,J06,Hand-checked main use,J06B,Hand-checked main use,0,Anti-infective (Other),False,True
+IMMUNOGLOBULIN A,J06BA,J,Anti-infectives,J06,Hand-checked main use,J06B,Hand-checked main use,0,Anti-infective (Other),False,False
 INAVOLISIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 INCLISIRAN,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
 INCOBOTULINUMTOXINA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1385,25 +1343,22 @@ INSULIN HUMAN,A10AB,A,Alimentary/Metabolism,A10,Hand-checked main use,A10A,Hand-
 INSULIN LISPRO,A10AB,A,Alimentary/Metabolism,A10,"Insulins and analogues for injection, fast-acting",A10A,"Insulins and analogues for injection, fast-acting",3,Antidiabetic,False,True
 INSULIN NOS,A10A,A,Alimentary/Metabolism,A10,Hand-checked main use,A10A,Hand-checked main use,0,Antidiabetic,False,True
 INTERFERON,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-INTERFERON ALFA-2B,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 INTERFERON BETA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 INTERFERON BETA-1A,L03AB,L,Antineoplastic/Immunomodulating,L03,Hand-checked main use,L03A,Hand-checked main use,0,Antineoplastic/Immuno (Other),False,False
 INTERFERON BETA-1B,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 INVESTIGATIONAL AGENTS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IODINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-IODINE / IOFLUPANE I-123,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IODIXANOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IOHEXOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IOMEPROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IOPAMIDOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IOPROMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-IOVERSOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IPILIMUMAB,L01FX,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,False
 IPRAGLIFLOZIN L-PROLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IPRATROPIUM,R03BB,R,Respiratory,R03,Anticholinergics,R03B,Anticholinergics,2,Anti-asthmatic,False,True
 IPTACOPAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IRBESARTAN,C09CA,C,Cardiovascular,C09,"Angiotensin II receptor blockers (ARBs), plain",C09C,"Angiotensin II receptor blockers (ARBs), plain",1,RAAS Inhibitor,False,True
-IRINOTECAN,L01CE,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01C,Hand-checked main use,0,Antineoplastic,False,True
+IRINOTECAN,L01CE,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01C,Hand-checked main use,0,Antineoplastic,False,False
 IRINOTECAN SUCROSOFATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IRON,B03A,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,0,Blood (Other),False,True
 IRON / MINERALS / POTASSIUM IOD / SODIUM FLUORIDE / SODIUM MOLYBDATE / SODIUM SELENITE / ZINC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1412,7 +1367,7 @@ IRON / VITAMINS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IRON SUCROSE,B03AC,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,0,Blood (Other),False,False
 IRON/VITAMIN C,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ISATUXIMAB,L01FC,L,Antineoplastic/Immunomodulating,L01,CD38 (Clusters of Differentiation 38) inhibitors,L01F,CD38 (Clusters of Differentiation 38) inhibitors,1,Antineoplastic,False,True
-ISAVUCONAZOLE,J02AC,J,Anti-infectives,J02,Hand-checked main use,J02A,Hand-checked main use,0,Anti-infective (Other),False,True
+ISAVUCONAZOLE,J02AC,J,Anti-infectives,J02,Hand-checked main use,J02A,Hand-checked main use,0,Anti-infective (Other),False,False
 ISAVUCONAZONIUM,J02AC,J,Anti-infectives,J02,Hand-checked main use,J02A,Hand-checked main use,0,Anti-infective (Other),False,False
 ISMN,C01DA,C,Cardiovascular,C01,Organic nitrates,C01D,Organic nitrates,0,Cardiovascular (Other),False,False
 ISOFLURANE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1429,8 +1384,8 @@ ISOSORBIDE MONONITRATE,C01DA,C,Cardiovascular,C01,Hand-checked main use,C01D,Han
 ISOTRETINOIN,D10BA,D,Dermatologicals,D10,Hand-checked main use,D10B,Hand-checked main use,0,Dermatological,False,False
 ISTRADEFYLLINE,N04CX,N,Nervous System,N04,Hand-checked main use,N04C,Hand-checked main use,0,Nervous System (Other),False,False
 ITOPRIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ITRACONAZOLE,J02AC,J,Anti-infectives,J02,Hand-checked main use,J02A,Hand-checked main use,0,Anti-infective (Other),False,True
-IVABRADINE,C01EB,C,Cardiovascular,C01,Other cardiac preparations,C01E,Other cardiac preparations,1,Cardiovascular (Other),False,True
+ITRACONAZOLE,J02AC,J,Anti-infectives,J02,Hand-checked main use,J02A,Hand-checked main use,0,Anti-infective (Other),False,False
+IVABRADINE,C01EB,C,Cardiovascular,C01,Other cardiac preparations,C01E,Other cardiac preparations,1,Cardiovascular (Other),False,False
 IVACAFTOR,R07AX,R,Respiratory,R07,Hand-checked main use,R07A,Hand-checked main use,0,Respiratory (Other),False,False
 IVACAFTOR / LUMACAFTOR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 IVACAFTOR / TEZACAFTOR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1448,7 +1403,7 @@ KETOROLAC,M01AB,M,Musculoskeletal,M01,Acetic acid derivatives and related substa
 KETOTIFEN,R06AX,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,False
 KP-1461,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 L-377202,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LABETALOL,C07AG,C,Cardiovascular,C07,Hand-checked main use,C07A,Hand-checked main use,0,Beta Blocker,False,False
+LABETALOL,C07AG,C,Cardiovascular,C07,Hand-checked main use,C07A,Hand-checked main use,0,Beta Blocker,False,True
 LACIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LACOSAMIDE,N03AX,N,Nervous System,N03,Other antiepileptics,N03A,Other antiepileptics,1,Antiepileptic,False,True
 LACTASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1464,9 +1419,8 @@ LANREOTIDE,H01CB,H,Systemic Hormones,H01,Hand-checked main use,H01C,Hand-checked
 LANSOPRAZOLE,A02BC,A,Alimentary/Metabolism,A02,Proton pump inhibitors,A02B,Proton pump inhibitors,1,Alimentary/Metabolism,False,True
 LANTHANUM CARBONATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LAPATINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LAPINE T-LYMPHOCYTE IMMUNE GLOBULIN,L04AA,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
+LAPINE T-LYMPHOCYTE IMMUNE GLOBULIN,L04AA,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 LARONIDASE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LAROTRECTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LATANOPROST,S01EE,S,Sensory Organs,S01,Prostaglandin analogues,S01E,Prostaglandin analogues,1,Sensory,False,True
 LATANOPROST / NETARSUDIL,S01EE,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LATANOPROST / TIMOLOL,S01EE,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1491,7 +1445,6 @@ LEUCOVORIN,V03AF,V,Various,V03,Detoxifying agents for antineoplastic treatment,V
 LEUPROLIDE,L02AE,L,Antineoplastic/Immunomodulating,L02,Gonadotropin releasing hormone analogues,L02A,Gonadotropin releasing hormone analogues,1,Antineoplastic/Immuno (Other),False,True
 LEVALBUTEROL,R03AC,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,True
 LEVAMISOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LEVAMLODIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVETIRACETAM,N03AX,N,Nervous System,N03,Other antiepileptics,N03A,Other antiepileptics,1,Antiepileptic,False,True
 LEVOBUPIVACAINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOCARNITINE,A16AA,A,Alimentary/Metabolism,A16,Hand-checked main use,A16A,Hand-checked main use,0,Alimentary/Metabolism,False,False
@@ -1503,12 +1456,11 @@ LEVOFOLINATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOKETOCONAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOMEFOLATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOMEFOLIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LEVOMEPROMAZINE,N05AA,N,Nervous System,N05,Hand-checked main use,N05A,Hand-checked main use,0,Psycholeptic,False,True
+LEVOMEPROMAZINE,N05AA,N,Nervous System,N05,Hand-checked main use,N05A,Hand-checked main use,0,Psycholeptic,False,False
 LEVOMETHADONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOMILNACIPRAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVONORGESTREL,G03AC,G,Genitourinary/Sex Hormones,G03,Hand-checked main use,G03A,Hand-checked main use,0,Genitourinary,False,False
 LEVOSIMENDAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LEVOSULPIRIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LEVOTHYROXINE,H03AA,H,Systemic Hormones,H03,Thyroid hormones,H03A,Thyroid hormones,1,Hormonal,False,True
 LEVOTHYROXINE / LIOTHYRONINE,H03AA,H,Systemic Hormones,H03,Hand-checked main use,H03A,Hand-checked main use,0,Hormonal,False,False
 LEVOTHYROXINE / POTASSIUM IODIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1536,7 +1488,6 @@ LITHIUM CARBONATE,N05AN,N,Nervous System,N05,Lithium,N05A,Lithium,0,Psycholeptic
 LITHIUM SULFATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,True,False
 LMX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LOBAPLATIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LOFEPRAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LOMITAPIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LOMUSTINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LONCASTUXIMAB TESIRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1567,7 +1518,6 @@ LUSPATERCEPT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LUTEIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LUTEIN / ZEAXANTHIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LUTETIUM CHLORIDE LU-177,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-LUTETIUM LU-177,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LUTETIUM LU-177 VIPIVOTIDE TETRAXETAN,V10XX,V,Various,V10,Hand-checked main use,V10X,Hand-checked main use,0,Various,False,False
 LUTETIUM OXODOTREOTIDE LU-177,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 LUTROPIN ALFA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1597,7 +1547,6 @@ MAGNESIUM SULFATE,A06AD,A,Alimentary/Metabolism,A06,Osmotically acting laxatives
 MAGNOGENE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MANIDIPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MANNITOL,B05BC,B,Blood,B05,Hand-checked main use,B05B,Hand-checked main use,0,Blood (Other),False,False
-MAPROTILINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MARALIXIBAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MARAVIROC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MARIBAVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1619,7 +1568,7 @@ MEGESTROL,L02AB,L,Antineoplastic/Immunomodulating,L02,Hand-checked main use,L02A
 MELATONEX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MELATONIN,N05CH,N,Nervous System,N05,Hand-checked main use,N05C,Hand-checked main use,0,Psycholeptic,False,True
 MELATONINA,N05CH,N,Nervous System,N05,Melatonin receptor agonists,N05C,Melatonin receptor agonists,0,Psycholeptic,False,False
-MELOXICAM,M01AC,M,Musculoskeletal,M01,Oxicams,M01A,Oxicams,2,Anti-inflammatory (NSAID),False,True
+MELOXICAM,M01AC,M,Musculoskeletal,M01,Oxicams,M01A,Oxicams,2,Anti-inflammatory (NSAID),False,False
 MELPERONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MELPHALAN,L01AA,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01A,Hand-checked main use,0,Antineoplastic,False,False
 MEMANTINE,N06DA,N,Nervous System,N06,Anticholinesterases,N06D,Anticholinesterases,2,Psychoanaleptic,False,True
@@ -1659,9 +1608,9 @@ METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclas
 METHYLCELLULOSE (4000 CPS),,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 METHYLCOBALAMIN,B03BA,B,Blood,B03,Hand-checked main use,B03B,Hand-checked main use,0,Blood (Other),False,False
 METHYLDOPA,C02AB,C,Cardiovascular,C02,Hand-checked main use,C02A,Hand-checked main use,0,Cardiovascular (Other),False,False
-METHYLENE BLUE,V03AB,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use,0,Various,False,True
+METHYLENE BLUE,V03AB,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use,0,Various,False,False
 METHYLENEDIOXYPYRROLIDINOHEXIOPHENONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-METHYLPHENIDATE,N06BA,N,Nervous System,N06,Centrally acting sympathomimetics,N06B,Centrally acting sympathomimetics,1,Psychoanaleptic,False,True
+METHYLPHENIDATE,N06BA,N,Nervous System,N06,Centrally acting sympathomimetics,N06B,Centrally acting sympathomimetics,1,Psychoanaleptic,False,False
 METHYLPREDNISOLONE,H02AB,H,Systemic Hormones,H02,Glucocorticoids,H02A,Glucocorticoids,4,Corticosteroid,False,True
 METHYLPREDNISOLONE ACEPONATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 METILDIGOXIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,True,False
@@ -1707,7 +1656,7 @@ MISOPROSTOL,A02BB,A,Alimentary/Metabolism,A02,Hand-checked main use,A02B,Hand-ch
 MITIGLINIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MITOMYCIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MITOTANE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-MITOXANTRONE,L01DB,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01D,Hand-checked main use,0,Antineoplastic,False,True
+MITOXANTRONE,L01DB,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01D,Hand-checked main use,0,Antineoplastic,False,False
 MIZORIBINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MOCLOBEMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MODAFINIL,N06BA,N,Nervous System,N06,Hand-checked main use,N06B,Hand-checked main use,0,Psychoanaleptic,False,False
@@ -1731,7 +1680,7 @@ MUPIROCIN,D06AX,D,Dermatologicals,D06,Hand-checked main use,D06A,Hand-checked ma
 MUROMONAB-CD3,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 MYCOPHENOLIC ACID,L04AA,L,Antineoplastic/Immunomodulating,L04,Selective immunosuppressants,L04A,Selective immunosuppressants,1,Immunosuppressant,False,True
 N-6022,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-NABILONE,A04AD,A,Alimentary/Metabolism,A04,Hand-checked main use,A04A,Hand-checked main use,0,Alimentary/Metabolism,False,True
+NABILONE,A04AD,A,Alimentary/Metabolism,A04,Hand-checked main use,A04A,Hand-checked main use,0,Alimentary/Metabolism,False,False
 NABIXIMOLS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NABUMETONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NAC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1740,15 +1689,13 @@ NADROPARIN,B01AB,B,Blood,B01,Hand-checked main use,B01A,Hand-checked main use,0,
 NAFTOPIDIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NALBUPHINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NALDEMEDINE,A06AH,A,Alimentary/Metabolism,A06,Hand-checked main use,A06A,Hand-checked main use,0,Alimentary/Metabolism,False,False
-NALFURAFINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NALOXEGOL,A06AH,A,Alimentary/Metabolism,A06,Hand-checked main use,A06A,Hand-checked main use,0,Alimentary/Metabolism,False,False
 NALOXONE,V03AB,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use,0,Various,False,True
 NALOXONE / OXYCODONE,N02AA,N,Nervous System,N02,Hand-checked main use,N02A,Hand-checked main use,0,Analgesic/Opioid,False,False
-NALOXONE / TILIDINE,N02AX,N,Nervous System,N02,Hand-checked main use,N02A,Hand-checked main use,0,Analgesic/Opioid,False,True
+NALOXONE / TILIDINE,N02AX,N,Nervous System,N02,Hand-checked main use,N02A,Hand-checked main use,0,Analgesic/Opioid,False,False
 NALTREXONE,N07BB,N,Nervous System,N07,Hand-checked main use,N07B,Hand-checked main use,0,Nervous System (Other),False,False
 NANDROLONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NAPROXEN,M01AE,M,Musculoskeletal,M01,Propionic acid derivatives,M01A,Propionic acid derivatives,4,Anti-inflammatory (NSAID),False,True
-NAPROXEN / SUMATRIPTAN,M01AE,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NARATRIPTAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NATALIZUMAB,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 NATAMYCIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1762,7 +1709,6 @@ NELARABINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NELFINAVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NELVUTAMIG,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NEMOLIZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-NEMTABRUTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NEOMYCIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NEOSTIGMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NEOSTIGMINE METHYLSULFATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1811,7 +1757,6 @@ NORFLOXACIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NORMAL SALINE FLUSH,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NORTRIPTYLINE,N06AA,N,Nervous System,N06,Hand-checked main use,N06A,Hand-checked main use,0,Psychoanaleptic,False,False
 NOSCAPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-NOVACORT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NOVAMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NOVOFINE PLUS 4MM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 NUSINERSEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1820,7 +1765,7 @@ NYSTATIN / TRIAMCINOLONE,J01RA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,Fals
 OBETICHOLIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OBINUTUZUMAB,L01FA,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,False
 OCRELIZUMAB,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
-OCTREOTIDE,H01CB,H,Systemic Hormones,H01,Hand-checked main use,H01C,Hand-checked main use,0,Hormonal,False,True
+OCTREOTIDE,H01CB,H,Systemic Hormones,H01,Hand-checked main use,H01C,Hand-checked main use,0,Hormonal,False,False
 OFATUMUMAB,L04AG,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 OFLOXACIN,J01MA,J,Anti-infectives,J01,Hand-checked main use,J01M,Hand-checked main use,0,Antibacterial,False,False
 OLANZAPINE,N05AH,N,Nervous System,N05,"Diazepines, oxazepines, thiazepines and oxepines",N05A,"Diazepines, oxazepines, thiazepines and oxepines",1,Psycholeptic,False,True
@@ -1831,10 +1776,9 @@ OLMESARTAN,C09CA,C,Cardiovascular,C09,Hand-checked main use,C09C,Hand-checked ma
 OLODATEROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OLODATEROL / TIOTROPIUM,R03AL,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,True
 OLOPATADINE,S01GX,S,Sensory Organs,S01,Hand-checked main use,S01G,Hand-checked main use,0,Sensory,False,False
-OLOROFIM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OMACETAXINE MEPESUCCINATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OMADACYCLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-OMALIZUMAB,R03DX,R,Respiratory,R03,Other systemic drugs for obstructive airway diseases,R03D,Other systemic drugs for obstructive airway diseases,1,Anti-asthmatic,False,True
+OMALIZUMAB,R03DX,R,Respiratory,R03,Other systemic drugs for obstructive airway diseases,R03D,Other systemic drugs for obstructive airway diseases,1,Anti-asthmatic,False,False
 OMAVELOXOLONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OMEGA,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
 OMEGA-3 FATTY ACIDS,C10AX,C,Cardiovascular,C10,Hand-checked main use,C10A,Hand-checked main use,0,Lipid Modifying,False,False
@@ -1852,8 +1796,6 @@ OPICAPONE,N04BX,N,Nervous System,N04,Hand-checked main use,N04B,Hand-checked mai
 OPIPRAMOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OPIUM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 OPTISULIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-OPTOVIT E,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-ORANGE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ORELABRUTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ORITAVANCIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ORLISTAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1901,10 +1843,8 @@ PANTOMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PANTOPRAZOLE,A02BC,A,Alimentary/Metabolism,A02,Proton pump inhibitors,A02B,Proton pump inhibitors,1,Alimentary/Metabolism,False,True
 PAPAVERINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PARAFFIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PARAFLUOROFENTANYL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PARATHYROID HORMONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PARECOXIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PARICALCITOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PAROXETINE,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,True
 PASIREOTIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PASPERTIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1930,13 +1870,12 @@ PEMETREXED,L01BA,L,Antineoplastic/Immunomodulating,L01,Folic acid analogues,L01B
 PEMETREXED DISODIUM HEMIPENTAHYDRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PEMIGATINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENDINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PENFLURIDOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENICILLIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENICILLIN G,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENICILLIN G BENZATHINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENICILLIN V,J01CE,J,Anti-infectives,J01,Hand-checked main use,J01C,Hand-checked main use,0,Antibacterial,False,False
 PENIRAMIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PENTAMIDINE,P01CX,P,Antiparasitic,P01,Hand-checked main use,P01C,Hand-checked main use,0,Antiparasitic,False,True
+PENTAMIDINE,P01CX,P,Antiparasitic,P01,Hand-checked main use,P01C,Hand-checked main use,0,Antiparasitic,False,False
 PENTAZOCINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENTOBARBITAL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PENTOSAN POLYSULFATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1950,7 +1889,6 @@ PERFLUOROHEXYLOCTANE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PERFLUTREN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PERINDOPRIL,C09AA,C,Cardiovascular,C09,Hand-checked main use,C09A,Hand-checked main use,2,RAAS Inhibitor,False,True
 PERMETHRIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PEROSPIRONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PERPHENAZINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PERPRAZOLE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PERTUSSIS VACCINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -1959,7 +1897,6 @@ PERTUZUMAB / TRASTUZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,Fal
 PETROLATUM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PEXIDARTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PHENACETIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PHENAGLYCODOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PHENAZOPYRIDINE,G04BX,G,Genitourinary/Sex Hormones,G04,Hand-checked main use,G04B,Hand-checked main use,0,Genitourinary,False,False
 PHENCYCLIDINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PHENIRAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2000,11 +1937,9 @@ PITOLISANT,N07XX,N,Nervous System,N07,Hand-checked main use,N07X,Hand-checked ma
 PIXANTRONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PIZOTYLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PLANTAGO SEED,A06AC,A,Alimentary/Metabolism,A06,Hand-checked main use,A06A,Hand-checked main use,0,Alimentary/Metabolism,False,False
-PLASMA PROTEIN FRACTION (HUMAN),,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PLATINUM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PLECANATIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PLERIXAFOR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PNEUMOCOCCAL 13-VALENT CONJUGATE VACCINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PNEUMOCOCCAL 7-VALENT CONJUGATE VACCINE (DIPHTHERIA CRM197 PROTEIN),,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PNEUMOCOCCAL VACCINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PNEUMOCOCCAL VACCINE POLYVALENT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2022,7 +1957,7 @@ POLYMYXIN B,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POLYMYXIN B / TRIMETHOPRIM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POLYVINYL ALCOHOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POLYVINYL ALCOHOL / POVIDONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-POMALIDOMIDE,L04AX,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
+POMALIDOMIDE,L04AX,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
 PONATINIB,L01EA,L,Antineoplastic/Immunomodulating,L01,BCR-ABL tyrosine kinase inhibitors,L01E,BCR-ABL tyrosine kinase inhibitors,1,Antineoplastic,False,True
 POSACONAZOLE,J02AC,J,Anti-infectives,J02,Triazole and tetrazole derivatives,J02A,Triazole and tetrazole derivatives,1,Anti-infective (Other),False,True
 POTASSIUM,A12BA,A,Alimentary/Metabolism,A12,Hand-checked main use,A12B,Hand-checked main use,2,Alimentary/Metabolism,False,True
@@ -2035,7 +1970,6 @@ POTASSIUM CHLORIDE,A12BA,A,Alimentary/Metabolism,A12,Potassium,A12B,Potassium,2,
 POTASSIUM CITRATE,A12BA,A,Alimentary/Metabolism,A12,Hand-checked main use,A12B,Hand-checked main use,0,Alimentary/Metabolism,False,False
 POTASSIUM GLUCONATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POTASSIUM IODIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-"POTASSIUM PHOSPHATE, MONOBASIC",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 "POTASSIUM PHOSPHATE, MONOBASIC / SODIUM PHOSPHATE, DIBASIC, ANHYDROUS / SODIUM PHOSPHATE, MONOBASIC, MONOHYDRATE",,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POVIDONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 POVIDONE-IODINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2093,9 +2027,9 @@ PSILOCYBIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PSORALEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PSYLLIUM HUSK,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PYRAZINAMIDE,J04AK,J,Anti-infectives,J04,Hand-checked main use,J04A,Hand-checked main use,0,Anti-infective (Other),False,False
-PYRIDOSTIGMINE,N07AA,N,Nervous System,N07,Hand-checked main use,N07A,Hand-checked main use,0,Nervous System (Other),False,True
+PYRIDOSTIGMINE,N07AA,N,Nervous System,N07,Hand-checked main use,N07A,Hand-checked main use,0,Nervous System (Other),False,False
 PYRIDOXAL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-PYRIDOXINE,A11HA,A,Alimentary/Metabolism,A11,Other plain vitamin preparations,A11H,Other plain vitamin preparations,1,Alimentary/Metabolism,False,False
+PYRIDOXINE,A11HA,A,Alimentary/Metabolism,A11,Other plain vitamin preparations,A11H,Other plain vitamin preparations,1,Alimentary/Metabolism,False,True
 PYRIDOXINE / THIAMINE,A11HA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PYRIMETHAMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 PYROTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2111,9 +2045,8 @@ RACECADOTRIL,A07XA,A,Alimentary/Metabolism,A07,Hand-checked main use,A07X,Hand-c
 RACEPINEPHRINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RADIATION THERAPY,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RADIUM RA-223 DICHLORIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-RAFUTROMBOPAG,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RALOXIFENE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-RALTEGRAVIR,J05AJ,J,Anti-infectives,J05,Hand-checked main use,J05A,Hand-checked main use,0,Antiviral,False,True
+RALTEGRAVIR,J05AJ,J,Anti-infectives,J05,Hand-checked main use,J05A,Hand-checked main use,0,Antiviral,False,False
 RALTITREXED,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RAMELTEON,N05CH,N,Nervous System,N05,Hand-checked main use,N05C,Hand-checked main use,0,Psycholeptic,False,False
 RAMIPRIL,C09AA,C,Cardiovascular,C09,"ACE inhibitors, plain",C09A,"ACE inhibitors, plain",2,RAAS Inhibitor,False,True
@@ -2127,7 +2060,6 @@ RASBURICASE,V03AF,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use
 RAVULIZUMAB,L04AJ,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
 REACTINE,R06AE,R,Respiratory,R06,Hand-checked main use,R06A,Hand-checked main use,0,Respiratory (Other),False,False
 REBAMIPIDE,A02BX,A,Alimentary/Metabolism,A02,Other drugs for peptic ulcer,A02B,Other drugs for peptic ulcer,0,Alimentary/Metabolism,False,True
-REBOXETINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RECOMBINANT HUMAN THROMBOPOIETIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RECOMBINANT VARICELLA ZOSTER VIRUS (VZV) GLYCOPROTEIN E,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 REGORAFENIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2138,11 +2070,10 @@ REMIBRUTINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 REMIFENTANIL,N01AH,N,Nervous System,N01,Hand-checked main use,N01A,Hand-checked main use,0,Anesthetic,False,False
 REMIMAZOLAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 REMUNE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-REPAGLINIDE,A10BX,A,Alimentary/Metabolism,A10,"Other blood glucose lowering drugs, excl. insulins",A10B,"Other blood glucose lowering drugs, excl. insulins",2,Antidiabetic,False,True
+REPAGLINIDE,A10BX,A,Alimentary/Metabolism,A10,"Other blood glucose lowering drugs, excl. insulins",A10B,"Other blood glucose lowering drugs, excl. insulins",2,Antidiabetic,False,False
 RESERPINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RESLIZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RESMETIROM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-RESORCINOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RETIFANLIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RETINOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 REVEFENACIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2168,10 +2099,10 @@ RISE PROT-72,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RISEDRONIC ACID,M05BA,M,Musculoskeletal,M05,Hand-checked main use,M05B,Hand-checked main use,0,Musculoskeletal (Other),False,False
 RISPERIDONE,N05AX,N,Nervous System,N05,Other antipsychotics,N05A,Other antipsychotics,1,Psycholeptic,False,True
 RITLECITINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-RITONAVIR,J05AP,J,Anti-infectives,J05,Antivirals for treatment of HCV infections,J05A,Antivirals for treatment of HCV infections,3,Antiviral,False,True
+RITONAVIR,J05AP,J,Anti-infectives,J05,Antivirals for treatment of HCV infections,J05A,Antivirals for treatment of HCV infections,3,Antiviral,False,False
 RITUXIMAB,L01FA,L,Antineoplastic/Immunomodulating,L01,CD20 (Clusters of Differentiation 20) inhibitors,L01F,CD20 (Clusters of Differentiation 20) inhibitors,1,Antineoplastic,False,True
 RIVAROXABAN,B01AF,B,Blood,B01,Direct factor Xa inhibitors,B01A,Direct factor Xa inhibitors,1,Antithrombotic,False,True
-RIVASTIGMINE,N06DA,N,Nervous System,N06,Anticholinesterases,N06D,Anticholinesterases,1,Psychoanaleptic,False,True
+RIVASTIGMINE,N06DA,N,Nervous System,N06,Anticholinesterases,N06D,Anticholinesterases,1,Psychoanaleptic,False,False
 RIVOCERANIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 RIZATRIPTAN,N02CC,N,Nervous System,N02,Hand-checked main use,N02C,Hand-checked main use,0,Analgesic/Opioid,False,False
 ROCURONIUM,M03AC,M,Musculoskeletal,M03,Other quaternary ammonium compounds,M03A,Other quaternary ammonium compounds,1,Musculoskeletal (Other),False,True
@@ -2196,11 +2127,11 @@ SACCHAROMYCES CEREVISIAE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,Fal
 SACITUZUMAB GOVITECAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SACUBITRIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SACUBITRIL / VALSARTAN,C09DX,C,Cardiovascular,C09,Hand-checked main use,C09D,Hand-checked main use,0,RAAS Inhibitor,False,True
-SAFINAMIDE,N04BD,N,Nervous System,N04,Hand-checked main use,N04B,Hand-checked main use,0,Nervous System (Other),False,True
+SAFINAMIDE,N04BD,N,Nervous System,N04,Hand-checked main use,N04B,Hand-checked main use,0,Nervous System (Other),False,False
 SALBUTAMOL AND BUDESONIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SALICYLIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SALICYLIC ACID TOPICAL GEL [NO ZIT SHERLOCK],,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SALMETEROL,R03AC,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,True
+SALMETEROL,R03AC,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,False
 SALOFALK,A07EC,A,Alimentary/Metabolism,A07,Hand-checked main use,A07E,Hand-checked main use,0,Alimentary/Metabolism,False,False
 SAPROPTERIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SAQUINAVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2209,7 +2140,6 @@ SARILUMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A
 SATRALIZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SAVOLITINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SAXAGLIPTIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SCHWEDENTABLETTEN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SCOPOLAMINE,A04AD,A,Alimentary/Metabolism,A04,Hand-checked main use,A04A,Hand-checked main use,0,Alimentary/Metabolism,False,False
 SEBETRALSTAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SECUKINUMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
@@ -2233,7 +2163,7 @@ SERPLULIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SERTRALINE,N06AB,N,Nervous System,N06,Selective serotonin reuptake inhibitors,N06A,Selective serotonin reuptake inhibitors,1,Psychoanaleptic,False,True
 SETMELANOTIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SEVELAMER,V03AE,V,Various,V03,Hand-checked main use,V03A,Hand-checked main use,0,Various,False,True
-SEVOFLURANE,N01AB,N,Nervous System,N01,Halogenated hydrocarbons,N01A,Halogenated hydrocarbons,1,Anesthetic,False,True
+SEVOFLURANE,N01AB,N,Nervous System,N01,Halogenated hydrocarbons,N01A,Halogenated hydrocarbons,1,Anesthetic,False,False
 SILDENAFIL,G04BE,G,Genitourinary/Sex Hormones,G04,Drugs used in erectile dysfunction,G04B,Drugs used in erectile dysfunction,1,Genitourinary,False,True
 SILODOSIN,G04CA,G,Genitourinary/Sex Hormones,G04,Hand-checked main use,G04C,Hand-checked main use,0,Genitourinary,False,True
 SILTUXIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2257,11 +2187,8 @@ SODIUM BICARBONATE / SODIUM CHLORIDE,B05CB,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Uncla
 SODIUM CHLORIDE,B05XA,B,Blood,B05,Hand-checked main use,B05X,Hand-checked main use,3,Blood (Other),False,True
 "SODIUM CHLORIDE / SODIUM CITRATE, UNSPECIFIED FORM",A12CA,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SODIUM CITRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SODIUM CITRATE / SODIUM LAURYL SULFOACETATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SODIUM FERROUS CITRATE,B03AB,B,Blood,B03,Hand-checked main use,B03A,Hand-checked main use,0,Blood (Other),False,False
 SODIUM FLUORIDE,A12CD,A,Alimentary/Metabolism,A12,Hand-checked main use,A12C,Hand-checked main use,0,Alimentary/Metabolism,False,False
-SODIUM GLYCEROPHOSPHATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SODIUM LAURYL SULFOACETATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SODIUM MONOFLUOROPHOSPHATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SODIUM OXYBATE,N07XX,N,Nervous System,N07,Hand-checked main use,N07X,Hand-checked main use,0,Nervous System (Other),False,False
 SODIUM PHOSPHATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2285,7 +2212,6 @@ SOTAGLIFLOZIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SOTALOL,C07AA,C,Cardiovascular,C07,Hand-checked main use,C07A,Hand-checked main use,0,Beta Blocker,False,False
 SOTATERCEPT,C02KX,C,Cardiovascular,C02,Antihypertensives for pulmonary arterial hypertension,C02K,Antihypertensives for pulmonary arterial hypertension,1,Cardiovascular (Other),False,True
 SOTORASIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SOTROVIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SOYBEAN OIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SPARSENTAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SPASFON,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2302,7 +2228,7 @@ STILLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 STIRIPENTOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 STREPTOCOCCUS PNEUMONIAE TYPE 1 CAPSULAR POLYSACCHARIDE DIPHTHERIA CRM197 PROTEIN CONJUGATE ANTIGEN / STREPTOCOCCUS PNEUMONIAE TYPE 14 CAPSULAR POLYSACCHARIDE DIPHTHERIA CRM197 PROTEIN CONJUGATE ANTIGEN / STREPTOCOCCUS PNEUMONIAE TYPE 18C CAPSULAR POLYSACCHARIDE DIPHTHERIA CRM197 PROTEIN CONJUGATE ANTIGEN / STREPTOCOCCUS PNEUMONIAE TYPE 19A CAPSULAR POLYSACCHARIDE DIPHTHERIA CRM197 PROTEIN CONJUGATE ANTIGEN / STREPTOCOCCUS PNEUMONIAE TYPE 19F CAPSULAR POLYSACCHARIDE DIPHTHERIA CRM197 PROTEIN CONJUGATE A,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 STREPTOMYCIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SUCCINYLCHOLINE,M03AB,M,Musculoskeletal,M03,Hand-checked main use,M03A,Hand-checked main use,0,Musculoskeletal (Other),False,True
+SUCCINYLCHOLINE,M03AB,M,Musculoskeletal,M03,Hand-checked main use,M03A,Hand-checked main use,0,Musculoskeletal (Other),False,False
 SUCRALFATE,A02BX,A,Alimentary/Metabolism,A02,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD),A02B,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD),1,Alimentary/Metabolism,False,True
 SUCROFERRIC OXYHYDROXIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SUFENTANIL,N01AH,N,Nervous System,N01,Opioid anesthetics,N01A,Opioid anesthetics,1,Anesthetic,False,True
@@ -2323,7 +2249,6 @@ SULPIRIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SULTHIAME,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SUMATRIPTAN,N02CC,N,Nervous System,N02,Hand-checked main use,N02C,Hand-checked main use,0,Analgesic/Opioid,False,False
 SUNITINIB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-SUTIMLIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 SUVOREXANT,N05CJ,N,Nervous System,N05,Hand-checked main use,N05C,Hand-checked main use,0,Psycholeptic,False,False
 SUZETRIGINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TACROLIMUS,L04AD,L,Antineoplastic/Immunomodulating,L04,Calcineurin inhibitors,L04A,Calcineurin inhibitors,2,Immunosuppressant,True,True
@@ -2355,7 +2280,6 @@ TEGAFUR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TEICOPLANIN,J01XA,J,Anti-infectives,J01,Glycopeptide antibacterials,J01X,Glycopeptide antibacterials,1,Antibacterial,False,True
 TELAGLENASTAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TELAPREVIR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-TELISOTUZUMAB ADIZUTECAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TELITACICEPT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TELMISARTAN,C09CA,C,Cardiovascular,C09,"Angiotensin II receptor blockers (ARBs), plain",C09C,"Angiotensin II receptor blockers (ARBs), plain",2,RAAS Inhibitor,False,True
 TELOTRISTAT ETHYL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2379,7 +2303,6 @@ TERBUTALINE,R03CC,R,Respiratory,R03,Hand-checked main use,R03C,Hand-checked main
 TERIFLUNOMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TERIPARATIDE,H05AA,H,Systemic Hormones,H05,Hand-checked main use,H05A,Hand-checked main use,0,Hormonal,False,False
 TERIZIDONE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-TERLIPRESSIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TESTOSTERONE,G03BA,G,Genitourinary/Sex Hormones,G03,Hand-checked main use,G03B,Hand-checked main use,0,Genitourinary,False,False
 TESTOSTERONE UNDECANOATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TETANUS ANTITOXIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2390,12 +2313,10 @@ TETRACAINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TETRACYCLINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TETRAFERRIC TRICITRATE DECAHYDRATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TEZACAFTOR,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-TEZEPELUMAB,R03DX,R,Respiratory,R03,Hand-checked main use,R03D,Hand-checked main use,0,Anti-asthmatic,False,False
+TEZEPELUMAB,R03DX,R,Respiratory,R03,Hand-checked main use,R03D,Hand-checked main use,0,Anti-asthmatic,False,True
 THALIDOMIDE,L04AX,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,False
 THEOPHYLLINE,R03DA,R,Respiratory,R03,Hand-checked main use,R03D,Hand-checked main use,0,Anti-asthmatic,True,True
-THEOPHYLLINE SODIUM GLYCINATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,True,False
 THIAMINE,A11DA,A,Alimentary/Metabolism,A11,"Vitamin B1, plain",A11D,"Vitamin B1, plain",1,Alimentary/Metabolism,False,True
-THIAMYLAL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 THIOCOLCHICOSIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 THIOCTIC ACID,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 THIOGUANINE,L01BB,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01B,Hand-checked main use,0,Antineoplastic,False,True
@@ -2413,7 +2334,6 @@ TIGECYCLINE,J01AA,J,Anti-infectives,J01,Tetracyclines,J01A,Tetracyclines,1,Antib
 TILDRAKIZUMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TILIDINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TIMOLOL,S01ED,S,Sensory Organs,S01,Hand-checked main use,S01E,Hand-checked main use,0,Sensory,False,False
-TIMONACIC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TINZAPARIN,B01AB,B,Blood,B01,Hand-checked main use,B01A,Hand-checked main use,0,Antithrombotic,False,True
 TIOPRONIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TIOTROPIUM,R03BB,R,Respiratory,R03,Hand-checked main use,R03B,Hand-checked main use,0,Anti-asthmatic,False,True
@@ -2455,7 +2375,7 @@ TRAMETINIB DIMETHYL SULFOXIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,Fals
 TRANDOLAPRIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRANEXAMIC ACID,B02AA,B,Blood,B02,Amino acids,B02A,Amino acids,1,Blood (Other),False,True
 TRANYLCYPROMINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-TRASTUZUMAB,L01FD,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,True
+TRASTUZUMAB,L01FD,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01F,Hand-checked main use,0,Antineoplastic,False,False
 TRASTUZUMAB DERUXTECAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRASTUZUMAB EMTANSINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRAVOPROST,S01EE,S,Sensory Organs,S01,Hand-checked main use,S01E,Hand-checked main use,0,Sensory,False,False
@@ -2467,7 +2387,6 @@ TREOSULFAN,L01AB,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01
 TREPROSTINIL,C02KX,C,Cardiovascular,C02,Hand-checked main use,C02K,Hand-checked main use,1,Cardiovascular (Other),False,True
 TRETINOIN,D10AD,D,Dermatologicals,D10,Hand-checked main use,D10A,Hand-checked main use,0,Dermatological,False,False
 TRIAMCINOLONE,H02AB,H,Systemic Hormones,H02,Glucocorticoids,H02A,Glucocorticoids,8,Corticosteroid,False,True
-TRIAMCINOLONE HEXACETONIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRIAMCINOLONE TOPICAL CREAM,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRIAMTERENE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 TRIAZOLAM,N05CD,N,Nervous System,N05,Hand-checked main use,N05C,Hand-checked main use,0,Psycholeptic,False,False
@@ -2499,7 +2418,7 @@ UBIQUINOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 UBLITUXIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 UBROGEPANT,N02CD,N,Nervous System,N02,Hand-checked main use,N02C,Hand-checked main use,0,Analgesic/Opioid,False,False
 ULINASTATIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-UMECLIDINIUM,R03BB,R,Respiratory,R03,Hand-checked main use,R03B,Hand-checked main use,0,Anti-asthmatic,False,True
+UMECLIDINIUM,R03BB,R,Respiratory,R03,Hand-checked main use,R03B,Hand-checked main use,0,Anti-asthmatic,False,False
 UMECLIDINIUM / VILANTEROL TRIFENATATE,R03AL,R,Respiratory,R03,Hand-checked main use,R03A,Hand-checked main use,0,Anti-asthmatic,False,True
 UPADACITINIB,L04AF,L,Antineoplastic/Immunomodulating,L04,Hand-checked main use,L04A,Hand-checked main use,0,Immunosuppressant,False,True
 URAPIDIL,C02CA,C,Cardiovascular,C02,Hand-checked main use,C02C,Hand-checked main use,0,Cardiovascular (Other),False,False
@@ -2507,9 +2426,7 @@ UREA,D02AE,D,Dermatologicals,D02,Hand-checked main use,D02A,Hand-checked main us
 UROMAX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 URSODIOL,A05AA,A,Alimentary/Metabolism,A05,Hand-checked main use,A05A,Hand-checked main use,0,Alimentary/Metabolism,False,True
 USTEKINUMAB,L04AC,L,Antineoplastic/Immunomodulating,L04,Interleukin inhibitors,L04A,Interleukin inhibitors,1,Immunosuppressant,False,False
-VACCINIUM MYRTILLUS,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VADADUSTAT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-VAGIRUX,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VALACYCLOVIR,J05AB,J,Anti-infectives,J05,Nucleosides and nucleotides excl. reverse transcriptase inhibitors,J05A,Nucleosides and nucleotides excl. reverse transcriptase inhibitors,1,Antiviral,False,True
 VALBENAZINE,N07XX,N,Nervous System,N07,Hand-checked main use,N07X,Hand-checked main use,0,Nervous System (Other),False,False
 VALERIAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2541,20 +2458,17 @@ VIGANTOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VILANTEROL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VILANTEROL TRIFENATATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VILAZODONE,N06AX,N,Nervous System,N06,Hand-checked main use,N06A,Hand-checked main use,0,Psychoanaleptic,False,False
-VILDAGLIPTIN,A10BH,A,Alimentary/Metabolism,A10,Hand-checked main use,A10B,Hand-checked main use,0,Antidiabetic,False,True
+VILDAGLIPTIN,A10BH,A,Alimentary/Metabolism,A10,Hand-checked main use,A10B,Hand-checked main use,0,Antidiabetic,False,False
 VILOXAZINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VINBLASTINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VINCRISTINE,L01CA,L,Antineoplastic/Immunomodulating,L01,Vinca alkaloids and analogues,L01C,Vinca alkaloids and analogues,1,Antineoplastic,False,True
 VINDESINE,L01CA,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01C,Hand-checked main use,0,Antineoplastic,False,True
 VINORELBINE,L01CA,L,Antineoplastic/Immunomodulating,L01,Hand-checked main use,L01C,Hand-checked main use,0,Antineoplastic,False,False
-VINPOCETINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
-VISNADINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VITAMIN A,A11CA,A,Alimentary/Metabolism,A11,Hand-checked main use,A11C,Hand-checked main use,0,Alimentary/Metabolism,False,False
 VITAMIN B,A11EA,A,Alimentary/Metabolism,A11,Hand-checked main use,A11E,Hand-checked main use,0,Alimentary/Metabolism,False,False
 VITAMIN D NOS,A11CC,A,Alimentary/Metabolism,A11,Vitamin D and analogues,A11C,Vitamin D and analogues,0,Alimentary/Metabolism,False,True
 VITAMIN K 2,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VITAMINS,A11BA,A,Alimentary/Metabolism,A11,Multivitamins,A11B,Multivitamins,0,Alimentary/Metabolism,False,True
-VITAMINS / ZINC,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VOCLOSPORIN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VOGLIBOSE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VON WILLEBRAND FACTOR (RECOMBINANT),,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2568,7 +2482,6 @@ VUDALIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 VUTRISIRAN,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 WARFARIN,B01AA,B,Blood,B01,Vitamin K antagonists,B01A,Vitamin K antagonists,1,Antithrombotic,True,True
 WATER,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,True
-XAILIN NIGHT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 XIPAMIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 XYLAZINE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 XYLITOL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
@@ -2591,7 +2504,7 @@ ZINC OROTATE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ZINC OXIDE,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ZINC OXIDE 126 MG IN 1 ML TOPICAL LOTION [SUNNYDAYS BROAD SPECTRUM SPF 30 TINTED SUNSCREEN 55 TEMESCAL],,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ZINC SULFATE,A12CB,A,Alimentary/Metabolism,A12,Hand-checked main use,A12C,Hand-checked main use,0,Alimentary/Metabolism,False,False
-ZIPRASIDONE,N05AE,N,Nervous System,N05,Hand-checked main use,N05A,Hand-checked main use,0,Psycholeptic,False,True
+ZIPRASIDONE,N05AE,N,Nervous System,N05,Hand-checked main use,N05A,Hand-checked main use,0,Psycholeptic,False,False
 ZIV-AFLIBERCEPT,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ZOFENOPRIL,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
 ZOLBETUXIMAB,,,UNCLASSIFIED,,UNCLASSIFIED,,,0,Unclassified,False,False
