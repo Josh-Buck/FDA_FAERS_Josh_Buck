@@ -1,0 +1,8 @@
+Metric,Estimate,CI_Lower,CI_Upper,K,N
+Sensitivity,0.2286,0.2248,0.2325,10391.0,45449
+Specificity,0.7858,0.7821,0.7894,37690.0,47966
+PPV,0.5028,0.496,0.5096,10391.0,20667
+NPV,0.5181,0.5145,0.5217,37690.0,72748
+Share of checkable pairs that are listed,0.4865,0.4833,0.4897,45449.0,93415
+Share of checkable pairs that are signals,0.2212,0.2186,0.2239,20667.0,93415
+AUC of the odds ratio,0.4927,0.4763,0.5092,,93415
