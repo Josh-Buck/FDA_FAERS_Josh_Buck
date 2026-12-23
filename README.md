@@ -86,7 +86,7 @@ flowchart TD
 | [22](notebooks/22_checks_of_combined_effects.ipynb) | Could something else explain the combined effects? |
 | [23](notebooks/23_combined_effects_in_2024.ipynb) | Do the combined effects appear in another year? |
 
-Notebook 12 is an old version of notebook 11. Do not run it.
+There is no notebook 12. It was an old version of notebook 11.
 
 ## Key results
 
