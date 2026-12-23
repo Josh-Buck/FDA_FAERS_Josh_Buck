@@ -59,10 +59,8 @@ def disproportionality(a, n_exposed, total_serious, total_cases):
     diff = np.abs(a * d - b * c)
     chi2_yates = total * np.maximum(diff - np.minimum(total / 2, diff), 0) ** 2 / (row1 * row2 * col1 * col2)
 
-    # Information component with the usual shrinkage of 0.5 (Noren et al. 2013).
     expected = n * total_serious / total_cases
-    ic = np.log2((ic_a + 0.5) / (expected + 0.5))
-    ic_lower = ic - 3.3 * (ic_a + 0.5) ** -0.5 - 2.0 * (ic_a + 0.5) ** -1.5
+    ic, ic_lower = information_component(ic_a, expected)
 
     return pd.DataFrame({
         "ROR": np.exp(log_ror),
@@ -76,6 +74,12 @@ def disproportionality(a, n_exposed, total_serious, total_cases):
         "CHI2": chi2_yates,
         "P_VALUE": chi2_dist.sf(chi2_yates, 1),
     })
+
+
+def information_component(observed, expected):
+    """IC and its lower 95% limit, with the usual shrinkage of 0.5 (Noren et al. 2013)."""
+    ic = np.log2((observed + 0.5) / (expected + 0.5))
+    return ic, ic - 3.3 * (observed + 0.5) ** -0.5 - 2.0 * (observed + 0.5) ** -1.5
 
 
 def _shares_ingredient(a, b):
@@ -244,6 +248,27 @@ def adjusted_effects(x, y, strata, design, i, j, interaction=True):
 
     return pd.DataFrame({"OR": np.exp(estimate), "LOWER": np.exp(estimate - Z * se),
                          "UPPER": np.exp(estimate + Z * se), "P": 2 * norm.sf(np.abs(estimate / se))})
+
+
+def full_interaction_model(x, y, features, i, j):
+    """Interaction OR, lower and upper limit for one pair with every covariate in the model.
+
+    Slow; used to check adjusted_effects. features = one categorical column per covariate.
+    """
+    columns = [sparse.csr_matrix(pd.get_dummies(features[c].astype(str), drop_first=True).to_numpy(float)) for c in features]
+    a, b = [np.asarray(x[:, k].todense()).ravel().astype(float) for k in (i, j)]
+    design = sparse.hstack([sparse.csr_matrix(np.column_stack([a * b, a, b, np.ones(len(y))])), *columns]).tocsr()
+    beta = np.zeros(design.shape[1])
+    small = 1e-6 * np.eye(design.shape[1])  # settles levels that repeat another level
+    for _ in range(60):
+        p = 1 / (1 + np.exp(-(design @ beta)))
+        info = (design.T @ design.multiply((p * (1 - p))[:, None]).tocsr()).toarray() + small
+        step = np.linalg.solve(info, design.T @ (y - p))
+        beta += np.clip(step, -2, 2)
+        if abs(step[0]) < 1e-7:
+            break
+    se = np.sqrt(np.linalg.inv(info)[0, 0])
+    return np.exp(beta[0]), np.exp(beta[0] - Z * se), np.exp(beta[0] + Z * se)
 
 
 # ---------------------------------------------------------------------------
