@@ -22,6 +22,8 @@ Reports that list more drugs also have more severe outcomes (47.0% with one drug
 
 ## How the notebooks connect
 
+Each arrow points to a notebook that uses the results of the one above it. Some direct links to earlier notebooks are left out to keep the diagram readable.
+
 ```mermaid
 flowchart TD
     FAERS[("FDA FAERS<br/>2025 reports")] --> N02["<b>02</b> Cases and drug pairs"]
@@ -29,10 +31,14 @@ flowchart TD
     N02 --> N03b["<b>03b</b> Adjusted signals (main)"]
     N03 --> N03b
     N03b --> N05["<b>05</b> Drug classes"]
-    N05 --> N06["<b>06</b> First half against second half"]
+    ATC[("ATC<br/>drug classes")] --> N05
+    N02 --> N06["<b>06</b> First half against second half"]
     N06 --> N07["<b>07, 09</b> What repeats, and agreement"]
     N06 --> N08["<b>08</b> Same class or different class"]
     N06 --> N10["<b>10</b> Figures 1 to 3"]
+    N05 --> N07
+    N05 --> N08
+    N05 --> N10
     N05 --> N11["<b>11</b> Networks"] --> N13["<b>13</b> Hubs"]
     DB[("DrugBank<br/>licensed")] --> N14["<b>04, 14</b> Priority list, DrugBank comparison"]
     N06 --> N14
@@ -40,10 +46,14 @@ flowchart TD
     N08 --> N20
     N13 --> N20
     N03b --> N19["<b>19</b> Do the choices matter?"]
+    N03b --> N16["<b>16</b> Pair against single drugs"]
+    N03b --> N17["<b>17</b> Other signal measures"]
+    LAB[("FDA<br/>drug labels")] --> N18["<b>18</b> FDA label comparison"]
+    N16 --> N18
 
     classDef source fill:#e3ecf0,stroke:#2e6f8e,color:#121212
     classDef core fill:#2e6f8e,stroke:#1d4a60,color:#ffffff
-    class FAERS,DB source
+    class FAERS,DB,ATC,LAB source
     class N02,N03,N03b core
 ```
 
@@ -62,6 +72,9 @@ flowchart TD
 | [11](notebooks/11_network_class_level.ipynb), [13](notebooks/13_network_centrality.ipynb) | How do drugs and classes link together, and which are hubs? |
 | [14](notebooks/14_auc_optimization.ipynb) | Are pairs listed in DrugBank more often signals? |
 | [15](notebooks/15_seriousness_label_verification.ipynb) | What do the FDA seriousness labels mean? |
+| [16](notebooks/16_interaction_vs_single_drug.ipynb) | Is a pair worse than its two drugs separately would predict? |
+| [17](notebooks/17_prr_ic_comparison.ipynb) | Do other signal measures (PRR and IC) pick the same pairs? |
+| [18](notebooks/18_fda_label_reference.ipynb) | Are interactions named on FDA drug labels more often signals? |
 | [19](notebooks/19_sensitivity_checks.ipynb) | Do the results depend on the choices made? |
 | [20](notebooks/20_adjusted_vs_unadjusted.ipynb) | How do the two versions differ? |
 
@@ -76,6 +89,9 @@ Notebook 12 is an old version of notebook 11. Do not run it.
 - **Drug classes:** pairs within one class and across classes do not clearly differ in how often they repeat.
 - **Hubs:** Oxygen, treprostinil, vancomycin and piperacillin/tazobactam have the most adjusted signals. These are mostly drugs for very sick patients, so illness still plays a part. Oxygen and treprostinil lead only in reports from the United States.
 - **DrugBank:** the size of the odds ratio does not show which pairs DrugBank lists (AUC 0.507, 95% interval 0.491 to 0.522; 0.5 is no information). High-confidence signals are listed a little more often than other pairs with a similar number of reports (62.2% against 57.1%). A pair that is not listed is not evidence of a new interaction.
+- **Pair against single drugs:** of the 1,066 adjusted high-confidence signals, 246 are above what the two drugs would predict separately, 761 show no clear difference, and 59 are below. Only the first group points to a possible interaction.
+- **Other measures:** all three measures (odds ratio, PRR and IC) flag 1,567 of the 3,084 adjusted signals.
+- **FDA labels:** pairs named on a label are flagged slightly more often than other pairs with a similar number of reports (odds 1.31 times as high, 95% interval 1.09 to 1.58). The size of the odds ratio does not separate them (AUC 0.50).
 
 ## Repository structure
 
@@ -109,7 +125,7 @@ pip install pandas numpy scikit-learn scipy statsmodels matplotlib seaborn netwo
 
 1. Download the FAERS 2025 ASCII files from the FDA link above. Set the environment variable `FAERS_RAW_DIR` to the folder that holds them.
 2. Run notebooks 02, 03, 03b, 05, 06, 07, 08, 09, 10, 11, 13.
-3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 19 and 20.
+3. Run 06 to 11 and 13 again with the environment variable `SIGNAL_VERSION=unadjusted` for the comparison, then run 16, 17, 18, 19 and 20.
 4. With a DrugBank license, run 04, and run 14 for both versions.
 
 Random steps use fixed seeds, and API responses are cached.
@@ -125,6 +141,6 @@ Random steps use fixed seeds, and API responses are cached.
 
 - FAERS is a voluntary system with no count of the people who took each drug. Signals are associations, not proof of harm.
 - Adjustment covers only what the reports record. Illness itself is not recorded, so drugs for severe conditions can still stand out. The number of drugs also reflects illness, so some real effects may be removed.
-- An odds ratio for a pair does not separate the interaction from the effects of each drug alone.
+- An odds ratio for a pair does not separate the interaction from the effects of each drug alone. Notebook 16 tests this directly.
 - Repeated reports are recognized by similarity. Some may remain, and a few different patients on the same fixed regimen may have been merged.
 - Cases with more than 20 drugs are sampled down to 20. Notebook 19 shows how this and other choices change the results.
