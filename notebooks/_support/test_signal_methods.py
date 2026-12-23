@@ -15,7 +15,8 @@ sys.path.insert(0, str(HERE))
 import signal_methods as m  # noqa: E402
 
 ROOT = HERE.parents[1]
-CASES, SERIOUS = 791_078, 396_805  # totals printed by notebook 03
+FLAGS = pd.read_csv(ROOT / "data/intermediate/FAERS_OUTCOME_FLAGS.csv")
+CASES, SERIOUS = len(FLAGS), int(FLAGS["SERIOUS"].sum())
 
 
 def test_ror_reproduces_saved_high_confidence_signals():
