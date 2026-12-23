@@ -45,10 +45,10 @@ Network,Largest hubs (number of partners),"Acetaminophen 260, Furosemide 230, Pa
 Network,"Class network: classes, links","26, 74","31, 352","30, 218","31, 347","30, 210","Now built from every high-confidence signal, not the top 200"
 Network,Classes in the most signals,"Immunosuppressant 102, Alimentary/Metabolism 47, Corticosteroid 32","Alimentary/Metabolism 1243, Cardiovascular (Other) 922, Analgesic/Opioid 609","Cardiovascular (Other) 234, Alimentary/Metabolism 213, Antibacterial 204","Alimentary/Metabolism 1225, Cardiovascular (Other) 903, Analgesic/Opioid 603","Cardiovascular (Other) 223, Alimentary/Metabolism 194, Antibacterial 163",
 Network,Signals with an immunosuppressant,102 (ranked 1st),172 (ranked 16),57 (ranked 12),169 (ranked 16),55 (ranked 12),
-DrugBank,Sensitivity,0.285 or 0.534,0.228,0.033,not run yet (needs DrugBank),not run yet (needs DrugBank),
-DrugBank,Specificity,0.568,0.785,0.976,not run yet (needs DrugBank),not run yet (needs DrugBank),Old value left out pairs with an odds ratio of 1 to 2
-DrugBank,PPV,0.220,0.503,0.565,not run yet (needs DrugBank),not run yet (needs DrugBank),Compare with the share of checkable pairs that are listed
-DrugBank,NPV,0.842,0.516,0.514,not run yet (needs DrugBank),not run yet (needs DrugBank),
-DrugBank,Share of checkable pairs that are listed,not reported,0.488,0.488,not run yet (needs DrugBank),not run yet (needs DrugBank),
-DrugBank,AUC of the odds ratio,0.514,0.491,0.506,not run yet (needs DrugBank),not run yet (needs DrugBank),0.5 means no information
-DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,1.09,1.26,not run yet (needs DrugBank),not run yet (needs DrugBank),1 means no more often listed than other pairs
+DrugBank,Sensitivity,0.285 or 0.534,0.228,0.033,0.231,0.030,
+DrugBank,Specificity,0.568,0.785,0.976,0.774,0.978,Old value left out pairs with an odds ratio of 1 to 2
+DrugBank,PPV,0.220,0.503,0.565,0.493,0.563,Compare with the share of checkable pairs that are listed
+DrugBank,NPV,0.842,0.516,0.514,0.514,0.514,
+DrugBank,Share of checkable pairs that are listed,not reported,0.488,0.488,0.488,0.488,
+DrugBank,AUC of the odds ratio,0.514,0.491,0.506,0.488,0.504,0.5 means no information
+DrugBank,"High-confidence signals: odds of being listed, same number of reports",not reported,1.09,1.26,1.06,1.22,1 means no more often listed than other pairs
