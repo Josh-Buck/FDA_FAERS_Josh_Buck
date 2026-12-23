@@ -1,0 +1,8 @@
+STEP,CASES
+Reports in the four quarterly files,1617444
+Latest report per case number,1469305
+After removing cases deleted by FDA,1465808
+With at least one outcome code,820383
+After removing exact repeats,798242
+After removing near-identical long reports,791078
+With two or more drugs,385895

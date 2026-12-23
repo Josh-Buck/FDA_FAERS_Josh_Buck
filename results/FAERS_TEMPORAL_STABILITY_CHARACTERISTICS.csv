@@ -1,3 +1,3 @@
-Group,N_signals,Median_sample_size,Median_ROR,Median_pct_serious,%_high_serious
-Stable,22375,26.0,5.8,83.3,30.8
-Unstable,5506,31.5,2.81,71.7,0.0
+Group,N_signals,Median_H1_reports,Median_H1_ROR,Median_H1_pct_serious,Pct_with_over_90_serious
+Replicated,6450,47.0,3.87,80.0,17.5
+Not replicated,5204,31.0,4.11,81.0,21.2
